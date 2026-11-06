@@ -6,6 +6,8 @@ every donor file still matches its pinned hash. Writes experiments/study-1/readi
 import hashlib, http.server, json, os, socketserver, subprocess, sys, threading, time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # import the study's own fusionedges package
+
 spec_path = Path(sys.argv[1])
 work = Path(sys.argv[2] if len(sys.argv) > 2 else "/tmp/fe-study1-ready")
 work.mkdir(parents=True, exist_ok=True)
@@ -31,7 +33,7 @@ def checkout(url):
     return d, code == 0, msg
 
 
-def serve(root):
+def serve(root):   # kept for the replacement script; the check itself uses fusionedges.browser
     class H(http.server.SimpleHTTPRequestHandler):
         def __init__(self, *a, **k): super().__init__(*a, directory=str(root), **k)
         def log_message(self, *a): pass
@@ -45,26 +47,22 @@ def serve(root):
     return s
 
 
-def check_page(port, contract):
-    from playwright.sync_api import sync_playwright
+WRAPPER_MISSING = "expected exactly one "
+
+
+def check_page(root, contract):
+    """The study's own browser check (fusionedges.browser.inspect): same server, same 2.5 s wait, both widths.
+    Before a transfer the wrapper cannot exist yet, so only that one problem is ignored."""
+    from fusionedges.browser import inspect
+    res = inspect(Path(root), "navbar", contract=contract)
+    if res.get("skipped"):
+        raise RuntimeError(res.get("reason", "browser check skipped"))
     found = []
-    with sync_playwright() as pw:
-        b = pw.chromium.launch()
-        for vp in ((1280, 800), (390, 844)):
-            pg = b.new_page(viewport={"width": vp[0], "height": vp[1]})
-            errors = []
-            pg.on("pageerror", lambda e: errors.append(str(e)[:200]))
-            pg.goto(f"http://127.0.0.1:{port}/", wait_until="networkidle", timeout=45000)
-            time.sleep(1.5)
-            row = {"viewport": vp[0], "errors": errors[:3], "preserve": []}
-            for p in contract["preserve"]:
-                loc = pg.locator(p["selector"])
-                n = loc.count()
-                row["preserve"].append({"selector": p["selector"], "count": n,
-                                        "visible": bool(n == 1 and loc.is_visible())})
-            row["has_nav"] = pg.locator("nav, header").count()
-            found.append(row)
-        b.close()
+    for vp, v in res["viewports"].items():
+        probs = [p for p in v.get("contract_problems", [])
+                 if not p.startswith(WRAPPER_MISSING + contract["selector"])]
+        found.append({"viewport": vp, "errors": (v.get("errors_load", []) + v.get("errors_scroll", []))[:3],
+                      "problems": probs})
     return found
 
 
@@ -92,18 +90,16 @@ for url, t in hosts.items():
     root = next((d / x for x in ("dist", "build") if (d / x / "index.html").is_file()), None)
     if not root:
         rec.update(ok=False, why="no dist/ or build/ index.html"); result["hosts"][url] = rec; continue
-    s = serve(root)
     try:
-        rec["page"] = check_page(s.server_address[1], t["acceptance"])
+        rec["page"] = check_page(root, t["acceptance"])
     except Exception as e:
         rec.update(ok=False, why="browser: " + str(e)[:300]); result["hosts"][url] = rec; continue
-    finally:
-        s.shutdown()
-    desk = rec["page"][0]
-    rec["ok"] = bool(rec["nav_file_exists"] and all(p["count"] == 1 and p["visible"] for p in desk["preserve"]))
+    rec["ok"] = bool(rec["nav_file_exists"] and not any(v["problems"] for v in rec["page"]))
+    if not rec["ok"]:
+        rec["why"] = "; ".join(f'{v["viewport"]}: {p}' for v in rec["page"] for p in v["problems"]) or "navbar file missing"
     result["hosts"][url] = rec
     out_path.write_text(json.dumps(result, indent=1))
-    print("   ", "OK" if rec["ok"] else "PROBLEM", [(p["count"], p["visible"]) for p in desk["preserve"]], desk["errors"][:1], flush=True)
+    print("   ", "OK" if rec["ok"] else "PROBLEM", rec.get("why", ""), rec["page"][0]["errors"][:1], flush=True)
 
 for t in spec["tasks"]:
     if t["donor"] in result["donors"]:
@@ -113,8 +109,10 @@ for t in spec["tasks"]:
     same = f.is_file() and hashlib.sha256(f.read_bytes()).hexdigest() == t["donor_file_sha256"]
     result["donors"][t["donor"]] = {"ok": bool(ok and same), "file_matches": same}
 out_path.write_text(json.dumps(result, indent=1))
-bad = [u for u, r in result["hosts"].items() if not r.get("ok")] + [u for u, r in result["donors"].items() if not r.get("ok")]
-print(f"\nhosts ok {sum(1 for r in result['hosts'].values() if r.get('ok'))}/{len(result['hosts'])}, "
-      f"donors ok {sum(1 for r in result['donors'].values() if r.get('ok'))}/{len(result['donors'])}")
+cur_h = {u: result["hosts"].get(u, {}) for u in hosts}
+cur_d = {t["donor"]: result["donors"].get(t["donor"], {}) for t in spec["tasks"]}
+bad = [u for u, r in cur_h.items() if not r.get("ok")] + [u for u, r in cur_d.items() if not r.get("ok")]
+print(f"\nhosts ok {sum(1 for r in cur_h.values() if r.get('ok'))}/{len(cur_h)}, "
+      f"donors ok {sum(1 for r in cur_d.values() if r.get('ok'))}/{len(cur_d)}")
 for u in bad:
     print("  needs attention:", u, (result["hosts"].get(u) or result["donors"].get(u)).get("why", ""))

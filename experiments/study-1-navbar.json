@@ -1,8 +1,8 @@
 {
  "name": "study-1-navbar",
  "evidence_version": 1,
- "status": "draft (freeze after readiness check)",
- "frozen_date": null,
+ "status": "frozen",
+ "frozen_date": "2026-11-06",
  "scope": "Study 1: navbar transfer, Next.js donors -> React (Vite / CRA) hosts. 15 fresh hosts x 2 fresh donors = 30 tasks, none seen while building the port rules. Hosts and donors found by a fixed GitHub search (pushed Oct-Nov 2026), pinned to commits.",
  "conditions": [
   "prompt",
@@ -25,7 +25,7 @@
  "quality_endpoint": "Blinded side-by-side review of screenshots (desktop 1280px, phone 390px) and diffs: donor navbar recognisable, host intact. Overall = checks AND review.",
  "budget_note": "Agent alone: one-shot + up to 2 repairs. FusionEdges adaptive: rules -> verify -> report -> 1 local edit -> bounded agent (8 steps). System comparison, not equal-call-budget.",
  "uncertainty": "30 tasks, 2 repeats each (repeats are not independent). Report all cells, failures and quota retries. Donor fidelity is judged by review, not by link assertions.",
- "code_sha256": "FILL AT FREEZE",
+ "code_sha256": "b818d5cce49925365efd284aff0728e016a8cae92603abfa6d51cc2ba0dd98ce",
  "tasks": [
   {
    "id": "oliver-sampa--coderx85",
@@ -140,26 +140,26 @@
    }
   },
   {
-   "id": "nagoloumdaniel--alemoraru",
-   "source": "https://github.com/nagoloumdaniel/Nagos/tree/8e72a886e004ec4f6428d412ac7936f65220c0f1",
+   "id": "prerna12github--alemoraru",
+   "source": "https://github.com/prerna12github/Personal-Portfolio/tree/7c3ae8da0251960af1d584f7744d2de9a6562db6",
    "donor": "https://github.com/alemoraru/nextjs-portofolio-website/tree/783c407e0fa69b4b859f70846b8857c52fd8ea43",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/header/Header.jsx",
+   "host_nav_file": "src/components/Navbar.jsx",
    "host_build": "vite",
    "donor_component_file": "src/components/NavigationMenu.tsx",
    "donor_file_sha256": "70c445c7c75a2b626a3f1aaefc1eba9ec4d401fbbf1dfe229dcd77de14fbf0cd",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/NavigationMenu.tsx.\nReplace only the site's existing navigation (src/components/header/Header.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"\\u00c0 propos de moi\\\")\",\n      \"text\": \"\\u00c0 propos de moi\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Mon Blog\\\")\",\n      \"text\": \"Mon Blog\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/NavigationMenu.tsx.\nReplace only the site's existing navigation (src/components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"Hi, I\\u2019m Prerna\\\")\",\n      \"text\": \"Hi, I\\u2019m Prerna\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Curiosity isa useful habit.\\\")\",\n      \"text\": \"Curiosity isa useful habit.\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"\u00c0 propos de moi\")",
-      "text": "\u00c0 propos de moi"
+      "selector": "h1:has-text(\"Hi, I\u2019m Prerna\")",
+      "text": "Hi, I\u2019m Prerna"
      },
      {
-      "selector": "h2:has-text(\"Mon Blog\")",
-      "text": "Mon Blog"
+      "selector": "h2:has-text(\"Curiosity isa useful habit.\")",
+      "text": "Curiosity isa useful habit."
      }
     ],
     "assertions": [],
@@ -168,26 +168,26 @@
    }
   },
   {
-   "id": "nagoloumdaniel--divijg19",
-   "source": "https://github.com/nagoloumdaniel/Nagos/tree/8e72a886e004ec4f6428d412ac7936f65220c0f1",
+   "id": "prerna12github--divijg19",
+   "source": "https://github.com/prerna12github/Personal-Portfolio/tree/7c3ae8da0251960af1d584f7744d2de9a6562db6",
    "donor": "https://github.com/divijg19/Lys/tree/cf9b804d840e5a0c939fddb5aefda996d82e8c4c",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/header/Header.jsx",
+   "host_nav_file": "src/components/Navbar.jsx",
    "host_build": "vite",
    "donor_component_file": "src/components/layout/Navbar.tsx",
    "donor_file_sha256": "d9d993e588c110a73be6869ca871b0221d3e7ff269fddd9609d9b6f812c9c836",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/layout/Navbar.tsx.\nReplace only the site's existing navigation (src/components/header/Header.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"\\u00c0 propos de moi\\\")\",\n      \"text\": \"\\u00c0 propos de moi\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Mon Blog\\\")\",\n      \"text\": \"Mon Blog\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/layout/Navbar.tsx.\nReplace only the site's existing navigation (src/components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"Hi, I\\u2019m Prerna\\\")\",\n      \"text\": \"Hi, I\\u2019m Prerna\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Curiosity isa useful habit.\\\")\",\n      \"text\": \"Curiosity isa useful habit.\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"\u00c0 propos de moi\")",
-      "text": "\u00c0 propos de moi"
+      "selector": "h1:has-text(\"Hi, I\u2019m Prerna\")",
+      "text": "Hi, I\u2019m Prerna"
      },
      {
-      "selector": "h2:has-text(\"Mon Blog\")",
-      "text": "Mon Blog"
+      "selector": "h2:has-text(\"Curiosity isa useful habit.\")",
+      "text": "Curiosity isa useful habit."
      }
     ],
     "assertions": [],
@@ -196,26 +196,26 @@
    }
   },
   {
-   "id": "uzairkhanadv--shubhamverma1811",
-   "source": "https://github.com/uzairkhanadv/My-react-portfolio/tree/2cd0976d97e3f73d2dd3e339ff70293e1ce8cbb0",
+   "id": "darzjohn--shubhamverma1811",
+   "source": "https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93",
    "donor": "https://github.com/ShubhamVerma1811/Website/tree/87516ab444578e4900bd9d2222df85eea4981815",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/NavBar/navbar.js",
-   "host_build": "react-scripts",
+   "host_nav_file": "src/components/Navbar.jsx",
+   "host_build": "vite",
    "donor_component_file": "src/components/Header.tsx",
    "donor_file_sha256": "220fc28d6cc1dfb9ef087651bba0665a4c338d068120b94e336f2c2b23496998",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/Header.tsx.\nReplace only the site's existing navigation (src/components/NavBar/navbar.js); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h3:has-text(\\\"Education\\\")\",\n      \"text\": \"Education\"\n    },\n    {\n      \"selector\": \"h3:has-text(\\\"Passion\\\")\",\n      \"text\": \"Passion\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/Header.tsx.\nReplace only the site's existing navigation (src/components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"Creative solutions.Reliable support.\\\")\",\n      \"text\": \"Creative solutions.Reliable support.\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"About Me\\\")\",\n      \"text\": \"About Me\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h3:has-text(\"Education\")",
-      "text": "Education"
+      "selector": "h1:has-text(\"Creative solutions.Reliable support.\")",
+      "text": "Creative solutions.Reliable support."
      },
      {
-      "selector": "h3:has-text(\"Passion\")",
-      "text": "Passion"
+      "selector": "h2:has-text(\"About Me\")",
+      "text": "About Me"
      }
     ],
     "assertions": [],
@@ -224,26 +224,26 @@
    }
   },
   {
-   "id": "uzairkhanadv--alvin-dennis",
-   "source": "https://github.com/uzairkhanadv/My-react-portfolio/tree/2cd0976d97e3f73d2dd3e339ff70293e1ce8cbb0",
+   "id": "darzjohn--alvin-dennis",
+   "source": "https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93",
    "donor": "https://github.com/alvin-dennis/Personal-Portfolio-2.0/tree/6b4ff38466790dc9a2aec5a7fe957cf65293ab08",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/NavBar/navbar.js",
-   "host_build": "react-scripts",
+   "host_nav_file": "src/components/Navbar.jsx",
+   "host_build": "vite",
    "donor_component_file": "src/components/navbar.tsx",
    "donor_file_sha256": "12c0bf3a10c8488a3cd235710692eb430acbe74863b4ed7130a283850b41414c",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/navbar.tsx.\nReplace only the site's existing navigation (src/components/NavBar/navbar.js); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h3:has-text(\\\"Education\\\")\",\n      \"text\": \"Education\"\n    },\n    {\n      \"selector\": \"h3:has-text(\\\"Passion\\\")\",\n      \"text\": \"Passion\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/navbar.tsx.\nReplace only the site's existing navigation (src/components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"Creative solutions.Reliable support.\\\")\",\n      \"text\": \"Creative solutions.Reliable support.\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"About Me\\\")\",\n      \"text\": \"About Me\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h3:has-text(\"Education\")",
-      "text": "Education"
+      "selector": "h1:has-text(\"Creative solutions.Reliable support.\")",
+      "text": "Creative solutions.Reliable support."
      },
      {
-      "selector": "h3:has-text(\"Passion\")",
-      "text": "Passion"
+      "selector": "h2:has-text(\"About Me\")",
+      "text": "About Me"
      }
     ],
     "assertions": [],
@@ -252,26 +252,26 @@
    }
   },
   {
-   "id": "juanfalibene--akhila-ariyachan",
-   "source": "https://github.com/juanfalibene/music-portfolio/tree/50095714c9fcd86a76fb3ac2f1ef22a4dc2c41c7",
+   "id": "fabian-gams--akhila-ariyachan",
+   "source": "https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3",
    "donor": "https://github.com/akhila-ariyachandra/akhilaariyachandra.com/tree/980c3806a80493b912471314ff4a38821f7c62bd",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/layout/Navbar.jsx",
+   "host_nav_file": "src/components/navbar.jsx",
    "host_build": "react-scripts",
    "donor_component_file": "app/(site)/header.tsx",
    "donor_file_sha256": "eedeac62698c8e91c17ad9a0a10ee27cadaa177a6132730882ff6b4efadc0805",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: app/(site)/header.tsx.\nReplace only the site's existing navigation (src/components/layout/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"Past Gigs since 2016\\\")\",\n      \"text\": \"Past Gigs since 2016\"\n    },\n    {\n      \"selector\": \"h1:has-text(\\\"PRESSKIT\\\")\",\n      \"text\": \"PRESSKIT\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: app/(site)/header.tsx.\nReplace only the site's existing navigation (src/components/navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"Wer ist ApfelFreude?\\\")\",\n      \"text\": \"Wer ist ApfelFreude?\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Unsere Versprechen\\\")\",\n      \"text\": \"Unsere Versprechen\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"Past Gigs since 2016\")",
-      "text": "Past Gigs since 2016"
+      "selector": "h2:has-text(\"Wer ist ApfelFreude?\")",
+      "text": "Wer ist ApfelFreude?"
      },
      {
-      "selector": "h1:has-text(\"PRESSKIT\")",
-      "text": "PRESSKIT"
+      "selector": "h2:has-text(\"Unsere Versprechen\")",
+      "text": "Unsere Versprechen"
      }
     ],
     "assertions": [],
@@ -280,26 +280,26 @@
    }
   },
   {
-   "id": "juanfalibene--tejas164321",
-   "source": "https://github.com/juanfalibene/music-portfolio/tree/50095714c9fcd86a76fb3ac2f1ef22a4dc2c41c7",
+   "id": "fabian-gams--tejas164321",
+   "source": "https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3",
    "donor": "https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/layout/Navbar.jsx",
+   "host_nav_file": "src/components/navbar.jsx",
    "host_build": "react-scripts",
    "donor_component_file": "src/components/layout/header.tsx",
    "donor_file_sha256": "41a851098c6a3f3052dd312341fb59eb1377f49cccd32150c5b4208337b40900",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/layout/header.tsx.\nReplace only the site's existing navigation (src/components/layout/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"Past Gigs since 2016\\\")\",\n      \"text\": \"Past Gigs since 2016\"\n    },\n    {\n      \"selector\": \"h1:has-text(\\\"PRESSKIT\\\")\",\n      \"text\": \"PRESSKIT\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/layout/header.tsx.\nReplace only the site's existing navigation (src/components/navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"Wer ist ApfelFreude?\\\")\",\n      \"text\": \"Wer ist ApfelFreude?\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Unsere Versprechen\\\")\",\n      \"text\": \"Unsere Versprechen\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"Past Gigs since 2016\")",
-      "text": "Past Gigs since 2016"
+      "selector": "h2:has-text(\"Wer ist ApfelFreude?\")",
+      "text": "Wer ist ApfelFreude?"
      },
      {
-      "selector": "h1:has-text(\"PRESSKIT\")",
-      "text": "PRESSKIT"
+      "selector": "h2:has-text(\"Unsere Versprechen\")",
+      "text": "Unsere Versprechen"
      }
     ],
     "assertions": [],
@@ -308,26 +308,26 @@
    }
   },
   {
-   "id": "milan-960--alvin-dennis",
-   "source": "https://github.com/Milan-960/Myportfolio/tree/4696ddd0430c3849a1ca0282bfa61a98fd51ffec",
+   "id": "nahidhk--alvin-dennis",
+   "source": "https://github.com/nahidhk/Github-api-Portfolio/tree/b3cf76c71d6ece48520b0f5e5e1ec87fd3b74be6",
    "donor": "https://github.com/alvin-dennis/Personal-Portfolio-2.0/tree/6b4ff38466790dc9a2aec5a7fe957cf65293ab08",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/Navigation/MainNavigation/MainNavigation.jsx",
+   "host_nav_file": "src/components/Nav.jsx",
    "host_build": "react-scripts",
    "donor_component_file": "src/components/navbar.tsx",
    "donor_file_sha256": "12c0bf3a10c8488a3cd235710692eb430acbe74863b4ed7130a283850b41414c",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/navbar.tsx.\nReplace only the site's existing navigation (src/components/Navigation/MainNavigation/MainNavigation.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"BACKEND\\\")\",\n      \"text\": \"BACKEND\"\n    },\n    {\n      \"selector\": \"h1:has-text(\\\"DATABASE\\\")\",\n      \"text\": \"DATABASE\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/navbar.tsx.\nReplace only the site's existing navigation (src/components/Nav.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"NAHID HK\\\")\",\n      \"text\": \"NAHID HK\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Tech stack\\\")\",\n      \"text\": \"Tech stack\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h1:has-text(\"BACKEND\")",
-      "text": "BACKEND"
+      "selector": "h1:has-text(\"NAHID HK\")",
+      "text": "NAHID HK"
      },
      {
-      "selector": "h1:has-text(\"DATABASE\")",
-      "text": "DATABASE"
+      "selector": "h2:has-text(\"Tech stack\")",
+      "text": "Tech stack"
      }
     ],
     "assertions": [],
@@ -336,26 +336,26 @@
    }
   },
   {
-   "id": "milan-960--akhila-ariyachan",
-   "source": "https://github.com/Milan-960/Myportfolio/tree/4696ddd0430c3849a1ca0282bfa61a98fd51ffec",
+   "id": "nahidhk--akhila-ariyachan",
+   "source": "https://github.com/nahidhk/Github-api-Portfolio/tree/b3cf76c71d6ece48520b0f5e5e1ec87fd3b74be6",
    "donor": "https://github.com/akhila-ariyachandra/akhilaariyachandra.com/tree/980c3806a80493b912471314ff4a38821f7c62bd",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/Navigation/MainNavigation/MainNavigation.jsx",
+   "host_nav_file": "src/components/Nav.jsx",
    "host_build": "react-scripts",
    "donor_component_file": "app/(site)/header.tsx",
    "donor_file_sha256": "eedeac62698c8e91c17ad9a0a10ee27cadaa177a6132730882ff6b4efadc0805",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: app/(site)/header.tsx.\nReplace only the site's existing navigation (src/components/Navigation/MainNavigation/MainNavigation.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"BACKEND\\\")\",\n      \"text\": \"BACKEND\"\n    },\n    {\n      \"selector\": \"h1:has-text(\\\"DATABASE\\\")\",\n      \"text\": \"DATABASE\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: app/(site)/header.tsx.\nReplace only the site's existing navigation (src/components/Nav.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"NAHID HK\\\")\",\n      \"text\": \"NAHID HK\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Tech stack\\\")\",\n      \"text\": \"Tech stack\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h1:has-text(\"BACKEND\")",
-      "text": "BACKEND"
+      "selector": "h1:has-text(\"NAHID HK\")",
+      "text": "NAHID HK"
      },
      {
-      "selector": "h1:has-text(\"DATABASE\")",
-      "text": "DATABASE"
+      "selector": "h2:has-text(\"Tech stack\")",
+      "text": "Tech stack"
      }
     ],
     "assertions": [],
@@ -644,26 +644,26 @@
    }
   },
   {
-   "id": "lroy-stack--aniruddhaadak80",
-   "source": "https://github.com/lroy-stack/portfolio-react/tree/0642a6e12ddf13fdc749cf5c74cbd34694b6ac80",
+   "id": "axelfhagen--aniruddhaadak80",
+   "source": "https://github.com/axelfhagen/first-website/tree/7432262c2cdbb7b96ddfc78f6bd6787277af4206",
    "donor": "https://github.com/aniruddhaadak80/Folio-Motion/tree/a2214076c624781169ca7e1fe26950ce503d1bf9",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/common/Navigation.jsx",
+   "host_nav_file": "src/components/Header.jsx",
    "host_build": "vite",
    "donor_component_file": "src/components/site-header.tsx",
    "donor_file_sha256": "539f66926585bf6904f26d5d122fa2e3bde9cd27b0484b6d441b24bde9f5e397",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/site-header.tsx.\nReplace only the site's existing navigation (src/components/common/Navigation.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"Leroy L\\u00f6we\\\")\",\n      \"text\": \"Leroy L\\u00f6we\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"About Me\\\")\",\n      \"text\": \"About Me\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/site-header.tsx.\nReplace only the site's existing navigation (src/components/Header.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"Hey, I\\u2019m Axel!\\\")\",\n      \"text\": \"Hey, I\\u2019m Axel!\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Projects\\\")\",\n      \"text\": \"Projects\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h1:has-text(\"Leroy L\u00f6we\")",
-      "text": "Leroy L\u00f6we"
+      "selector": "h1:has-text(\"Hey, I\u2019m Axel!\")",
+      "text": "Hey, I\u2019m Axel!"
      },
      {
-      "selector": "h2:has-text(\"About Me\")",
-      "text": "About Me"
+      "selector": "h2:has-text(\"Projects\")",
+      "text": "Projects"
      }
     ],
     "assertions": [],
@@ -672,26 +672,26 @@
    }
   },
   {
-   "id": "lroy-stack--divijg19",
-   "source": "https://github.com/lroy-stack/portfolio-react/tree/0642a6e12ddf13fdc749cf5c74cbd34694b6ac80",
+   "id": "axelfhagen--divijg19",
+   "source": "https://github.com/axelfhagen/first-website/tree/7432262c2cdbb7b96ddfc78f6bd6787277af4206",
    "donor": "https://github.com/divijg19/Lys/tree/cf9b804d840e5a0c939fddb5aefda996d82e8c4c",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/common/Navigation.jsx",
+   "host_nav_file": "src/components/Header.jsx",
    "host_build": "vite",
    "donor_component_file": "src/components/layout/Navbar.tsx",
    "donor_file_sha256": "d9d993e588c110a73be6869ca871b0221d3e7ff269fddd9609d9b6f812c9c836",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/layout/Navbar.tsx.\nReplace only the site's existing navigation (src/components/common/Navigation.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"Leroy L\\u00f6we\\\")\",\n      \"text\": \"Leroy L\\u00f6we\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"About Me\\\")\",\n      \"text\": \"About Me\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/layout/Navbar.tsx.\nReplace only the site's existing navigation (src/components/Header.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"Hey, I\\u2019m Axel!\\\")\",\n      \"text\": \"Hey, I\\u2019m Axel!\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Projects\\\")\",\n      \"text\": \"Projects\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h1:has-text(\"Leroy L\u00f6we\")",
-      "text": "Leroy L\u00f6we"
+      "selector": "h1:has-text(\"Hey, I\u2019m Axel!\")",
+      "text": "Hey, I\u2019m Axel!"
      },
      {
-      "selector": "h2:has-text(\"About Me\")",
-      "text": "About Me"
+      "selector": "h2:has-text(\"Projects\")",
+      "text": "Projects"
      }
     ],
     "assertions": [],
@@ -700,8 +700,8 @@
    }
   },
   {
-   "id": "xbnikhil--abjt14",
-   "source": "https://github.com/xbnikhil/Nikhil-Portfolio/tree/a7447a80ac6c1c4c61e595c9ccf6202d8df0d4b0",
+   "id": "technical-club-flux-sati--abjt14",
+   "source": "https://github.com/Technical-Club-Flux-SATI/FLUX-FRONTEND/tree/01d23d84c8d50efec68e4e179b0c2c24fa310b5e",
    "donor": "https://github.com/abjt14/portfolio-v7/tree/30be0ea6c903ada7b88d0a39bd2d5c93098479de",
    "component": "navbar",
    "family": "navbar",
@@ -709,17 +709,17 @@
    "host_build": "vite",
    "donor_component_file": "src/components/Navigation/MainMenu.tsx",
    "donor_file_sha256": "f3b650447e2607780ca5c37d4b679f0d43228b8518fef5f8543875e299b6ba27",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/Navigation/MainMenu.tsx.\nReplace only the site's existing navigation (src/components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"Make yourself at home.\\\")\",\n      \"text\": \"Make yourself at home.\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Good stuff is marinating.\\\")\",\n      \"text\": \"Good stuff is marinating.\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/Navigation/MainMenu.tsx.\nReplace only the site's existing navigation (src/components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"FLUXROBOTICS\\\")\",\n      \"text\": \"FLUXROBOTICS\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Feature Spotlights\\\")\",\n      \"text\": \"Feature Spotlights\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"Make yourself at home.\")",
-      "text": "Make yourself at home."
+      "selector": "h1:has-text(\"FLUXROBOTICS\")",
+      "text": "FLUXROBOTICS"
      },
      {
-      "selector": "h2:has-text(\"Good stuff is marinating.\")",
-      "text": "Good stuff is marinating."
+      "selector": "h2:has-text(\"Feature Spotlights\")",
+      "text": "Feature Spotlights"
      }
     ],
     "assertions": [],
@@ -728,8 +728,8 @@
    }
   },
   {
-   "id": "xbnikhil--alemoraru",
-   "source": "https://github.com/xbnikhil/Nikhil-Portfolio/tree/a7447a80ac6c1c4c61e595c9ccf6202d8df0d4b0",
+   "id": "technical-club-flux-sati--alemoraru",
+   "source": "https://github.com/Technical-Club-Flux-SATI/FLUX-FRONTEND/tree/01d23d84c8d50efec68e4e179b0c2c24fa310b5e",
    "donor": "https://github.com/alemoraru/nextjs-portofolio-website/tree/783c407e0fa69b4b859f70846b8857c52fd8ea43",
    "component": "navbar",
    "family": "navbar",
@@ -737,17 +737,17 @@
    "host_build": "vite",
    "donor_component_file": "src/components/NavigationMenu.tsx",
    "donor_file_sha256": "70c445c7c75a2b626a3f1aaefc1eba9ec4d401fbbf1dfe229dcd77de14fbf0cd",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/NavigationMenu.tsx.\nReplace only the site's existing navigation (src/components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"Make yourself at home.\\\")\",\n      \"text\": \"Make yourself at home.\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Good stuff is marinating.\\\")\",\n      \"text\": \"Good stuff is marinating.\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/NavigationMenu.tsx.\nReplace only the site's existing navigation (src/components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"FLUXROBOTICS\\\")\",\n      \"text\": \"FLUXROBOTICS\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Feature Spotlights\\\")\",\n      \"text\": \"Feature Spotlights\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"Make yourself at home.\")",
-      "text": "Make yourself at home."
+      "selector": "h1:has-text(\"FLUXROBOTICS\")",
+      "text": "FLUXROBOTICS"
      },
      {
-      "selector": "h2:has-text(\"Good stuff is marinating.\")",
-      "text": "Good stuff is marinating."
+      "selector": "h2:has-text(\"Feature Spotlights\")",
+      "text": "Feature Spotlights"
      }
     ],
     "assertions": [],
@@ -756,22 +756,26 @@
    }
   },
   {
-   "id": "dbhridoy--tejas164321",
-   "source": "https://github.com/DbHridoy/React-Router-Portfolio/tree/23935161bbcb94a17ab95c3e48b91f8a88001920",
+   "id": "suryaaxc--tejas164321",
+   "source": "https://github.com/suryaaxc/Portfolio/tree/009c14af0207e27cf29c2296618c856399739be2",
    "donor": "https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/Header/Header.jsx",
+   "host_nav_file": "src/pages/Header/Header.jsx",
    "host_build": "vite",
    "donor_component_file": "src/components/layout/header.tsx",
    "donor_file_sha256": "41a851098c6a3f3052dd312341fb59eb1377f49cccd32150c5b4208337b40900",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/layout/header.tsx.\nReplace only the site's existing navigation (src/components/Header/Header.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"React development is carried out by passionate developers\\\")\",\n      \"text\": \"React development is carried out by passionate developers\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/layout/header.tsx.\nReplace only the site's existing navigation (src/pages/Header/Header.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"HelloI'm Suryakant\\\")\",\n      \"text\": \"HelloI'm Suryakant\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Suryakant\\\")\",\n      \"text\": \"Suryakant\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"React development is carried out by passionate developers\")",
-      "text": "React development is carried out by passionate developers"
+      "selector": "h1:has-text(\"HelloI'm Suryakant\")",
+      "text": "HelloI'm Suryakant"
+     },
+     {
+      "selector": "h2:has-text(\"Suryakant\")",
+      "text": "Suryakant"
      }
     ],
     "assertions": [],
@@ -780,22 +784,26 @@
    }
   },
   {
-   "id": "dbhridoy--ahnafnafee",
-   "source": "https://github.com/DbHridoy/React-Router-Portfolio/tree/23935161bbcb94a17ab95c3e48b91f8a88001920",
+   "id": "suryaaxc--ahnafnafee",
+   "source": "https://github.com/suryaaxc/Portfolio/tree/009c14af0207e27cf29c2296618c856399739be2",
    "donor": "https://github.com/ahnafnafee/ahnafnafee.dev/tree/390a1b583d7246c0712391c4018f8ec14260c9c0",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/components/Header/Header.jsx",
+   "host_nav_file": "src/pages/Header/Header.jsx",
    "host_build": "vite",
    "donor_component_file": "src/components/site/common/Header/Header.tsx",
    "donor_file_sha256": "5eac1565c08d3ef481e6183adafd95efc096861ca410e7584562b72ab1e3bf54",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/site/common/Header/Header.tsx.\nReplace only the site's existing navigation (src/components/Header/Header.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"React development is carried out by passionate developers\\\")\",\n      \"text\": \"React development is carried out by passionate developers\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/site/common/Header/Header.tsx.\nReplace only the site's existing navigation (src/pages/Header/Header.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h1:has-text(\\\"HelloI'm Suryakant\\\")\",\n      \"text\": \"HelloI'm Suryakant\"\n    },\n    {\n      \"selector\": \"h2:has-text(\\\"Suryakant\\\")\",\n      \"text\": \"Suryakant\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"React development is carried out by passionate developers\")",
-      "text": "React development is carried out by passionate developers"
+      "selector": "h1:has-text(\"HelloI'm Suryakant\")",
+      "text": "HelloI'm Suryakant"
+     },
+     {
+      "selector": "h2:has-text(\"Suryakant\")",
+      "text": "Suryakant"
      }
     ],
     "assertions": [],
@@ -804,22 +812,26 @@
    }
   },
   {
-   "id": "zamandev313--memoona-tech",
-   "source": "https://github.com/ZamanDev313/zaman-dev/tree/faa59b2270b190dee2c7ab23116c0cdcc5a25eaf",
+   "id": "rakib-gazi--memoona-tech",
+   "source": "https://github.com/rakib-gazi/PortfolioReact/tree/abd8da8f1d6e90cf9fd77a6a6b0bef97f9d8cf9a",
    "donor": "https://github.com/Memoona-tech/nextjs-portfolio/tree/d52df49129c78a44b55caa9da36b271e2521e097",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/Components/Portfolio/Navbar.js",
-   "host_build": "react-scripts",
+   "host_nav_file": "src/Components/Navbar.jsx",
+   "host_build": "vite",
    "donor_component_file": "components/Header.tsx",
    "donor_file_sha256": "71cdcf226f832151a712e69b514e585306d60e9356d9cae5a2ac52a71a92537e",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: components/Header.tsx.\nReplace only the site's existing navigation (src/Components/Portfolio/Navbar.js); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"ZamanDev\\\")\",\n      \"text\": \"ZamanDev\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: components/Header.tsx.\nReplace only the site's existing navigation (src/Components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"Front-End Developer\\\")\",\n      \"text\": \"Front-End Developer\"\n    },\n    {\n      \"selector\": \"h1:has-text(\\\"Mohammed Rakib Gazi\\\")\",\n      \"text\": \"Mohammed Rakib Gazi\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"ZamanDev\")",
-      "text": "ZamanDev"
+      "selector": "h2:has-text(\"Front-End Developer\")",
+      "text": "Front-End Developer"
+     },
+     {
+      "selector": "h1:has-text(\"Mohammed Rakib Gazi\")",
+      "text": "Mohammed Rakib Gazi"
      }
     ],
     "assertions": [],
@@ -828,22 +840,26 @@
    }
   },
   {
-   "id": "zamandev313--alvin-dennis",
-   "source": "https://github.com/ZamanDev313/zaman-dev/tree/faa59b2270b190dee2c7ab23116c0cdcc5a25eaf",
+   "id": "rakib-gazi--alvin-dennis",
+   "source": "https://github.com/rakib-gazi/PortfolioReact/tree/abd8da8f1d6e90cf9fd77a6a6b0bef97f9d8cf9a",
    "donor": "https://github.com/alvin-dennis/Personal-Portfolio-2.0/tree/6b4ff38466790dc9a2aec5a7fe957cf65293ab08",
    "component": "navbar",
    "family": "navbar",
-   "host_nav_file": "src/Components/Portfolio/Navbar.js",
-   "host_build": "react-scripts",
+   "host_nav_file": "src/Components/Navbar.jsx",
+   "host_build": "vite",
    "donor_component_file": "src/components/navbar.tsx",
    "donor_file_sha256": "12c0bf3a10c8488a3cd235710692eb430acbe74863b4ed7130a283850b41414c",
-   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/navbar.tsx.\nReplace only the site's existing navigation (src/Components/Portfolio/Navbar.js); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"ZamanDev\\\")\",\n      \"text\": \"ZamanDev\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
+   "prompt": "Transfer the donor's navbar component into this existing React site. Exact donor implementation: src/components/navbar.tsx.\nReplace only the site's existing navigation (src/Components/Navbar.jsx); keep the donor navbar's own logo, links and styling. Do not port other donor sections.\nPut exactly this transferred component inside one wrapper with data-fe-transfer=\"study1-navbar\". This attribute is a test locator, not a styling requirement. Keep the host framework and React major version. Preserve unrelated content, layout, images and functionality; scope donor CSS to prevent host regressions. Never substitute a placeholder or stand-in for the requested component. Do not fetch or create backend services.\nFrozen acceptance criteria (same in both conditions):\n{\n  \"selector\": \"[data-fe-transfer=\\\"study1-navbar\\\"]\",\n  \"preserve\": [\n    {\n      \"selector\": \"h2:has-text(\\\"Front-End Developer\\\")\",\n      \"text\": \"Front-End Developer\"\n    },\n    {\n      \"selector\": \"h1:has-text(\\\"Mohammed Rakib Gazi\\\")\",\n      \"text\": \"Mohammed Rakib Gazi\"\n    }\n  ],\n  \"assertions\": [],\n  \"interactive\": false,\n  \"actions\": []\n}",
    "acceptance": {
     "selector": "[data-fe-transfer=\"study1-navbar\"]",
     "preserve": [
      {
-      "selector": "h2:has-text(\"ZamanDev\")",
-      "text": "ZamanDev"
+      "selector": "h2:has-text(\"Front-End Developer\")",
+      "text": "Front-End Developer"
+     },
+     {
+      "selector": "h1:has-text(\"Mohammed Rakib Gazi\")",
+      "text": "Mohammed Rakib Gazi"
      }
     ],
     "assertions": [],

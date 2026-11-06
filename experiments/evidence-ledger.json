@@ -81,7 +81,7 @@
    },
    "status": "study",
    "title": "Study 1: navbar, Next.js donor into a React site",
-   "what": "Frozen pipeline (port v4 + adaptive), ~30 fresh tasks, agent alone vs FusionEdges, 2 runs each, gemini-3.5-flash-lite, blind review of a sample. See experiments/study-1/PLAN.md."
+   "what": "Frozen pipeline (port v4 + adaptive), ~30 fresh tasks, agent alone vs FusionEdges, 2 runs each, gemini-3.5-flash-lite, blind review of a sample. See experiments/STUDY-1-PLAN.md."
   }
  ]
 }

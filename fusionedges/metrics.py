@@ -227,7 +227,7 @@ def backfill() -> int:
             continue
         for k, v in prog.items():
             if not k.startswith("pair|") and isinstance(v, str):
-                exp.setdefault(v, f.stem)
+                exp.setdefault(v, f.stem.split(".shard-")[0])
     for rid in ids:
         rec = store.load(rid)
         if rec and save(rec, (exp.get(rid) or "").split(" [")[0]):

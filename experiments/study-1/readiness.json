@@ -544,6 +544,144 @@
     }
    ],
    "ok": false
+  },
+  "https://github.com/prerna12github/Personal-Portfolio/tree/7c3ae8da0251960af1d584f7744d2de9a6562db6": {
+   "build_tool": "vite",
+   "nav_file_exists": true,
+   "page": [
+    {
+     "viewport": "desktop",
+     "errors": [],
+     "problems": []
+    },
+    {
+     "viewport": "mobile",
+     "errors": [],
+     "problems": []
+    }
+   ],
+   "ok": true
+  },
+  "https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93": {
+   "build_tool": "vite",
+   "nav_file_exists": true,
+   "page": [
+    {
+     "viewport": "desktop",
+     "errors": [],
+     "problems": []
+    },
+    {
+     "viewport": "mobile",
+     "errors": [],
+     "problems": []
+    }
+   ],
+   "ok": true
+  },
+  "https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3": {
+   "build_tool": "react-scripts",
+   "nav_file_exists": true,
+   "page": [
+    {
+     "viewport": "desktop",
+     "errors": [],
+     "problems": []
+    },
+    {
+     "viewport": "mobile",
+     "errors": [],
+     "problems": []
+    }
+   ],
+   "ok": true
+  },
+  "https://github.com/nahidhk/Github-api-Portfolio/tree/b3cf76c71d6ece48520b0f5e5e1ec87fd3b74be6": {
+   "build_tool": "react-scripts",
+   "nav_file_exists": true,
+   "page": [
+    {
+     "viewport": "desktop",
+     "errors": [],
+     "problems": []
+    },
+    {
+     "viewport": "mobile",
+     "errors": [],
+     "problems": []
+    }
+   ],
+   "ok": true
+  },
+  "https://github.com/axelfhagen/first-website/tree/7432262c2cdbb7b96ddfc78f6bd6787277af4206": {
+   "build_tool": "vite",
+   "nav_file_exists": true,
+   "page": [
+    {
+     "viewport": "desktop",
+     "errors": [],
+     "problems": []
+    },
+    {
+     "viewport": "mobile",
+     "errors": [],
+     "problems": []
+    }
+   ],
+   "ok": true
+  },
+  "https://github.com/Technical-Club-Flux-SATI/FLUX-FRONTEND/tree/01d23d84c8d50efec68e4e179b0c2c24fa310b5e": {
+   "build_tool": "vite",
+   "nav_file_exists": true,
+   "page": [
+    {
+     "viewport": "desktop",
+     "errors": [
+      "console: Missing property"
+     ],
+     "problems": []
+    },
+    {
+     "viewport": "mobile",
+     "errors": [],
+     "problems": []
+    }
+   ],
+   "ok": true
+  },
+  "https://github.com/suryaaxc/Portfolio/tree/009c14af0207e27cf29c2296618c856399739be2": {
+   "build_tool": "vite",
+   "nav_file_exists": true,
+   "page": [
+    {
+     "viewport": "desktop",
+     "errors": [],
+     "problems": []
+    },
+    {
+     "viewport": "mobile",
+     "errors": [],
+     "problems": []
+    }
+   ],
+   "ok": true
+  },
+  "https://github.com/rakib-gazi/PortfolioReact/tree/abd8da8f1d6e90cf9fd77a6a6b0bef97f9d8cf9a": {
+   "build_tool": "vite",
+   "nav_file_exists": true,
+   "page": [
+    {
+     "viewport": "desktop",
+     "errors": [],
+     "problems": []
+    },
+    {
+     "viewport": "mobile",
+     "errors": [],
+     "problems": []
+    }
+   ],
+   "ok": true
   }
  },
  "donors": {

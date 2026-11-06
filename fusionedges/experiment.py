@@ -58,6 +58,18 @@ class QuotaReached(RuntimeError):
 QUOTA = re.compile(r"quota|rate limit|429|resource.?exhausted|too many requests|503|high demand|overloaded|temporarily unavailable", re.I)  # also provider outages: redo later, never a result
 
 
+def _shard():
+    """FUSIONEDGES_SHARD="k/n" (1 <= k <= n): run only every n-th task, starting at task k. None when unset."""
+    import os
+    v = os.environ.get("FUSIONEDGES_SHARD", "").strip()
+    if not v:
+        return None
+    k, n = (int(x) for x in v.split("/"))
+    if not 1 <= k <= n:
+        raise ValueError("FUSIONEDGES_SHARD must be k/n with 1 <= k <= n")
+    return k, n
+
+
 def _progress_path(name: str) -> Path:
     from . import paths
     return paths.HOME / "experiments" / "progress" / f"{re.sub(r'[^A-Za-z0-9._-]+', '_', name)}.json"
@@ -73,12 +85,18 @@ def _run(spec: dict, log, conditions, repeats, seed, build) -> list:
     conditions = conditions or spec.get("conditions") or ["prompt", "report"]
     repeats = repeats or spec.get("repeats") or 1
     name = spec.get("name") or "experiment"
-    prog_file = _progress_path(name)
-    progress = json.loads(prog_file.read_text()) if prog_file.exists() else {}
+    base_prog = prog_file = _progress_path(name)
+    shard = _shard()            # (k, n): this worker runs tasks k, k+n, k+2n, ... (FUSIONEDGES_SHARD="k/n")
+    if shard:
+        prog_file = base_prog.with_name(f"{base_prog.stem}.shard-{shard[0]}-of-{shard[1]}.json")
+    progress = {}
+    for f in [base_prog, *sorted(base_prog.parent.glob(f"{base_prog.stem}.shard-*-of-*.json"))]:
+        if f.exists():          # every worker sees what all workers finished, but writes only its own file
+            progress.update(json.loads(f.read_text()))
     if spec.get("evidence_version"):
         from .evidence import digest
         identity = digest({"spec": spec, "conditions": conditions, "repeats": repeats, "seed": seed, "build": build})
-        lock = prog_file.with_suffix(".manifest.json")
+        lock = base_prog.with_suffix(".manifest.json")
         if lock.exists() and json.loads(lock.read_text())["sha256"] != identity:
             raise ValueError("Experiment changed since start; use a new name")
         lock.parent.mkdir(parents=True, exist_ok=True)
@@ -86,7 +104,8 @@ def _run(spec: dict, log, conditions, repeats, seed, build) -> list:
     runs_in = lambda: sum(1 for k in progress if not k.startswith("pair|"))   # noqa: E731
     done_before = runs_in()
     total = repeats * len(spec["tasks"]) * len(conditions)
-    log(f"{name}: {total} runs planned, {done_before} already done" + (" (resuming)" if done_before else ""))
+    log(f"{name}: {total} runs planned, {done_before} already done" + (" (resuming)" if done_before else "")
+        + (f"; worker {shard[0]} of {shard[1]} runs tasks {shard[0]}, {shard[0] + shard[1]}, ..." if shard else ""))
 
     def save_progress():
         prog_file.parent.mkdir(parents=True, exist_ok=True)
@@ -96,6 +115,8 @@ def _run(spec: dict, log, conditions, repeats, seed, build) -> list:
     stop = None
     for rep in range(repeats):
         for t_i, task in enumerate(spec["tasks"], 1):
+            if shard and (t_i - 1) % shard[1] != shard[0] - 1:
+                continue
             comp = task.get("component", "navbar")
             order = list(conditions)
             # randomized but reproducible run order (proposal, "Runs and controls"): the same on every resume
@@ -117,7 +138,7 @@ def _run(spec: dict, log, conditions, repeats, seed, build) -> list:
                 params = {"mode": mode, "edit": edit, "source": task["source"], "donor": task["donor"], "add_component": True,
                           "component": comp, "prompt": task.get("prompt") or default_prompt(False, False, comp),
                           "build": build, "auto_compare": False, "experiment": name, "acceptance": task.get("acceptance"), "source_setup": task.get("source_setup"), "constraints": task.get("constraints"), "component_inputs": task.get("component_inputs")}
-                requested_id = f"{time.strftime('%Y%m%d-%H%M%S')}-{cond.replace('+', '-')}"
+                requested_id = f"{time.strftime('%Y%m%d-%H%M%S')}-{cond.replace('+', '-')}" + (f"-w{shard[0]}" if shard else "")
                 if spec.get("evidence_version"):
                     with prog_file.with_suffix(".attempts.jsonl").open("a") as audit:
                         audit.write(json.dumps({"event": "started", "cell": key, "run_id": requested_id, "condition": cond}) + "\n")

@@ -1,0 +1,4986 @@
+{
+ "made": "2026-11-06",
+ "queries": [
+  "react vite language:JavaScript pushed:2026-10-01..2026-11-05 fork:false archived:false",
+  "react portfolio language:JavaScript pushed:2026-10-01..2026-11-05 fork:false archived:false",
+  "react website language:JavaScript pushed:2026-10-01..2026-11-05 fork:false archived:false"
+ ],
+ "seed": 261103,
+ "rule": "(frozen here, recorded in experiments/study-1/candidates.json):\n  1. GitHub repository search QUERIES below (pushed in the study window, not forks, not archived).\n  2. The union of results is sorted by full name, then shuffled with the study seed (261103).\n  3. Candidates are tried in that order. A candidate is skipped if it was ever used in any FusionEdges task file,\n     is not a React site built with Vite or Create React App, uses Next.js, or has no navbar/nav/header file in src/.\n  4. A candidate must build, and its first page must show 2 headings (h1-h3, outside nav/header/footer, exactly once,\n     visible) at 1280px and 390px under the study's own browser check. Those 2 headings become its preserved texts.\n  5. The first passing candidates replace the failed hosts in task-file order.",
+ "order": [
+  {
+   "full_name": "manufao/toonhub-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T10:43:30Z",
+   "size_kb": 367
+  },
+  {
+   "full_name": "prerna12github/Personal-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T15:42:56Z",
+   "size_kb": 11229
+  },
+  {
+   "full_name": "0xCybri-313/react-starter-project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T17:43:07Z",
+   "size_kb": 7905
+  },
+  {
+   "full_name": "RuslanMustafin87/react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T14:09:34Z",
+   "size_kb": 54
+  },
+  {
+   "full_name": "Kuberwastaken/Kuberwastaken.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T09:34:45Z",
+   "size_kb": 98164
+  },
+  {
+   "full_name": "Darzjohn/Portfolio-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T03:27:22Z",
+   "size_kb": 1173
+  },
+  {
+   "full_name": "MMansy19/E-Commerce-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T20:05:23Z",
+   "size_kb": 80327
+  },
+  {
+   "full_name": "callibra/Personal-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T01:18:09Z",
+   "size_kb": 8881
+  },
+  {
+   "full_name": "chelluanjusri-glitch/foodexpress-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T05:01:31Z",
+   "size_kb": 11411
+  },
+  {
+   "full_name": "SyedMuhammadImad/react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T20:07:49Z",
+   "size_kb": 26
+  },
+  {
+   "full_name": "gabrielvasc06/barbearia_web",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T23:24:32Z",
+   "size_kb": 26708
+  },
+  {
+   "full_name": "Fabian-Gams/Erste-React_Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T13:41:23Z",
+   "size_kb": 11544
+  },
+  {
+   "full_name": "codewithmuh/fable5-websites",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T04:18:38Z",
+   "size_kb": 1625
+  },
+  {
+   "full_name": "As-Raparigas-do-Codigo/ardc-website",
+   "default_branch": "dev",
+   "pushed_at": "2026-11-05T15:32:16Z",
+   "size_kb": 187170
+  },
+  {
+   "full_name": "shushaykebedew/sheqlee-admin-panel",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T14:48:26Z",
+   "size_kb": 1937
+  },
+  {
+   "full_name": "bhavyasachula/PortfolioReact",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T18:26:00Z",
+   "size_kb": 38944
+  },
+  {
+   "full_name": "giasinguyen/devfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T09:54:09Z",
+   "size_kb": 8012
+  },
+  {
+   "full_name": "ZenDem77/React-Website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-10T09:15:44Z",
+   "size_kb": 38
+  },
+  {
+   "full_name": "aniruddhaadak80/vite-react-project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T10:46:14Z",
+   "size_kb": 107
+  },
+  {
+   "full_name": "reactjs/zh-hans.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T02:04:36Z",
+   "size_kb": 180220
+  },
+  {
+   "full_name": "RichardGuo24/ReactPortfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T04:23:46Z",
+   "size_kb": 3773
+  },
+  {
+   "full_name": "luizadaso/Portfolio-Web",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T17:57:01Z",
+   "size_kb": 9780
+  },
+  {
+   "full_name": "dpla/dpla-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T21:03:15Z",
+   "size_kb": 98955
+  },
+  {
+   "full_name": "naveennagarajan34/react-vite-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T19:14:49Z",
+   "size_kb": 3342
+  },
+  {
+   "full_name": "jimGJW/vite-react-demo",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T06:02:28Z",
+   "size_kb": 41004
+  },
+  {
+   "full_name": "CodeWithSukhwinder/EcommerceWebsite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T18:42:45Z",
+   "size_kb": 132360
+  },
+  {
+   "full_name": "EasyWebDev123/Car-Website-with-ReactJS",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T15:24:45Z",
+   "size_kb": 10740
+  },
+  {
+   "full_name": "sachinnayak7017/sachin-portfolio-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T15:39:43Z",
+   "size_kb": 144
+  },
+  {
+   "full_name": "BMW-CCA-PSR/bmwccapsr-website-gatsby",
+   "default_branch": "master",
+   "pushed_at": "2026-10-07T07:36:48Z",
+   "size_kb": 22786
+  },
+  {
+   "full_name": "nahidhk/Github-api-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T05:08:11Z",
+   "size_kb": 189
+  },
+  {
+   "full_name": "axelfhagen/first-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T13:24:07Z",
+   "size_kb": 638519
+  },
+  {
+   "full_name": "Technical-Club-Flux-SATI/FLUX-FRONTEND",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T16:02:28Z",
+   "size_kb": 327048
+  },
+  {
+   "full_name": "kyrie25/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T12:59:20Z",
+   "size_kb": 20444
+  },
+  {
+   "full_name": "miteshtagadiya/microfrontend-react",
+   "default_branch": "master",
+   "pushed_at": "2026-11-01T15:16:49Z",
+   "size_kb": 2280
+  },
+  {
+   "full_name": "Rathish-devoloper/Rathish-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T11:21:58Z",
+   "size_kb": 1796
+  },
+  {
+   "full_name": "Shivam-Sharma-1/3D-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T06:10:38Z",
+   "size_kb": 32422
+  },
+  {
+   "full_name": "LittleCodr/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T07:00:41Z",
+   "size_kb": 3098
+  },
+  {
+   "full_name": "reactjs/pt-br.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T03:10:02Z",
+   "size_kb": 174135
+  },
+  {
+   "full_name": "CREATE-Conference/create-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T00:28:52Z",
+   "size_kb": 1725917
+  },
+  {
+   "full_name": "MuhammadLuthfi2003/portfolio-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-07T06:58:40Z",
+   "size_kb": 93663
+  },
+  {
+   "full_name": "suryaaxc/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T06:56:11Z",
+   "size_kb": 267
+  },
+  {
+   "full_name": "m4rri4nne/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-02T15:24:46Z",
+   "size_kb": 187
+  },
+  {
+   "full_name": "qbreader/website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T13:34:15Z",
+   "size_kb": 5731
+  },
+  {
+   "full_name": "HallidayInc/HallidayApiPrivyReactExamples",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T21:10:36Z",
+   "size_kb": 124
+  },
+  {
+   "full_name": "rakib-gazi/PortfolioReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T03:26:04Z",
+   "size_kb": 3114
+  },
+  {
+   "full_name": "kooroosh1363/REACT_PORTFOLIO_2",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T19:23:24Z",
+   "size_kb": 810
+  },
+  {
+   "full_name": "Echo-by-Reaclyse/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T07:12:35Z",
+   "size_kb": 22038
+  },
+  {
+   "full_name": "Pooja8806/react-shopping-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T06:22:29Z",
+   "size_kb": 204
+  },
+  {
+   "full_name": "ivanramirez-git/ivanramirez-git",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T15:18:12Z",
+   "size_kb": 46241
+  },
+  {
+   "full_name": "timusumit/sumit-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T16:35:35Z",
+   "size_kb": 48
+  },
+  {
+   "full_name": "AmaanLucky/PortfolioReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T10:09:01Z",
+   "size_kb": 846
+  },
+  {
+   "full_name": "ChYuth/Assignmeng",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T16:17:13Z",
+   "size_kb": 12494
+  },
+  {
+   "full_name": "shubh100802/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T16:40:43Z",
+   "size_kb": 18391
+  },
+  {
+   "full_name": "goshy29/portfolio-project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T11:06:46Z",
+   "size_kb": 7983
+  },
+  {
+   "full_name": "24davidis-create/aurevia-estates-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T02:42:26Z",
+   "size_kb": 2613
+  },
+  {
+   "full_name": "ibrahimsaleem/portfolio-project-updated",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T04:09:13Z",
+   "size_kb": 34082
+  },
+  {
+   "full_name": "elizabthpazp/intera-ui",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T22:54:24Z",
+   "size_kb": 6003
+  },
+  {
+   "full_name": "Izzo047/weatherly-dashboard",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T07:51:11Z",
+   "size_kb": 149
+  },
+  {
+   "full_name": "benjaminjupin/hello-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-18T04:55:18Z",
+   "size_kb": 604
+  },
+  {
+   "full_name": "ahmed-ashar/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T14:26:35Z",
+   "size_kb": 9845
+  },
+  {
+   "full_name": "SachinGaikwad2204/my-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T20:46:06Z",
+   "size_kb": 607
+  },
+  {
+   "full_name": "HazemAhmedSaad/react-vite-ecommerce",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T22:30:30Z",
+   "size_kb": 26576
+  },
+  {
+   "full_name": "Clay-hush/Vite-React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T17:59:06Z",
+   "size_kb": 10
+  },
+  {
+   "full_name": "oyvhov/Tunet",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T09:40:04Z",
+   "size_kb": 10597
+  },
+  {
+   "full_name": "M-Mikran-Sandhu/M-Mikran-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T18:29:23Z",
+   "size_kb": 77499
+  },
+  {
+   "full_name": "tiagofdias/Website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T10:56:29Z",
+   "size_kb": 112936
+  },
+  {
+   "full_name": "genes2me-code/react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T10:42:53Z",
+   "size_kb": 21379
+  },
+  {
+   "full_name": "satyakiran29/Aniset_Web",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T07:19:37Z",
+   "size_kb": 4639
+  },
+  {
+   "full_name": "TheMixas/Gossip",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T00:42:47Z",
+   "size_kb": 39234
+  },
+  {
+   "full_name": "jnreis03/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T15:02:49Z",
+   "size_kb": 873
+  },
+  {
+   "full_name": "Avinava/simple-vite-react-express",
+   "default_branch": "master",
+   "pushed_at": "2026-10-06T16:38:23Z",
+   "size_kb": 5328
+  },
+  {
+   "full_name": "aakashpuree/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T13:32:55Z",
+   "size_kb": 1513
+  },
+  {
+   "full_name": "buraktnrvrdi/buraktnrvrdi.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T10:03:14Z",
+   "size_kb": 9634
+  },
+  {
+   "full_name": "ahmadalzein1/zeintyres-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T06:21:55Z",
+   "size_kb": 3198
+  },
+  {
+   "full_name": "Umerjamshaid/Mac_OS_Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T17:59:34Z",
+   "size_kb": 255668
+  },
+  {
+   "full_name": "Shravanikhot14/my-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T17:57:55Z",
+   "size_kb": 151
+  },
+  {
+   "full_name": "Lanny-MacMillan/dev_portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T02:45:44Z",
+   "size_kb": 55950
+  },
+  {
+   "full_name": "asdbek1/react-vite-asadbek",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T12:47:13Z",
+   "size_kb": 47
+  },
+  {
+   "full_name": "piyush97/GitCompete",
+   "default_branch": "master",
+   "pushed_at": "2026-11-01T13:28:39Z",
+   "size_kb": 3723
+  },
+  {
+   "full_name": "suhas-sunder/EmojiKitchenGame-Open-Source",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T01:33:59Z",
+   "size_kb": 3368
+  },
+  {
+   "full_name": "Jayant-1/3D-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T08:48:42Z",
+   "size_kb": 34246
+  },
+  {
+   "full_name": "sousabot/React-vite-deploy",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T20:55:40Z",
+   "size_kb": 96019
+  },
+  {
+   "full_name": "jatinag2/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T17:23:02Z",
+   "size_kb": 13948
+  },
+  {
+   "full_name": "nitinjangra/react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T15:15:09Z",
+   "size_kb": 44
+  },
+  {
+   "full_name": "aulanchik/vite-react-ts",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T21:17:53Z",
+   "size_kb": 261
+  },
+  {
+   "full_name": "shoepack/cdportfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-07T01:22:09Z",
+   "size_kb": 9756
+  },
+  {
+   "full_name": "shubham-kumar145/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T12:06:11Z",
+   "size_kb": 42275
+  },
+  {
+   "full_name": "kiranvmohan/react_portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-20T12:25:45Z",
+   "size_kb": 525
+  },
+  {
+   "full_name": "Kelvin-bot-bit/K-Hub-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T22:20:00Z",
+   "size_kb": 7728
+  },
+  {
+   "full_name": "ckjo1991/ckjobcena-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T03:25:42Z",
+   "size_kb": 106260
+  },
+  {
+   "full_name": "krishnaborude/My-protfolio-2",
+   "default_branch": "master",
+   "pushed_at": "2026-11-02T05:54:42Z",
+   "size_kb": 53969
+  },
+  {
+   "full_name": "Vassu-123/portfolio-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T18:23:02Z",
+   "size_kb": 133
+  },
+  {
+   "full_name": "jackie-dai/personal-website-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T19:20:03Z",
+   "size_kb": 1588
+  },
+  {
+   "full_name": "alcapitan/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T16:14:55Z",
+   "size_kb": 253
+  },
+  {
+   "full_name": "arunike/arunike.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T04:10:53Z",
+   "size_kb": 216827
+  },
+  {
+   "full_name": "0xrphl/Data-Analyst-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T21:29:18Z",
+   "size_kb": 672460
+  },
+  {
+   "full_name": "Tosif2230/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T07:07:05Z",
+   "size_kb": 5007
+  },
+  {
+   "full_name": "skullboypl/cs2-weapon-paint-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-17T16:20:56Z",
+   "size_kb": 21671
+  },
+  {
+   "full_name": "Vikktor93/vetChiloe",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T21:00:11Z",
+   "size_kb": 3300
+  },
+  {
+   "full_name": "Sawachanamandakith/Glowlanka_UI",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T18:56:37Z",
+   "size_kb": 70
+  },
+  {
+   "full_name": "ErickOmar4/t3_act4_react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T16:38:24Z",
+   "size_kb": 137
+  },
+  {
+   "full_name": "Pr1nce-Raj/ByteShop",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T17:56:24Z",
+   "size_kb": 438
+  },
+  {
+   "full_name": "colinauyeung/website-react",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T21:03:59Z",
+   "size_kb": 96387
+  },
+  {
+   "full_name": "muhammad-arham-dev/Personal-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T10:32:45Z",
+   "size_kb": 980
+  },
+  {
+   "full_name": "reactjs/mk.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T11:35:07Z",
+   "size_kb": 172221
+  },
+  {
+   "full_name": "riyaz942/web-portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T09:32:49Z",
+   "size_kb": 161871
+  },
+  {
+   "full_name": "Hassan0086/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T19:08:25Z",
+   "size_kb": 99
+  },
+  {
+   "full_name": "jenkins-infra/plugin-site",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T12:42:23Z",
+   "size_kb": 60070
+  },
+  {
+   "full_name": "Abilash-Kumar18/my-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T14:03:19Z",
+   "size_kb": 68155
+  },
+  {
+   "full_name": "reactjs/bn.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T00:17:30Z",
+   "size_kb": 172352
+  },
+  {
+   "full_name": "notionnext-org/NotionNext",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T08:57:48Z",
+   "size_kb": 273428
+  },
+  {
+   "full_name": "shubham-raj-dev/my-portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-04T18:36:56Z",
+   "size_kb": 4223
+  },
+  {
+   "full_name": "AmirPhenomenal/fake-chat",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T09:53:58Z",
+   "size_kb": 1690
+  },
+  {
+   "full_name": "Narendra-9/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T09:35:00Z",
+   "size_kb": 52586
+  },
+  {
+   "full_name": "Anubhavjha10/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T11:25:15Z",
+   "size_kb": 22188
+  },
+  {
+   "full_name": "nardos-tsige/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T11:03:15Z",
+   "size_kb": 532
+  },
+  {
+   "full_name": "eveoyarzov-code/hito1",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T17:44:05Z",
+   "size_kb": 2420
+  },
+  {
+   "full_name": "smkumarmishra/react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T12:09:12Z",
+   "size_kb": 7494
+  },
+  {
+   "full_name": "OpenCodeChicago/hacktoberfest-2025-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T16:36:51Z",
+   "size_kb": 85364
+  },
+  {
+   "full_name": "Murgwell/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-10T09:15:31Z",
+   "size_kb": 686
+  },
+  {
+   "full_name": "elvinalv/React-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T18:49:58Z",
+   "size_kb": 45
+  },
+  {
+   "full_name": "Phoenix-NSEC/phoenix-react-app",
+   "default_branch": "prod",
+   "pushed_at": "2026-11-03T14:31:59Z",
+   "size_kb": 44569
+  },
+  {
+   "full_name": "ankitmor96/React_Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T05:41:59Z",
+   "size_kb": 244
+  },
+  {
+   "full_name": "halekss/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T10:15:19Z",
+   "size_kb": 67084
+  },
+  {
+   "full_name": "Kleinnnn1/portfolio-kenn",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T01:00:00Z",
+   "size_kb": 8441
+  },
+  {
+   "full_name": "theshyam14581/shyam-react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T03:59:29Z",
+   "size_kb": 5033
+  },
+  {
+   "full_name": "RiturajKumarDev/Portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-14T17:48:04Z",
+   "size_kb": 8697
+  },
+  {
+   "full_name": "logangarbacki/react-portfolio-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T04:48:21Z",
+   "size_kb": 1608
+  },
+  {
+   "full_name": "sileneer/awesome-portfolio-page-react",
+   "default_branch": "master",
+   "pushed_at": "2026-11-04T15:26:00Z",
+   "size_kb": 2787
+  },
+  {
+   "full_name": "SRAVANDAMERA/Shopping-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T06:27:06Z",
+   "size_kb": 41
+  },
+  {
+   "full_name": "codebucks27/wibe-studio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T12:01:18Z",
+   "size_kb": 16100
+  },
+  {
+   "full_name": "webdevamin/webdevamin",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T02:28:30Z",
+   "size_kb": 31631
+  },
+  {
+   "full_name": "maariogutierrez/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T12:30:07Z",
+   "size_kb": 18882
+  },
+  {
+   "full_name": "Jwana24/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T07:24:38Z",
+   "size_kb": 46385
+  },
+  {
+   "full_name": "Harshitha0501/harshitha-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T07:58:13Z",
+   "size_kb": 1881
+  },
+  {
+   "full_name": "vishaljadhav207/React-Project-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T15:09:18Z",
+   "size_kb": 3180
+  },
+  {
+   "full_name": "uroojismail48/Urooj-Ismail-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T21:12:46Z",
+   "size_kb": 63
+  },
+  {
+   "full_name": "G-Q-T/belajar-vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T12:00:40Z",
+   "size_kb": 82
+  },
+  {
+   "full_name": "treeverse/dvc.org",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T03:33:39Z",
+   "size_kb": 376339
+  },
+  {
+   "full_name": "anakha12/react-vite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-13T09:49:52Z",
+   "size_kb": 47
+  },
+  {
+   "full_name": "afahimi/afahimi.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T01:23:44Z",
+   "size_kb": 30301
+  },
+  {
+   "full_name": "HyeonjunSon/My_Portfolio_website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T04:51:00Z",
+   "size_kb": 87713
+  },
+  {
+   "full_name": "jithindevoffice-hue/madecaan-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T06:46:58Z",
+   "size_kb": 48075
+  },
+  {
+   "full_name": "user1-prajwal/syncra",
+   "default_branch": "main",
+   "pushed_at": "2026-10-18T06:04:16Z",
+   "size_kb": 2323
+  },
+  {
+   "full_name": "himanshudhkd/himanshu-portfolio-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T06:42:54Z",
+   "size_kb": 1410
+  },
+  {
+   "full_name": "ched-dev/ched.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T00:07:21Z",
+   "size_kb": 10193
+  },
+  {
+   "full_name": "wisuwo/wis",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T04:42:32Z",
+   "size_kb": 446442
+  },
+  {
+   "full_name": "welluin/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T17:57:43Z",
+   "size_kb": 33
+  },
+  {
+   "full_name": "back99/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T21:27:26Z",
+   "size_kb": 5240
+  },
+  {
+   "full_name": "svenfinger/website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T20:36:51Z",
+   "size_kb": 105970
+  },
+  {
+   "full_name": "mkkapadi12/vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T07:06:52Z",
+   "size_kb": 223
+  },
+  {
+   "full_name": "kooroosh1363/REACT_portfolio_website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T10:21:15Z",
+   "size_kb": 1815
+  },
+  {
+   "full_name": "ArTiK-oss/Shop_Vite-React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T19:27:28Z",
+   "size_kb": 1429
+  },
+  {
+   "full_name": "ahmadjawad533/my-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T13:21:25Z",
+   "size_kb": 108553
+  },
+  {
+   "full_name": "dsbalico/dsfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T06:22:07Z",
+   "size_kb": 2978
+  },
+  {
+   "full_name": "Shaun520/interactive-3d-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T10:52:31Z",
+   "size_kb": 529328
+  },
+  {
+   "full_name": "reactjs/react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T01:36:35Z",
+   "size_kb": 197894
+  },
+  {
+   "full_name": "Varun02274/react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T03:58:22Z",
+   "size_kb": 44
+  },
+  {
+   "full_name": "Santozs2/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T10:37:33Z",
+   "size_kb": 6667
+  },
+  {
+   "full_name": "mvaibhav131/react-movie-app",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T15:42:24Z",
+   "size_kb": 1206
+  },
+  {
+   "full_name": "I-am-Tofunmi/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T14:58:46Z",
+   "size_kb": 3894
+  },
+  {
+   "full_name": "Hamza-Kahloon786/Lusion_3D_Project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T11:56:44Z",
+   "size_kb": 5065
+  },
+  {
+   "full_name": "Martynas-Mockapetris/React-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T12:42:17Z",
+   "size_kb": 3640
+  },
+  {
+   "full_name": "terotuomala/k8s-vite-react-example",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T11:57:04Z",
+   "size_kb": 3680
+  },
+  {
+   "full_name": "KanchireddygariNirmala/CollegeWebsite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T12:55:30Z",
+   "size_kb": 100845
+  },
+  {
+   "full_name": "Arian-Dane/My-Portfolio-room",
+   "default_branch": "main",
+   "pushed_at": "2026-10-02T19:16:56Z",
+   "size_kb": 241648
+  },
+  {
+   "full_name": "BasavarajHirur/react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T10:52:48Z",
+   "size_kb": 52
+  },
+  {
+   "full_name": "Amankumar021/reactVite_college",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T10:26:26Z",
+   "size_kb": 107
+  },
+  {
+   "full_name": "Aaqibhafeezkhan/DeHTML",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T01:19:50Z",
+   "size_kb": 192
+  },
+  {
+   "full_name": "NECC/necc-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T22:18:13Z",
+   "size_kb": 460711
+  },
+  {
+   "full_name": "Avi0408/ecommerce-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T08:44:43Z",
+   "size_kb": 36
+  },
+  {
+   "full_name": "kanthonyad/kanton-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T14:53:50Z",
+   "size_kb": 283128
+  },
+  {
+   "full_name": "Joseyk/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T11:00:07Z",
+   "size_kb": 4551
+  },
+  {
+   "full_name": "andygock/diff-text",
+   "default_branch": "master",
+   "pushed_at": "2026-10-23T08:57:13Z",
+   "size_kb": 1778
+  },
+  {
+   "full_name": "21031562/Practica_REACT-VITE",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T03:31:42Z",
+   "size_kb": 52
+  },
+  {
+   "full_name": "adil-hussa1n/react_portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T17:57:11Z",
+   "size_kb": 27115
+  },
+  {
+   "full_name": "lidazaiel-arc/Elearna-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T05:41:46Z",
+   "size_kb": 51
+  },
+  {
+   "full_name": "digiCoon/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T14:04:00Z",
+   "size_kb": 9274
+  },
+  {
+   "full_name": "ESWAR8357/React_Website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T01:51:51Z",
+   "size_kb": 41
+  },
+  {
+   "full_name": "HassanHashmi39/ReactJs-PortfolioWebsite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T07:27:26Z",
+   "size_kb": 6350
+  },
+  {
+   "full_name": "MohammadAbdullahAnsari/Portfolio-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T07:43:34Z",
+   "size_kb": 9740
+  },
+  {
+   "full_name": "htutmyataung549-lang/service-pro",
+   "default_branch": "master",
+   "pushed_at": "2026-10-14T02:50:53Z",
+   "size_kb": 1258
+  },
+  {
+   "full_name": "bbwlc/biztrips-2023-actions-aws-ec2",
+   "default_branch": "main",
+   "pushed_at": "2026-10-02T06:07:23Z",
+   "size_kb": 580
+  },
+  {
+   "full_name": "Techyrushi/ReactJs_CV",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T12:52:51Z",
+   "size_kb": 12855
+  },
+  {
+   "full_name": "Mudabbirarafat/mern-gym-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T15:43:24Z",
+   "size_kb": 6084
+  },
+  {
+   "full_name": "slau8/shannonlau.com",
+   "default_branch": "master",
+   "pushed_at": "2026-10-15T16:37:45Z",
+   "size_kb": 19279
+  },
+  {
+   "full_name": "troyyu527/ReactWebsite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T22:40:54Z",
+   "size_kb": 66647
+  },
+  {
+   "full_name": "ManiruzzamanAkash/EcommerceNext",
+   "default_branch": "master",
+   "pushed_at": "2026-10-15T16:34:23Z",
+   "size_kb": 6120
+  },
+  {
+   "full_name": "Nouman-Irfan/UCP-Faculty-Hub-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T17:20:42Z",
+   "size_kb": 9013
+  },
+  {
+   "full_name": "my828/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T03:27:44Z",
+   "size_kb": 326
+  },
+  {
+   "full_name": "meena3-png/react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T08:38:04Z",
+   "size_kb": 192
+  },
+  {
+   "full_name": "miteshtagadiya/miteshtagadiya",
+   "default_branch": "master",
+   "pushed_at": "2026-11-06T03:56:53Z",
+   "size_kb": 55633
+  },
+  {
+   "full_name": "kingofparadox/Fullstack2Prueva",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T16:04:35Z",
+   "size_kb": 4766
+  },
+  {
+   "full_name": "nitedani/vite-plugin-compiled-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T07:11:57Z",
+   "size_kb": 299
+  },
+  {
+   "full_name": "codebysoujanya/soujanya-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T15:01:16Z",
+   "size_kb": 48798
+  },
+  {
+   "full_name": "shivyansh2/3-D-Car-Rental-Site",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T19:55:46Z",
+   "size_kb": 6139
+  },
+  {
+   "full_name": "elizabethwamalwa148-hue/My-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T16:02:39Z",
+   "size_kb": 53
+  },
+  {
+   "full_name": "Heitorivonica/react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T17:24:11Z",
+   "size_kb": 80
+  },
+  {
+   "full_name": "FZOP-33/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T19:14:15Z",
+   "size_kb": 83998
+  },
+  {
+   "full_name": "kinngh/shopify-node-express-mongodb-app",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T16:05:39Z",
+   "size_kb": 496
+  },
+  {
+   "full_name": "artemkata2211/React-Vitest",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T10:37:32Z",
+   "size_kb": 38
+  },
+  {
+   "full_name": "JoannaBoby/React_Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T18:20:11Z",
+   "size_kb": 31511
+  },
+  {
+   "full_name": "Burlington1308/abacus_technologies",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T17:48:07Z",
+   "size_kb": 11861
+  },
+  {
+   "full_name": "sourav-07-s/CanienTech",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T19:30:49Z",
+   "size_kb": 2206
+  },
+  {
+   "full_name": "0mppula/portfolio-web-app",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T11:04:30Z",
+   "size_kb": 42884
+  },
+  {
+   "full_name": "anshmehta7x/portfolio-site",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T08:46:49Z",
+   "size_kb": 28139
+  },
+  {
+   "full_name": "hkmin3827/barleyssal-react-vite",
+   "default_branch": "master",
+   "pushed_at": "2026-11-05T04:00:08Z",
+   "size_kb": 5571
+  },
+  {
+   "full_name": "davdavcoco/react_portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T18:45:51Z",
+   "size_kb": 14101
+  },
+  {
+   "full_name": "Dandalamani/ecommerce-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T15:18:02Z",
+   "size_kb": 249
+  },
+  {
+   "full_name": "Lussskki/Samegrelo-Scout-Organization",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T18:03:15Z",
+   "size_kb": 64776
+  },
+  {
+   "full_name": "dcazabat/react-vite-memes",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T01:55:22Z",
+   "size_kb": 109
+  },
+  {
+   "full_name": "codedbyfefe/OMagabeane-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T14:33:28Z",
+   "size_kb": 377441
+  },
+  {
+   "full_name": "walissonjs/aula28_reactVitev2",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T13:54:52Z",
+   "size_kb": 53
+  },
+  {
+   "full_name": "emmanuel-oramulu/bookshelf",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T00:19:06Z",
+   "size_kb": 1919
+  },
+  {
+   "full_name": "indraaryaLabs/portfolio-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T01:22:55Z",
+   "size_kb": 36
+  },
+  {
+   "full_name": "RonnyKn/react-portfolio-2",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T05:27:41Z",
+   "size_kb": 10538
+  },
+  {
+   "full_name": "im-shourya/InsiderLogin",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T15:30:43Z",
+   "size_kb": 984
+  },
+  {
+   "full_name": "MascudMohamed/kdu-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T06:21:37Z",
+   "size_kb": 36314
+  },
+  {
+   "full_name": "bs-bhaskar/react-tailwind-personal-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T05:11:34Z",
+   "size_kb": 25058
+  },
+  {
+   "full_name": "sylvainflt/react-portfolio-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T09:14:02Z",
+   "size_kb": 131052
+  },
+  {
+   "full_name": "MarufAlAslam/react-vite-madrasa-management-system",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T20:56:15Z",
+   "size_kb": 1734
+  },
+  {
+   "full_name": "KodYazicam/awesome-developer-portfolios",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T13:12:44Z",
+   "size_kb": 57
+  },
+  {
+   "full_name": "maraudermohan/moreaboutmohan-ReactJS",
+   "default_branch": "master",
+   "pushed_at": "2026-10-07T16:40:42Z",
+   "size_kb": 134867
+  },
+  {
+   "full_name": "greentea524/vite-project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T15:43:08Z",
+   "size_kb": 6706
+  },
+  {
+   "full_name": "NetCoreTemplates/react-static",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T15:45:37Z",
+   "size_kb": 421
+  },
+  {
+   "full_name": "react4j/react4j.github.io",
+   "default_branch": "master",
+   "pushed_at": "2026-10-28T06:25:30Z",
+   "size_kb": 52649
+  },
+  {
+   "full_name": "ecmadao/hacknical",
+   "default_branch": "master",
+   "pushed_at": "2026-10-09T05:27:05Z",
+   "size_kb": 23452
+  },
+  {
+   "full_name": "Jenny3005/Trueportfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T11:00:37Z",
+   "size_kb": 11082
+  },
+  {
+   "full_name": "OzzyCzech/wticons",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T09:41:37Z",
+   "size_kb": 21146
+  },
+  {
+   "full_name": "TwiZzys/vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T18:34:16Z",
+   "size_kb": 45
+  },
+  {
+   "full_name": "adityaSrivastava29/adityasrivastava29.github.io",
+   "default_branch": "master",
+   "pushed_at": "2026-10-23T11:14:54Z",
+   "size_kb": 19274
+  },
+  {
+   "full_name": "bhagatsaurabh/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T21:07:19Z",
+   "size_kb": 35195
+  },
+  {
+   "full_name": "bittuvwxyz/reactjs-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T04:20:20Z",
+   "size_kb": 196
+  },
+  {
+   "full_name": "saaddkhann/saadfurniture",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T08:17:06Z",
+   "size_kb": 33337
+  },
+  {
+   "full_name": "Hans774882968/teaching-plan-analytic-geometry",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T16:13:31Z",
+   "size_kb": 63027
+  },
+  {
+   "full_name": "Niroop8305/Sparkathon-2025---website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T16:13:46Z",
+   "size_kb": 2389
+  },
+  {
+   "full_name": "linyuchao123/jizhongju-web",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T09:25:13Z",
+   "size_kb": 75278
+  },
+  {
+   "full_name": "fms-mn/-react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T11:14:31Z",
+   "size_kb": 11013
+  },
+  {
+   "full_name": "Aliyaconteh/my-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T18:12:22Z",
+   "size_kb": 3348
+  },
+  {
+   "full_name": "AlcariaJoshua/React-vite-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T12:51:37Z",
+   "size_kb": 21
+  },
+  {
+   "full_name": "ideav/backlogram",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T11:22:45Z",
+   "size_kb": 127274
+  },
+  {
+   "full_name": "qeihannn/macbook-3d_model-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T14:16:10Z",
+   "size_kb": 39093
+  },
+  {
+   "full_name": "reactjs/ta.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T04:10:24Z",
+   "size_kb": 172177
+  },
+  {
+   "full_name": "charlotte901/aiquos",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T07:43:44Z",
+   "size_kb": 118751
+  },
+  {
+   "full_name": "sanidhyy/3d_portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T14:45:54Z",
+   "size_kb": 37445
+  },
+  {
+   "full_name": "preciousakams/portfolio-react-vite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-20T21:51:11Z",
+   "size_kb": 15008
+  },
+  {
+   "full_name": "UCSDTT/ucsdtt-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-26T07:59:32Z",
+   "size_kb": 1069027
+  },
+  {
+   "full_name": "Kaycee276/Chesster",
+   "default_branch": "dev",
+   "pushed_at": "2026-11-01T10:13:56Z",
+   "size_kb": 9849
+  },
+  {
+   "full_name": "gofr-dev/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T09:42:27Z",
+   "size_kb": 12741
+  },
+  {
+   "full_name": "Vikram-sardiwal/react-open-source",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T02:34:55Z",
+   "size_kb": 129
+  },
+  {
+   "full_name": "NGauvin/finance-website-react",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T00:27:23Z",
+   "size_kb": 3053
+  },
+  {
+   "full_name": "dev-en-m/react-vite-todo",
+   "default_branch": "development",
+   "pushed_at": "2026-10-03T23:20:57Z",
+   "size_kb": 648
+  },
+  {
+   "full_name": "mazhar-khan17/Website_react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T20:26:17Z",
+   "size_kb": 1223
+  },
+  {
+   "full_name": "MuhammadUmar1237/React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T06:15:14Z",
+   "size_kb": 126
+  },
+  {
+   "full_name": "LohanL3F/PortfolioYuko-React",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T10:38:35Z",
+   "size_kb": 914897
+  },
+  {
+   "full_name": "im-shourya/insider-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T15:30:23Z",
+   "size_kb": 86
+  },
+  {
+   "full_name": "Etnim/GalleryWebsite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T13:33:06Z",
+   "size_kb": 1330259
+  },
+  {
+   "full_name": "mian-ali/MiStore",
+   "default_branch": "master",
+   "pushed_at": "2026-11-02T18:34:58Z",
+   "size_kb": 11975
+  },
+  {
+   "full_name": "Professional-Web-Developer/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T17:44:33Z",
+   "size_kb": 62469
+  },
+  {
+   "full_name": "Guilherme-Jardim/REACT-VITE",
+   "default_branch": "master",
+   "pushed_at": "2026-10-28T20:44:32Z",
+   "size_kb": 113
+  },
+  {
+   "full_name": "rajveeerr/10xAnswers",
+   "default_branch": "main",
+   "pushed_at": "2026-10-02T20:01:03Z",
+   "size_kb": 10003
+  },
+  {
+   "full_name": "Abbasali-1214/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T21:57:16Z",
+   "size_kb": 6018
+  },
+  {
+   "full_name": "GxAniket/AniketPortfolio-React",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T16:06:33Z",
+   "size_kb": 11704
+  },
+  {
+   "full_name": "holynova/holynova.github.io",
+   "default_branch": "master",
+   "pushed_at": "2026-11-02T15:12:20Z",
+   "size_kb": 440883
+  },
+  {
+   "full_name": "Pamusah/paul-react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T00:30:00Z",
+   "size_kb": 2151
+  },
+  {
+   "full_name": "basilmeer/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-11-02T13:30:04Z",
+   "size_kb": 34392
+  },
+  {
+   "full_name": "the-hideout/tarkov-dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T13:09:36Z",
+   "size_kb": 500000
+  },
+  {
+   "full_name": "Aaqibhafeezkhan/GameVault",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T15:32:28Z",
+   "size_kb": 197
+  },
+  {
+   "full_name": "KYKY62/website-porto",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T12:24:09Z",
+   "size_kb": 18538
+  },
+  {
+   "full_name": "lintaibai/TG",
+   "default_branch": "master",
+   "pushed_at": "2026-10-19T07:38:05Z",
+   "size_kb": 53280
+  },
+  {
+   "full_name": "nemo256/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-09T20:51:33Z",
+   "size_kb": 10445
+  },
+  {
+   "full_name": "ArshVermaGit/REELSPOT",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T07:45:12Z",
+   "size_kb": 4479
+  },
+  {
+   "full_name": "congnv0330/react-vite-ts",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T14:10:40Z",
+   "size_kb": 1513
+  },
+  {
+   "full_name": "greeshmasri999-cmd/FoodExpress-React-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T05:18:03Z",
+   "size_kb": 16
+  },
+  {
+   "full_name": "Venkey45R/React-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-17T10:58:35Z",
+   "size_kb": 185
+  },
+  {
+   "full_name": "Adi-Marathe/chaos-vault",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T06:14:42Z",
+   "size_kb": 154
+  },
+  {
+   "full_name": "KavyaPotluri1/vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T08:55:54Z",
+   "size_kb": 47
+  },
+  {
+   "full_name": "Sudarshan-Hegde/myportfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T05:30:21Z",
+   "size_kb": 21798
+  },
+  {
+   "full_name": "urmc-cornell/urmc-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T01:09:18Z",
+   "size_kb": 455337
+  },
+  {
+   "full_name": "oscarpoudel/my_react_portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T17:38:10Z",
+   "size_kb": 170467
+  },
+  {
+   "full_name": "Yusuke4869/React-Vite-Template",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T04:03:48Z",
+   "size_kb": 8819
+  },
+  {
+   "full_name": "sahilmyadav/traveling-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T02:52:20Z",
+   "size_kb": 14032
+  },
+  {
+   "full_name": "YoonMe105/ShopMMClothingWebsite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T09:27:51Z",
+   "size_kb": 1589
+  },
+  {
+   "full_name": "Harshx0828/hangmangame-vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T17:32:35Z",
+   "size_kb": 20
+  },
+  {
+   "full_name": "mdungdz/REACT-VITE-nmd",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T16:29:05Z",
+   "size_kb": 116
+  },
+  {
+   "full_name": "neetibut/react-app-starter",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T06:07:03Z",
+   "size_kb": 131
+  },
+  {
+   "full_name": "stavrosep97/React-Business-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T22:56:29Z",
+   "size_kb": 36905
+  },
+  {
+   "full_name": "Iamsdt/chess",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T19:21:04Z",
+   "size_kb": 12820
+  },
+  {
+   "full_name": "Luis-f3lps/vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T20:03:55Z",
+   "size_kb": 132
+  },
+  {
+   "full_name": "thinkphp/react-vite-bacsis-js",
+   "default_branch": "master",
+   "pushed_at": "2026-10-03T10:16:00Z",
+   "size_kb": 114
+  },
+  {
+   "full_name": "hamza01055/Portfolio-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T14:54:27Z",
+   "size_kb": 20962
+  },
+  {
+   "full_name": "shehari007/vitedash-vite-antd-dashboard-template",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T11:51:31Z",
+   "size_kb": 12032
+  },
+  {
+   "full_name": "metabrainz/bookbrainz-site",
+   "default_branch": "master",
+   "pushed_at": "2026-11-04T16:43:56Z",
+   "size_kb": 65058
+  },
+  {
+   "full_name": "codebucks27/The-Weirdos-NFT-Website-Starter-Code",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T12:03:15Z",
+   "size_kb": 1594
+  },
+  {
+   "full_name": "kt946/japanese-quiz-mern-app",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T14:33:18Z",
+   "size_kb": 1521
+  },
+  {
+   "full_name": "Glawther/calendario-aventuras-react",
+   "default_branch": "master",
+   "pushed_at": "2026-10-10T02:05:25Z",
+   "size_kb": 59
+  },
+  {
+   "full_name": "abdeltaehass/personal-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T19:02:20Z",
+   "size_kb": 2968
+  },
+  {
+   "full_name": "cristianyesidmquiroga-tech/react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-02T12:05:10Z",
+   "size_kb": 262
+  },
+  {
+   "full_name": "yash-jain-1/Courier-Tracking-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T05:31:44Z",
+   "size_kb": 464
+  },
+  {
+   "full_name": "sleiph/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T00:07:40Z",
+   "size_kb": 7593
+  },
+  {
+   "full_name": "felipeparaizoo/felipeparaizo.com.br",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T16:41:39Z",
+   "size_kb": 158831
+  },
+  {
+   "full_name": "danieltalik/Portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-28T23:15:30Z",
+   "size_kb": 13790
+  },
+  {
+   "full_name": "bayualexandria/sis-vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T15:36:32Z",
+   "size_kb": 936
+  },
+  {
+   "full_name": "VedanthR5/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T06:28:46Z",
+   "size_kb": 63028
+  },
+  {
+   "full_name": "USPCodeLabSanca/semana-de-recepcao-aos-calouros",
+   "default_branch": "dev",
+   "pushed_at": "2026-11-03T21:33:52Z",
+   "size_kb": 73141
+  },
+  {
+   "full_name": "JOYBOY-arch20/react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T07:54:27Z",
+   "size_kb": 965
+  },
+  {
+   "full_name": "TomatoToaster/Website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T21:45:50Z",
+   "size_kb": 42140
+  },
+  {
+   "full_name": "lestercardoz11/lestercardoz.in",
+   "default_branch": "master",
+   "pushed_at": "2026-10-18T23:27:31Z",
+   "size_kb": 3181
+  },
+  {
+   "full_name": "JoJosBizarreModdingCommunity/JoJosBizarreModdingCommunity.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T14:09:24Z",
+   "size_kb": 88386
+  },
+  {
+   "full_name": "nson84/react-vite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-08T08:55:11Z",
+   "size_kb": 40
+  },
+  {
+   "full_name": "sanaamouzahir/my-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T18:05:09Z",
+   "size_kb": 3557
+  },
+  {
+   "full_name": "hiroyuki12/vite-react-pages",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T15:15:58Z",
+   "size_kb": 1115
+  },
+  {
+   "full_name": "danishcodepy/WayHome",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T06:07:33Z",
+   "size_kb": 25080
+  },
+  {
+   "full_name": "KaioVinicios/portfolio-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T00:48:08Z",
+   "size_kb": 1298
+  },
+  {
+   "full_name": "elvinalv/ReactVite3",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T22:57:48Z",
+   "size_kb": 48
+  },
+  {
+   "full_name": "AngelRodriguezM/PortfolioReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T10:26:29Z",
+   "size_kb": 507
+  },
+  {
+   "full_name": "markydoodled/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T20:50:13Z",
+   "size_kb": 2882
+  },
+  {
+   "full_name": "ElJosecito/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T13:48:33Z",
+   "size_kb": 6795
+  },
+  {
+   "full_name": "Khushal-ag/react-template-viteJs",
+   "default_branch": "master",
+   "pushed_at": "2026-11-06T07:08:32Z",
+   "size_kb": 457
+  },
+  {
+   "full_name": "HarryMtv/create-frontstack",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T18:30:07Z",
+   "size_kb": 302
+  },
+  {
+   "full_name": "MarianoRDZ/website-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T23:14:19Z",
+   "size_kb": 4251
+  },
+  {
+   "full_name": "thinkphp/react-vite-router",
+   "default_branch": "master",
+   "pushed_at": "2026-10-16T11:46:18Z",
+   "size_kb": 138
+  },
+  {
+   "full_name": "amponce/archive-movie-browser",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T04:31:27Z",
+   "size_kb": 7041
+  },
+  {
+   "full_name": "setsuwww/Syalwa-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T09:00:25Z",
+   "size_kb": 38
+  },
+  {
+   "full_name": "Fadakari/vite-react-project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T12:53:44Z",
+   "size_kb": 9304
+  },
+  {
+   "full_name": "KiShOrE-2008/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T15:36:31Z",
+   "size_kb": 41979
+  },
+  {
+   "full_name": "onadith-thecoder/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T14:18:55Z",
+   "size_kb": 5549
+  },
+  {
+   "full_name": "reactjs/te.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T08:30:13Z",
+   "size_kb": 174253
+  },
+  {
+   "full_name": "Phat-pham99/Phat-pham99.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T03:50:34Z",
+   "size_kb": 40763
+  },
+  {
+   "full_name": "ishunishu-01/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T04:33:46Z",
+   "size_kb": 6534
+  },
+  {
+   "full_name": "JuanLara18/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T03:38:41Z",
+   "size_kb": 4787109
+  },
+  {
+   "full_name": "Ndaru7/kasirAsik",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T12:47:22Z",
+   "size_kb": 7327
+  },
+  {
+   "full_name": "lorenzobude/ReactAlicia",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T16:16:04Z",
+   "size_kb": 81240
+  },
+  {
+   "full_name": "NiranjanKumar001/iPhone-16-Pro-Clone",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T12:23:10Z",
+   "size_kb": 48191
+  },
+  {
+   "full_name": "scaramuzzini/starlink-2025-07-10",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T13:00:10Z",
+   "size_kb": 66
+  },
+  {
+   "full_name": "hopetambala/puente-react-gatsby-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-08T01:50:16Z",
+   "size_kb": 13194
+  },
+  {
+   "full_name": "varsha4726/Vite_React_Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T06:20:57Z",
+   "size_kb": 40459
+  },
+  {
+   "full_name": "hirafat/React-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T08:26:57Z",
+   "size_kb": 1357
+  },
+  {
+   "full_name": "Angat-Shah/byangatshah",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T00:09:26Z",
+   "size_kb": 40337
+  },
+  {
+   "full_name": "Tynab/yan-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T10:41:26Z",
+   "size_kb": 18066
+  },
+  {
+   "full_name": "gitChimp88/react-pagination-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-02T09:03:33Z",
+   "size_kb": 54
+  },
+  {
+   "full_name": "qrac/minista",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T05:46:39Z",
+   "size_kb": 14609
+  },
+  {
+   "full_name": "aleshh/gtr-scales",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T19:17:08Z",
+   "size_kb": 1131
+  },
+  {
+   "full_name": "Abdelmouhaimen/ePortfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T16:21:24Z",
+   "size_kb": 36025
+  },
+  {
+   "full_name": "flotiq/flotiq-nextjs-portfolio-2",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T17:45:53Z",
+   "size_kb": 13661
+  },
+  {
+   "full_name": "sirmakau/checklist-client",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T08:52:48Z",
+   "size_kb": 59
+  },
+  {
+   "full_name": "J0RDYJ0K3R/react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T00:21:47Z",
+   "size_kb": 1554
+  },
+  {
+   "full_name": "francescocartelli/nyla-instant-messaging-app",
+   "default_branch": "master",
+   "pushed_at": "2026-10-26T08:18:04Z",
+   "size_kb": 7438
+  },
+  {
+   "full_name": "Nirmalkoswatta/portfolio-",
+   "default_branch": "main",
+   "pushed_at": "2026-10-18T17:37:09Z",
+   "size_kb": 7171
+  },
+  {
+   "full_name": "aleibovici/ollama-gpu-calculator",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T13:26:20Z",
+   "size_kb": 1620
+  },
+  {
+   "full_name": "Nikita8Sannikov/Randomizeo.Choose-your-movie-to-watch",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T08:48:19Z",
+   "size_kb": 6595
+  },
+  {
+   "full_name": "Rauletrox/paginaFronted_1_ReactVite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T15:28:13Z",
+   "size_kb": 26670
+  },
+  {
+   "full_name": "mithun-srinivas/DoxDock",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T10:04:17Z",
+   "size_kb": 32817
+  },
+  {
+   "full_name": "slikie/vite-project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T22:37:16Z",
+   "size_kb": 62648
+  },
+  {
+   "full_name": "kamalesh404/PORTFOLIO",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T15:10:24Z",
+   "size_kb": 2137
+  },
+  {
+   "full_name": "premadhikari-dev/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T13:27:55Z",
+   "size_kb": 185
+  },
+  {
+   "full_name": "Fangx-AI/one-person-company-journal",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T13:14:39Z",
+   "size_kb": 179278
+  },
+  {
+   "full_name": "azzamaulana52/SPK-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T10:10:36Z",
+   "size_kb": 264
+  },
+  {
+   "full_name": "d4hy/vite-react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-18T08:08:01Z",
+   "size_kb": 18136
+  },
+  {
+   "full_name": "selvapriya22/react-website_react_css",
+   "default_branch": "master",
+   "pushed_at": "2026-10-30T21:32:52Z",
+   "size_kb": 1417
+  },
+  {
+   "full_name": "ronaks1907/Simple-Website-In-ReactJS",
+   "default_branch": "master",
+   "pushed_at": "2026-10-12T04:37:56Z",
+   "size_kb": 3298
+  },
+  {
+   "full_name": "krzysztofradomski/storybook-addon-vitest",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T21:07:12Z",
+   "size_kb": 3902
+  },
+  {
+   "full_name": "reactjs/tr.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T04:10:32Z",
+   "size_kb": 176234
+  },
+  {
+   "full_name": "habibi80947591-debug/Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-02T10:10:33Z",
+   "size_kb": 21
+  },
+  {
+   "full_name": "Hawaian-United-Okinawa-Association/huoa-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T19:40:16Z",
+   "size_kb": 13457
+  },
+  {
+   "full_name": "dirtyredz/dirtyredz.com",
+   "default_branch": "master",
+   "pushed_at": "2026-10-15T18:02:31Z",
+   "size_kb": 21878
+  },
+  {
+   "full_name": "physicshub/physicshub.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T18:36:29Z",
+   "size_kb": 346114
+  },
+  {
+   "full_name": "tashumalviya/React-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T18:33:22Z",
+   "size_kb": 3510
+  },
+  {
+   "full_name": "Abombidus/Portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-21T14:22:19Z",
+   "size_kb": 4679
+  },
+  {
+   "full_name": "Prem-0007/Industrial_Production_Monitoring_System",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T03:52:59Z",
+   "size_kb": 37
+  },
+  {
+   "full_name": "Muneer320/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T15:18:16Z",
+   "size_kb": 84865
+  },
+  {
+   "full_name": "badmuriss/incredibly-pretty-websites",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T05:43:01Z",
+   "size_kb": 1937
+  },
+  {
+   "full_name": "ByteMeLol/nelson-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T23:51:20Z",
+   "size_kb": 20801
+  },
+  {
+   "full_name": "heliumsenbrg/ctf-writeup-blog",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T16:36:20Z",
+   "size_kb": 56894
+  },
+  {
+   "full_name": "jayPreak/3d",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T16:01:41Z",
+   "size_kb": 104109
+  },
+  {
+   "full_name": "Soumilgit/Soumil_Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T17:40:35Z",
+   "size_kb": 32773
+  },
+  {
+   "full_name": "Renyn-Lee/ReactApp",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T19:02:44Z",
+   "size_kb": 24237
+  },
+  {
+   "full_name": "EfeOzcanli/vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T18:21:19Z",
+   "size_kb": 3660
+  },
+  {
+   "full_name": "thepeacockproject/peacockprojectorg",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T04:37:46Z",
+   "size_kb": 72466
+  },
+  {
+   "full_name": "juweana/react-portfolio-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T07:55:57Z",
+   "size_kb": 1567
+  },
+  {
+   "full_name": "NirajanM/Movie-site-with-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-18T13:23:43Z",
+   "size_kb": 904
+  },
+  {
+   "full_name": "Dhruv8525-Dex/8bitSpace-a-pixel-themed-cloud-storage-app",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T14:54:22Z",
+   "size_kb": 24792
+  },
+  {
+   "full_name": "HallidayInc/HallidayPaymentsApiExamplesReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T23:45:26Z",
+   "size_kb": 86
+  },
+  {
+   "full_name": "FtsCloud/Tranzy",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T03:11:23Z",
+   "size_kb": 222
+  },
+  {
+   "full_name": "ethereum/ethereum-foundation-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-22T17:28:28Z",
+   "size_kb": 121704
+  },
+  {
+   "full_name": "levisager11-oss/paragon-calc",
+   "default_branch": "master",
+   "pushed_at": "2026-11-01T20:19:54Z",
+   "size_kb": 2831
+  },
+  {
+   "full_name": "jestsee/jestsee.com",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T06:40:47Z",
+   "size_kb": 18933
+  },
+  {
+   "full_name": "Dinesh9350/react-portfoilio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T23:57:06Z",
+   "size_kb": 13445
+  },
+  {
+   "full_name": "KGDavidson/PortfolioSite-ReactJS",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T13:50:22Z",
+   "size_kb": 6001
+  },
+  {
+   "full_name": "FCU-iOSClub/Website2022",
+   "default_branch": "master",
+   "pushed_at": "2026-10-14T08:06:14Z",
+   "size_kb": 2163
+  },
+  {
+   "full_name": "boviu/React-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T23:00:18Z",
+   "size_kb": 3262
+  },
+  {
+   "full_name": "SammyRobensParadise/website",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T14:59:09Z",
+   "size_kb": 30995
+  },
+  {
+   "full_name": "pixelnestdev/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T11:30:28Z",
+   "size_kb": 20
+  },
+  {
+   "full_name": "MahdiRezaeiDev/MahdiRezaeiDev.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T09:32:08Z",
+   "size_kb": 3715
+  },
+  {
+   "full_name": "Anirudhbojji/anirudhbojji.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T13:57:40Z",
+   "size_kb": 117873
+  },
+  {
+   "full_name": "Kofitto404/vitest-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T14:41:03Z",
+   "size_kb": 42
+  },
+  {
+   "full_name": "MattCollins-Jones/Poke-TCG-Card-Tracker",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T17:43:02Z",
+   "size_kb": 5024
+  },
+  {
+   "full_name": "Aljayz/nexube",
+   "default_branch": "master",
+   "pushed_at": "2026-10-27T13:26:39Z",
+   "size_kb": 59936
+  },
+  {
+   "full_name": "laksh5831-tech/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-17T17:03:50Z",
+   "size_kb": 76
+  },
+  {
+   "full_name": "saaddkhann/saadfurniturehouse1",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T06:46:41Z",
+   "size_kb": 33159
+  },
+  {
+   "full_name": "asilbek2706/fullstack-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T16:29:11Z",
+   "size_kb": 2261
+  },
+  {
+   "full_name": "MoguJunn/endfield-gacha",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T16:41:07Z",
+   "size_kb": 162426
+  },
+  {
+   "full_name": "ayushshinde688/my-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T10:56:26Z",
+   "size_kb": 27
+  },
+  {
+   "full_name": "Rakibali3/React-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T07:44:03Z",
+   "size_kb": 64
+  },
+  {
+   "full_name": "AlexanderCeronR/mora-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T15:50:19Z",
+   "size_kb": 317
+  },
+  {
+   "full_name": "gamer-ai/eletypes-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T05:14:11Z",
+   "size_kb": 3165
+  },
+  {
+   "full_name": "omar6673214/Quote-Generator-using-react-vite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-13T06:28:38Z",
+   "size_kb": 30
+  },
+  {
+   "full_name": "P-Daniel-s-Aquino/React-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T02:41:49Z",
+   "size_kb": 3523
+  },
+  {
+   "full_name": "Nixhazel/React-Portfolio-V1",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T19:28:16Z",
+   "size_kb": 9012
+  },
+  {
+   "full_name": "arhammnn/React-Portfolio.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T04:40:31Z",
+   "size_kb": 6454
+  },
+  {
+   "full_name": "MatinMuhammadi1381/Matin_portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T22:11:49Z",
+   "size_kb": 6708
+  },
+  {
+   "full_name": "GDGoC-SATI/Website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T20:15:24Z",
+   "size_kb": 93886
+  },
+  {
+   "full_name": "Elias0902/natys-landing-exposicion",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T03:39:13Z",
+   "size_kb": 30084
+  },
+  {
+   "full_name": "Seelam-Mohith/Mohith-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T15:13:10Z",
+   "size_kb": 28667
+  },
+  {
+   "full_name": "reactjs/ar.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T00:17:15Z",
+   "size_kb": 172888
+  },
+  {
+   "full_name": "imama-ansari14/Portfolio-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T16:54:09Z",
+   "size_kb": 19706
+  },
+  {
+   "full_name": "jorisdejosselin/sproutvibe",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T02:03:23Z",
+   "size_kb": 1308
+  },
+  {
+   "full_name": "AtaForouzesh/Aquea",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T15:08:16Z",
+   "size_kb": 1210
+  },
+  {
+   "full_name": "wiseweb-works/react-redux-shopping-app",
+   "default_branch": "master",
+   "pushed_at": "2026-10-02T16:09:41Z",
+   "size_kb": 1134
+  },
+  {
+   "full_name": "reactjs/sr.react.dev",
+   "default_branch": "dependabot/npm_and_yarn/babel/runtime-7.28.4",
+   "pushed_at": "2026-11-02T15:10:02Z",
+   "size_kb": 170642
+  },
+  {
+   "full_name": "meenfa/portfolio-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T22:27:35Z",
+   "size_kb": 31634
+  },
+  {
+   "full_name": "reactjs/be.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T00:17:25Z",
+   "size_kb": 173027
+  },
+  {
+   "full_name": "DailyDisco/react-portfolio-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-16T05:02:56Z",
+   "size_kb": 7060
+  },
+  {
+   "full_name": "thomas-chacko/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T12:29:33Z",
+   "size_kb": 13117
+  },
+  {
+   "full_name": "Francine02/Portfolio-2",
+   "default_branch": "dev",
+   "pushed_at": "2026-10-07T22:34:47Z",
+   "size_kb": 30197
+  },
+  {
+   "full_name": "rasmi2114/react_vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T09:09:04Z",
+   "size_kb": 137
+  },
+  {
+   "full_name": "homun-app/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T10:01:46Z",
+   "size_kb": 5863
+  },
+  {
+   "full_name": "armassaro/react-vite-app",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T22:29:18Z",
+   "size_kb": 2
+  },
+  {
+   "full_name": "PallaviKatari/React_Vite_App",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T07:28:55Z",
+   "size_kb": 45
+  },
+  {
+   "full_name": "wilianromero268-gif/vite-react-template",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T00:16:20Z",
+   "size_kb": 31
+  },
+  {
+   "full_name": "svlamncktv/React-vite_js",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T13:46:05Z",
+   "size_kb": 26
+  },
+  {
+   "full_name": "noorjsdivs/babymart-yt",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T16:09:34Z",
+   "size_kb": 30359
+  },
+  {
+   "full_name": "JoaquinGabriel17/portfolio-react",
+   "default_branch": "master",
+   "pushed_at": "2026-10-09T22:22:05Z",
+   "size_kb": 19186
+  },
+  {
+   "full_name": "sIyfoxx/React-vite",
+   "default_branch": "master",
+   "pushed_at": "2026-11-05T07:44:41Z",
+   "size_kb": 75
+  },
+  {
+   "full_name": "scjoaoantonio/reactportfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T22:13:27Z",
+   "size_kb": 11385
+  },
+  {
+   "full_name": "worldhtml01-code/vite-reactjs",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T13:11:52Z",
+   "size_kb": 46
+  },
+  {
+   "full_name": "FriendSMP75-MC/Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T03:09:18Z",
+   "size_kb": 487
+  },
+  {
+   "full_name": "designatuci/DUCI-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T20:21:31Z",
+   "size_kb": 307657
+  },
+  {
+   "full_name": "PHTMGatt/12-React-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T11:06:29Z",
+   "size_kb": 92591
+  },
+  {
+   "full_name": "sandeepVarma9902/react-vite-optimizer",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T16:16:59Z",
+   "size_kb": 7633
+  },
+  {
+   "full_name": "Minoo-YH/React-Vite-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T07:27:10Z",
+   "size_kb": 29085
+  },
+  {
+   "full_name": "bingops-com/www.bingops.com",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T12:37:05Z",
+   "size_kb": 28462
+  },
+  {
+   "full_name": "mjavohir06/UzChess",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T05:29:12Z",
+   "size_kb": 14044
+  },
+  {
+   "full_name": "louiseka/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T08:39:46Z",
+   "size_kb": 60710
+  },
+  {
+   "full_name": "reivani/Website-reactjs",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T14:15:19Z",
+   "size_kb": 1364
+  },
+  {
+   "full_name": "L-M-Sherlock/katsuyo-dojo",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T10:26:22Z",
+   "size_kb": 68591
+  },
+  {
+   "full_name": "indhujaM-BE/vite-react-project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T16:46:41Z",
+   "size_kb": 87
+  },
+  {
+   "full_name": "Drew-Andersen/React-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T14:06:42Z",
+   "size_kb": 5824
+  },
+  {
+   "full_name": "arupdas0825/EverBond-Wealth",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T18:33:16Z",
+   "size_kb": 9297
+  },
+  {
+   "full_name": "Talhabhatti2981/Ecommerce-ReactJS",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T07:49:09Z",
+   "size_kb": 5333
+  },
+  {
+   "full_name": "keqing-birthday/keqing1120",
+   "default_branch": "master",
+   "pushed_at": "2026-10-20T10:49:32Z",
+   "size_kb": 17704
+  },
+  {
+   "full_name": "markskwid/react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T14:43:04Z",
+   "size_kb": 2272
+  },
+  {
+   "full_name": "Dev-anxit/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T04:17:52Z",
+   "size_kb": 13831
+  },
+  {
+   "full_name": "sahilmyadav/traveling-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T02:52:22Z",
+   "size_kb": 14019
+  },
+  {
+   "full_name": "muddassirh/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T07:03:22Z",
+   "size_kb": 321618
+  },
+  {
+   "full_name": "Justindema76/Website-Template",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T06:12:41Z",
+   "size_kb": 207
+  },
+  {
+   "full_name": "Huzaifa538/React-vite_Projects",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T21:08:55Z",
+   "size_kb": 55
+  },
+  {
+   "full_name": "DableQ-Cloud/cet4-app",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T14:14:37Z",
+   "size_kb": 1308
+  },
+  {
+   "full_name": "h4m7xr9q2l-sys/Laboratorio7-ReactVite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-27T21:31:19Z",
+   "size_kb": 50
+  },
+  {
+   "full_name": "Soneji/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T14:47:13Z",
+   "size_kb": 38916
+  },
+  {
+   "full_name": "ansonbenny/personal-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-26T03:01:15Z",
+   "size_kb": 2424
+  },
+  {
+   "full_name": "Maypoo/KnowMe",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T00:27:44Z",
+   "size_kb": 1015
+  },
+  {
+   "full_name": "jarvensivu/full-stack-open",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T12:26:59Z",
+   "size_kb": 14471
+  },
+  {
+   "full_name": "yourksatra/yourksatra-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T13:22:49Z",
+   "size_kb": 58229
+  },
+  {
+   "full_name": "cristian-solano/portfolio-react-cristian",
+   "default_branch": "master",
+   "pushed_at": "2026-10-19T16:59:15Z",
+   "size_kb": 15513
+  },
+  {
+   "full_name": "kaziamran/React-site",
+   "default_branch": "master",
+   "pushed_at": "2026-10-08T16:40:51Z",
+   "size_kb": 12289
+  },
+  {
+   "full_name": "falling-fruit/falling-fruit-web",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T14:07:11Z",
+   "size_kb": 28351
+  },
+  {
+   "full_name": "chiranjeevi-bhupathiraju/react-app-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T05:34:24Z",
+   "size_kb": 653
+  },
+  {
+   "full_name": "wambere12/class-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T07:34:55Z",
+   "size_kb": 45
+  },
+  {
+   "full_name": "liuyuelintop/react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T23:09:13Z",
+   "size_kb": 38289
+  },
+  {
+   "full_name": "Cliply/Cliply",
+   "default_branch": "master",
+   "pushed_at": "2026-11-05T03:52:30Z",
+   "size_kb": 22755
+  },
+  {
+   "full_name": "ItsTushar16/Tushar-Tiwari-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T16:49:57Z",
+   "size_kb": 73
+  },
+  {
+   "full_name": "owlsome-official/vite-react-tailwind-antd",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T03:33:33Z",
+   "size_kb": 1282
+  },
+  {
+   "full_name": "Araad17/react-portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-18T03:39:06Z",
+   "size_kb": 665
+  },
+  {
+   "full_name": "ethando275/website2",
+   "default_branch": "master",
+   "pushed_at": "2026-10-22T19:57:29Z",
+   "size_kb": 5430
+  },
+  {
+   "full_name": "LedionImeri/modern-portfolio-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T17:58:15Z",
+   "size_kb": 177
+  },
+  {
+   "full_name": "sneha-SE/React-Pokemon-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T07:26:02Z",
+   "size_kb": 44
+  },
+  {
+   "full_name": "davidebalice/react-website-editor-prototype",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T10:38:11Z",
+   "size_kb": 1108
+  },
+  {
+   "full_name": "mdjihad-dev/Vite-react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T05:46:34Z",
+   "size_kb": 4232
+  },
+  {
+   "full_name": "saravadeo/react-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-11T15:18:56Z",
+   "size_kb": 15631
+  },
+  {
+   "full_name": "glowsoft-modeles/spa-vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T10:08:00Z",
+   "size_kb": 1
+  },
+  {
+   "full_name": "sieve-dev-sudo/savegoal",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T22:42:58Z",
+   "size_kb": 287
+  },
+  {
+   "full_name": "schyro/bmo-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T16:02:22Z",
+   "size_kb": 1834
+  },
+  {
+   "full_name": "seffhunnn/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T14:49:19Z",
+   "size_kb": 9881
+  },
+  {
+   "full_name": "LukasGom3s/PokedexReact-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T00:55:45Z",
+   "size_kb": 481
+  },
+  {
+   "full_name": "zlisto/yale_som_virtual",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T23:36:08Z",
+   "size_kb": 418
+  },
+  {
+   "full_name": "naseemkhandev/react-ecommerce-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-17T19:48:04Z",
+   "size_kb": 12567
+  },
+  {
+   "full_name": "kcharitee22/React-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T08:27:31Z",
+   "size_kb": 120
+  },
+  {
+   "full_name": "mariosknl/ProShop",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T22:54:35Z",
+   "size_kb": 4851
+  },
+  {
+   "full_name": "carrycooldude/carrycooldude.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T19:36:15Z",
+   "size_kb": 23567
+  },
+  {
+   "full_name": "Yashasm18/yashas-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T16:07:42Z",
+   "size_kb": 8357
+  },
+  {
+   "full_name": "webstraycom/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T14:23:16Z",
+   "size_kb": 1244
+  },
+  {
+   "full_name": "KyleP55/ReactResumeWebsite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-31T20:55:29Z",
+   "size_kb": 6794
+  },
+  {
+   "full_name": "Availity/availity-workflow",
+   "default_branch": "master",
+   "pushed_at": "2026-11-05T09:56:57Z",
+   "size_kb": 39092
+  },
+  {
+   "full_name": "sdg877/react_portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T14:34:57Z",
+   "size_kb": 229096
+  },
+  {
+   "full_name": "mtmthantzawaung/ReactViteProject",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T06:48:48Z",
+   "size_kb": 88
+  },
+  {
+   "full_name": "sieve-dev-sudo/laptophub-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T22:09:50Z",
+   "size_kb": 1785
+  },
+  {
+   "full_name": "NeuroRunner1984/React_Ecommerce_Website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T17:20:20Z",
+   "size_kb": 34
+  },
+  {
+   "full_name": "Dibyar21/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T22:55:23Z",
+   "size_kb": 3525
+  },
+  {
+   "full_name": "supriyaguess/jiohotstar-clone",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T07:53:54Z",
+   "size_kb": 15556
+  },
+  {
+   "full_name": "sanjothebay/jc_react_portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T19:48:12Z",
+   "size_kb": 22830
+  },
+  {
+   "full_name": "JafetCHVDev/soroban-quest",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T05:01:39Z",
+   "size_kb": 36611
+  },
+  {
+   "full_name": "TrickfireRobotics/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T21:11:09Z",
+   "size_kb": 135282
+  },
+  {
+   "full_name": "muskankumari1395/my_portfolio_react.js",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T17:36:28Z",
+   "size_kb": 18641
+  },
+  {
+   "full_name": "chandru19c/React_practice_vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T04:53:41Z",
+   "size_kb": 58
+  },
+  {
+   "full_name": "rezwan-ahmed-l7/Smart-Home-Service-Hackathon",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T18:57:05Z",
+   "size_kb": 525
+  },
+  {
+   "full_name": "Gabriel-Vignoli/gabriel-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T23:31:15Z",
+   "size_kb": 20920
+  },
+  {
+   "full_name": "acboss1346/PortfolioReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T07:26:01Z",
+   "size_kb": 1055
+  },
+  {
+   "full_name": "ataturhan21/ataturhan21.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T20:15:57Z",
+   "size_kb": 3635
+  },
+  {
+   "full_name": "Fe1ix-deng/dca-tracker",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T05:59:24Z",
+   "size_kb": 19463
+  },
+  {
+   "full_name": "rsunil2/comp229-react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T04:02:36Z",
+   "size_kb": 1249
+  },
+  {
+   "full_name": "DashboardPack/architectui-react-theme-free",
+   "default_branch": "master",
+   "pushed_at": "2026-10-30T08:05:26Z",
+   "size_kb": 11971
+  },
+  {
+   "full_name": "agarun/agarun.com",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T18:16:47Z",
+   "size_kb": 8764
+  },
+  {
+   "full_name": "mhps-null/personal-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T16:08:12Z",
+   "size_kb": 13365
+  },
+  {
+   "full_name": "hardikverma22/hardikverma22.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T15:59:11Z",
+   "size_kb": 40086
+  },
+  {
+   "full_name": "projek-seam/Chill-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T04:39:10Z",
+   "size_kb": 17513
+  },
+  {
+   "full_name": "raghumanimehta/PortfolioWebsiteReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T22:17:20Z",
+   "size_kb": 58167
+  },
+  {
+   "full_name": "navyansh1/NavyGeeks-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T16:09:21Z",
+   "size_kb": 21645
+  },
+  {
+   "full_name": "Mohammad-Kolivand/OnlineShop-Basket-React-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T09:27:34Z",
+   "size_kb": 83
+  },
+  {
+   "full_name": "Seirios7/forReact-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T06:19:37Z",
+   "size_kb": 48191
+  },
+  {
+   "full_name": "Long-Hold/vite-react-template",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T15:29:52Z",
+   "size_kb": 46
+  },
+  {
+   "full_name": "AdalbertoCV/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T13:48:31Z",
+   "size_kb": 23697
+  },
+  {
+   "full_name": "runelite/runelite.net",
+   "default_branch": "master",
+   "pushed_at": "2026-11-04T13:59:27Z",
+   "size_kb": 206965
+  },
+  {
+   "full_name": "capozzic1/portfoliov3",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T01:35:52Z",
+   "size_kb": 1660
+  },
+  {
+   "full_name": "ggauravky/Dev-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T20:55:02Z",
+   "size_kb": 202052
+  },
+  {
+   "full_name": "rommantayyab/react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T12:19:51Z",
+   "size_kb": 56
+  },
+  {
+   "full_name": "K-Anshika/ReactVite-code",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T06:57:51Z",
+   "size_kb": 71
+  },
+  {
+   "full_name": "ravimanivel/cv",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T12:11:49Z",
+   "size_kb": 6015
+  },
+  {
+   "full_name": "kinarazahra00-collab/new_WebsitePribadi_react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T05:22:20Z",
+   "size_kb": 8492
+  },
+  {
+   "full_name": "kiinshuk/kinshow",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T13:57:23Z",
+   "size_kb": 460
+  },
+  {
+   "full_name": "kearmododragon/website2",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T15:05:19Z",
+   "size_kb": 9586
+  },
+  {
+   "full_name": "aindrajaya/react-map",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T22:18:54Z",
+   "size_kb": 8609
+  },
+  {
+   "full_name": "codekhongdo/lumawear-store",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T16:13:17Z",
+   "size_kb": 30
+  },
+  {
+   "full_name": "ahmedmedhat-dev/My-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T14:27:31Z",
+   "size_kb": 10519
+  },
+  {
+   "full_name": "nhan2804/react-vite-tailwind-rtk-cli-starter",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T23:58:34Z",
+   "size_kb": 750
+  },
+  {
+   "full_name": "Aiyanna-Kirby/react-and-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T23:58:08Z",
+   "size_kb": 83
+  },
+  {
+   "full_name": "dannygcordobap/website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T00:20:35Z",
+   "size_kb": 42060
+  },
+  {
+   "full_name": "hizki-rp/my-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T06:31:28Z",
+   "size_kb": 15982
+  },
+  {
+   "full_name": "dulanachathurma/Dulana-New-Portfolio-main",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T18:58:54Z",
+   "size_kb": 45868
+  },
+  {
+   "full_name": "congnv0330/react-vite-js",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T14:10:00Z",
+   "size_kb": 1130
+  },
+  {
+   "full_name": "nabondance/Trailhead-Banner",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T23:58:42Z",
+   "size_kb": 37208
+  },
+  {
+   "full_name": "HaithamAbuDraz/react-learning-journey",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T11:05:31Z",
+   "size_kb": 255
+  },
+  {
+   "full_name": "manishbisht/manishbisht.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T05:47:19Z",
+   "size_kb": 32341
+  },
+  {
+   "full_name": "JonathanDarg/React-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T01:01:06Z",
+   "size_kb": 63546
+  },
+  {
+   "full_name": "0x-Saegor/ReactPortfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-26T14:31:33Z",
+   "size_kb": 35788
+  },
+  {
+   "full_name": "kalamiohq/kalamio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T11:23:53Z",
+   "size_kb": 9542
+  },
+  {
+   "full_name": "Revilo-Dev/ReviloDev.Com",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T05:06:51Z",
+   "size_kb": 11946
+  },
+  {
+   "full_name": "github-education-resources/codespaces-project-template-js",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T08:23:08Z",
+   "size_kb": 27869
+  },
+  {
+   "full_name": "Vinay-711/modiman",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T12:26:14Z",
+   "size_kb": 13156
+  },
+  {
+   "full_name": "waterloo-rocketry/website-react",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T11:26:50Z",
+   "size_kb": 459570
+  },
+  {
+   "full_name": "thequietmind/mdx-docs",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T15:44:13Z",
+   "size_kb": 3365
+  },
+  {
+   "full_name": "hamhj7694/React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T07:31:28Z",
+   "size_kb": 54155
+  },
+  {
+   "full_name": "uhhahh14-g/todo-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T04:07:11Z",
+   "size_kb": 34
+  },
+  {
+   "full_name": "JohnMusca/React-website",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T10:56:17Z",
+   "size_kb": 2818
+  },
+  {
+   "full_name": "nonlaonun/Webull-OpenAPI-Dashboard",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T06:20:36Z",
+   "size_kb": 1818
+  },
+  {
+   "full_name": "she-code-africa/SCA-WEBSITE-V3",
+   "default_branch": "dev",
+   "pushed_at": "2026-11-05T12:17:50Z",
+   "size_kb": 426129
+  },
+  {
+   "full_name": "Abdumajidov2005/IteachWebsiteAdmin",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T09:37:28Z",
+   "size_kb": 97
+  },
+  {
+   "full_name": "AaronSantos-Next11/TuMundo.dev_React_ViteJS",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T04:10:00Z",
+   "size_kb": 147
+  },
+  {
+   "full_name": "anniedotexe/subuwu",
+   "default_branch": "master",
+   "pushed_at": "2026-10-08T17:14:12Z",
+   "size_kb": 18567
+  },
+  {
+   "full_name": "GerindT/aleksLipo",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T14:12:47Z",
+   "size_kb": 23225
+  },
+  {
+   "full_name": "SahilAggarwal2004/cloudnotes",
+   "default_branch": "master",
+   "pushed_at": "2026-10-29T14:00:58Z",
+   "size_kb": 3373
+  },
+  {
+   "full_name": "RajHarsh03/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T15:11:34Z",
+   "size_kb": 1623
+  },
+  {
+   "full_name": "steveyout/youplex",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T08:03:17Z",
+   "size_kb": 13452
+  },
+  {
+   "full_name": "Raphasha27/raphasha-dev-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T14:07:12Z",
+   "size_kb": 95310
+  },
+  {
+   "full_name": "reactjs/id.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T10:39:31Z",
+   "size_kb": 175732
+  },
+  {
+   "full_name": "Moamal-2000/e-commerce",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T05:40:27Z",
+   "size_kb": 22641
+  },
+  {
+   "full_name": "andrejkorzhenevskij/react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T03:28:59Z",
+   "size_kb": 58
+  },
+  {
+   "full_name": "alifsuryadi/portfolio-web",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T08:17:06Z",
+   "size_kb": 13383
+  },
+  {
+   "full_name": "sajin-cl/sajin-cl-developer-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T21:17:27Z",
+   "size_kb": 16206
+  },
+  {
+   "full_name": "sanidhyy/apple-clone",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T06:37:26Z",
+   "size_kb": 43684
+  },
+  {
+   "full_name": "itsalb3rt/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-14T20:01:04Z",
+   "size_kb": 11962
+  },
+  {
+   "full_name": "HarishTeens/fingod",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T14:49:50Z",
+   "size_kb": 3931
+  },
+  {
+   "full_name": "Maikell95/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T21:40:49Z",
+   "size_kb": 1423
+  },
+  {
+   "full_name": "luigi-dv/react-ts-vite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-18T18:32:19Z",
+   "size_kb": 288
+  },
+  {
+   "full_name": "Po7tugal/React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T22:45:01Z",
+   "size_kb": 100
+  },
+  {
+   "full_name": "ernestbies/progr4mm3r",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T09:26:38Z",
+   "size_kb": 76102
+  },
+  {
+   "full_name": "oacore/about",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T14:38:46Z",
+   "size_kb": 118022
+  },
+  {
+   "full_name": "mdiaad03-cloud/portfolio-",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T17:01:31Z",
+   "size_kb": 7955
+  },
+  {
+   "full_name": "Amitalmiya/E-learning-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T13:36:35Z",
+   "size_kb": 57895
+  },
+  {
+   "full_name": "sanidhyy/my-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T15:47:13Z",
+   "size_kb": 12596
+  },
+  {
+   "full_name": "PELUMI905/Todo-website-",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T18:29:33Z",
+   "size_kb": 14606
+  },
+  {
+   "full_name": "stesproject/choralith-audio-explorer",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T13:29:13Z",
+   "size_kb": 5479
+  },
+  {
+   "full_name": "Wilzzu/DCWheel",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T12:39:25Z",
+   "size_kb": 4946
+  },
+  {
+   "full_name": "shivam-jha2712/PortFolio-2.0",
+   "default_branch": "master",
+   "pushed_at": "2026-10-20T15:45:40Z",
+   "size_kb": 27924
+  },
+  {
+   "full_name": "alextim/s-bars",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T22:17:56Z",
+   "size_kb": 76407
+  },
+  {
+   "full_name": "keshavyadav5/my-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T09:35:02Z",
+   "size_kb": 22098
+  },
+  {
+   "full_name": "snagisetty11/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T22:47:21Z",
+   "size_kb": 248
+  },
+  {
+   "full_name": "mfrickss/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T02:02:45Z",
+   "size_kb": 54596
+  },
+  {
+   "full_name": "ewei068/pokestar",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T06:50:35Z",
+   "size_kb": 188150
+  },
+  {
+   "full_name": "eng-yazandoha/Review-React-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T08:15:55Z",
+   "size_kb": 72
+  },
+  {
+   "full_name": "Laxman-019/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T04:49:02Z",
+   "size_kb": 157
+  },
+  {
+   "full_name": "Petrocelli900/atividade-react-vite-jsonserver-",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T11:58:41Z",
+   "size_kb": 9
+  },
+  {
+   "full_name": "JaiminPatel345/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-02T12:17:56Z",
+   "size_kb": 45394
+  },
+  {
+   "full_name": "ggmigs/react-vite-course",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T01:47:51Z",
+   "size_kb": 2283
+  },
+  {
+   "full_name": "codebucks27/3D-Landing-page-for-Apple-iPhone",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T06:26:33Z",
+   "size_kb": 22289
+  },
+  {
+   "full_name": "YOUSEFDIAA11/React-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T06:06:54Z",
+   "size_kb": 1480
+  },
+  {
+   "full_name": "codebucks27/react-portfolio-final",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T16:52:46Z",
+   "size_kb": 10214
+  },
+  {
+   "full_name": "sullaspqr/kando-template",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T09:05:57Z",
+   "size_kb": 313
+  },
+  {
+   "full_name": "Mohammed-Salman-Shaikh/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T18:29:49Z",
+   "size_kb": 30217
+  },
+  {
+   "full_name": "sahilmyadav/tour-and-travel-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T02:52:17Z",
+   "size_kb": 14068
+  },
+  {
+   "full_name": "ezzakiayman/costera-suite-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T16:56:37Z",
+   "size_kb": 51191
+  },
+  {
+   "full_name": "shravanramakunja/portfolio1",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T16:45:26Z",
+   "size_kb": 11000
+  },
+  {
+   "full_name": "ka-thas/react.kathas.no",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T14:24:26Z",
+   "size_kb": 25024
+  },
+  {
+   "full_name": "mattsayco/portfolio-matthew-sayco",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T01:39:32Z",
+   "size_kb": 2694
+  },
+  {
+   "full_name": "Diyorbekabdumannonov/React-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T02:48:09Z",
+   "size_kb": 323
+  },
+  {
+   "full_name": "aibqoq-cmyk/liquid-glass-design",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T03:48:47Z",
+   "size_kb": 221
+  },
+  {
+   "full_name": "IEEE-Student-Branch-GEHU/ieee.web",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T06:51:32Z",
+   "size_kb": 11904
+  },
+  {
+   "full_name": "Derrick-MUGISHA/Vite-react-react-router-dom",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T11:27:29Z",
+   "size_kb": 178
+  },
+  {
+   "full_name": "codebucks27/react-sidebar",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T06:24:24Z",
+   "size_kb": 2744
+  },
+  {
+   "full_name": "samvera-labs/ramp",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T16:25:05Z",
+   "size_kb": 439117
+  },
+  {
+   "full_name": "garvagrawal9084/School-Expertise",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T05:16:45Z",
+   "size_kb": 234
+  },
+  {
+   "full_name": "FabienBounoir/BounsBot.com",
+   "default_branch": "master",
+   "pushed_at": "2026-11-04T17:45:06Z",
+   "size_kb": 31201
+  },
+  {
+   "full_name": "tristan-greffe/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-19T12:56:49Z",
+   "size_kb": 33802
+  },
+  {
+   "full_name": "sharmaajay6157/pharma-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T21:27:43Z",
+   "size_kb": 31239
+  },
+  {
+   "full_name": "nicolasarielcc/S3_Frontend_I",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T23:56:41Z",
+   "size_kb": 1195
+  },
+  {
+   "full_name": "sudo-Penguin-Lalala/website-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T10:23:24Z",
+   "size_kb": 1419
+  },
+  {
+   "full_name": "AKP-13/reactPortfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T19:46:39Z",
+   "size_kb": 583
+  },
+  {
+   "full_name": "Lex-wolf/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T18:55:57Z",
+   "size_kb": 65171
+  },
+  {
+   "full_name": "nomanliaqatcs48/noman-portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-06T10:20:03Z",
+   "size_kb": 89
+  },
+  {
+   "full_name": "nirmal-404/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-18T13:35:52Z",
+   "size_kb": 32798
+  },
+  {
+   "full_name": "jrgift77-byte/jafuta.org",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T10:30:59Z",
+   "size_kb": 2979
+  },
+  {
+   "full_name": "Sdpuchatt/ABC_React_vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T19:40:58Z",
+   "size_kb": 71
+  },
+  {
+   "full_name": "nabeelthotti/PersonalWebsite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-22T17:42:12Z",
+   "size_kb": 73164
+  },
+  {
+   "full_name": "AI-Community-Africa/office-2024-activator",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T14:23:07Z",
+   "size_kb": 57
+  },
+  {
+   "full_name": "bhavikarai2810/Task-P3-React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T10:49:42Z",
+   "size_kb": 265
+  },
+  {
+   "full_name": "Yashodeepj7/react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-11T13:32:47Z",
+   "size_kb": 8029
+  },
+  {
+   "full_name": "amarjaleelbanbhan/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T17:56:10Z",
+   "size_kb": 13977
+  },
+  {
+   "full_name": "BadMask121/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T13:37:33Z",
+   "size_kb": 721
+  },
+  {
+   "full_name": "bluerainmango/emily-yu",
+   "default_branch": "master",
+   "pushed_at": "2026-11-01T03:22:20Z",
+   "size_kb": 53010
+  },
+  {
+   "full_name": "claudiomavi/portfolioScrimbaReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T06:27:58Z",
+   "size_kb": 2248
+  },
+  {
+   "full_name": "iradukundaalexandre/class-website-react2026",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T07:33:03Z",
+   "size_kb": 9
+  },
+  {
+   "full_name": "hmellor/auction-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T21:28:04Z",
+   "size_kb": 33479
+  },
+  {
+   "full_name": "elliotWoas/IMSIDAAS",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T22:48:11Z",
+   "size_kb": 30536
+  },
+  {
+   "full_name": "sakilk130/react-portfolio-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-22T00:09:53Z",
+   "size_kb": 3840
+  },
+  {
+   "full_name": "YukaC/PortfolioReact",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T01:21:15Z",
+   "size_kb": 8196
+  },
+  {
+   "full_name": "Hel-Phone/HelPhone",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T17:56:42Z",
+   "size_kb": 22527
+  },
+  {
+   "full_name": "maria-brito15/portfolio-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T22:09:35Z",
+   "size_kb": 3490
+  },
+  {
+   "full_name": "pedrolubacheski/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T23:33:39Z",
+   "size_kb": 50551
+  },
+  {
+   "full_name": "SufiyanShahidDev/Personal-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T09:55:27Z",
+   "size_kb": 52010
+  },
+  {
+   "full_name": "owais-pouya/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T08:59:30Z",
+   "size_kb": 31
+  },
+  {
+   "full_name": "rukmini6300/portfoilo-viteReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T03:44:54Z",
+   "size_kb": 6517
+  },
+  {
+   "full_name": "dawsbot/www",
+   "default_branch": "master",
+   "pushed_at": "2026-10-31T12:54:36Z",
+   "size_kb": 5530
+  },
+  {
+   "full_name": "ankr-official/project-ankr",
+   "default_branch": "master",
+   "pushed_at": "2026-11-05T21:19:30Z",
+   "size_kb": 2052
+  },
+  {
+   "full_name": "PojashriJM/PojashriJM_Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T08:56:43Z",
+   "size_kb": 6356
+  },
+  {
+   "full_name": "Adnan9-63/life-tracker",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T14:33:32Z",
+   "size_kb": 499
+  },
+  {
+   "full_name": "tulikac/spa-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T09:07:22Z",
+   "size_kb": 11
+  },
+  {
+   "full_name": "genz-Dev-dev/portfolio-react-tailwind",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T18:41:02Z",
+   "size_kb": 7050
+  },
+  {
+   "full_name": "mazharwp/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T13:28:46Z",
+   "size_kb": 9347
+  },
+  {
+   "full_name": "atharvabaodhankar/PortfolioV2",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T10:49:31Z",
+   "size_kb": 47774
+  },
+  {
+   "full_name": "kambleakash0/react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T08:09:17Z",
+   "size_kb": 6484
+  },
+  {
+   "full_name": "dmabery/dltn.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T20:29:46Z",
+   "size_kb": 66933
+  },
+  {
+   "full_name": "scarecrow13785/ReactWebsiteTest",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T19:32:04Z",
+   "size_kb": 1077
+  },
+  {
+   "full_name": "codebucks27/react-job-listing-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T18:05:43Z",
+   "size_kb": 412
+  },
+  {
+   "full_name": "enzzodev/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T00:47:41Z",
+   "size_kb": 540
+  },
+  {
+   "full_name": "sinha-19/Dev-Portfolio-Generator",
+   "default_branch": "master",
+   "pushed_at": "2026-10-31T19:33:05Z",
+   "size_kb": 109
+  },
+  {
+   "full_name": "Ruturajpowar12/Vck-Project",
+   "default_branch": "master",
+   "pushed_at": "2026-10-14T07:06:30Z",
+   "size_kb": 3474
+  },
+  {
+   "full_name": "gaurav5harma/clinic-vite-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T13:52:08Z",
+   "size_kb": 1430
+  },
+  {
+   "full_name": "ashutosh0119/vite-react-template",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T06:08:19Z",
+   "size_kb": 1184
+  },
+  {
+   "full_name": "Harshit107/React-Website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-22T20:00:21Z",
+   "size_kb": 8969
+  },
+  {
+   "full_name": "adineo-cmd2/adineo-cmd2.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T18:15:03Z",
+   "size_kb": 665
+  },
+  {
+   "full_name": "Snidhe-Dinesh/ecommerce-react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-07T15:44:52Z",
+   "size_kb": 68
+  },
+  {
+   "full_name": "reactjs/ja.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T05:22:50Z",
+   "size_kb": 178506
+  },
+  {
+   "full_name": "Jisap/bookme-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T11:27:37Z",
+   "size_kb": 7452
+  },
+  {
+   "full_name": "PanyoPie/Portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-29T14:06:42Z",
+   "size_kb": 3737
+  },
+  {
+   "full_name": "MantisTMD1/react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T16:29:56Z",
+   "size_kb": 5483
+  },
+  {
+   "full_name": "Daniel-wambua/MacOS_Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T11:06:10Z",
+   "size_kb": 71133
+  },
+  {
+   "full_name": "abidiaaaaz/vite-react-myapp",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T02:49:45Z",
+   "size_kb": 42
+  },
+  {
+   "full_name": "MuhammadAmas/My-Portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-11-05T18:17:37Z",
+   "size_kb": 33609
+  },
+  {
+   "full_name": "RhythrosaLabs/labelflow",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T21:33:54Z",
+   "size_kb": 1704
+  },
+  {
+   "full_name": "Digvijaythavare/React_Vite_Practice",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T02:15:10Z",
+   "size_kb": 52
+  },
+  {
+   "full_name": "manthanank/react-portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-11-03T16:58:24Z",
+   "size_kb": 33051
+  },
+  {
+   "full_name": "ayoubkad/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T21:21:14Z",
+   "size_kb": 22201
+  },
+  {
+   "full_name": "cedrickvictor/react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T10:53:35Z",
+   "size_kb": 48
+  },
+  {
+   "full_name": "codebucks27/wibe-studio-starter-files",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T12:02:14Z",
+   "size_kb": 18496
+  },
+  {
+   "full_name": "aaseesb/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T20:23:11Z",
+   "size_kb": 2002
+  },
+  {
+   "full_name": "geojimas/portfoliony",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T00:24:10Z",
+   "size_kb": 11263
+  },
+  {
+   "full_name": "hardik10-debug/React-Portfolio-2026",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T07:50:49Z",
+   "size_kb": 9608
+  },
+  {
+   "full_name": "codebucks27/Agency-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T16:51:13Z",
+   "size_kb": 11006
+  },
+  {
+   "full_name": "aashishvashisht6/EasyPOS",
+   "default_branch": "develop",
+   "pushed_at": "2026-10-28T10:18:35Z",
+   "size_kb": 6112
+  },
+  {
+   "full_name": "madhurima-techhub/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T14:09:27Z",
+   "size_kb": 5179
+  },
+  {
+   "full_name": "Mowriyan/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T05:33:48Z",
+   "size_kb": 224
+  },
+  {
+   "full_name": "EmanRadwan114/bubbli",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T18:03:40Z",
+   "size_kb": 26694
+  },
+  {
+   "full_name": "Kishan-Kumar-Zalavadia/ReactPortfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-05T09:08:34Z",
+   "size_kb": 6425
+  },
+  {
+   "full_name": "BurhanAhmad0/React-Portfolio-Website",
+   "default_branch": "master",
+   "pushed_at": "2026-11-04T18:05:06Z",
+   "size_kb": 29710
+  },
+  {
+   "full_name": "Aramex86/fsaa-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T14:16:12Z",
+   "size_kb": 244
+  },
+  {
+   "full_name": "NicolaiX9/FullstackII_Parcial_2_Portafolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T04:12:24Z",
+   "size_kb": 42227
+  },
+  {
+   "full_name": "saurav-codes/oxzoo-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T07:27:35Z",
+   "size_kb": 26
+  },
+  {
+   "full_name": "Oliveluo666/post-investment-platform",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T06:59:38Z",
+   "size_kb": 2335
+  },
+  {
+   "full_name": "konstaui/konstaui.com",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T16:52:26Z",
+   "size_kb": 11882
+  },
+  {
+   "full_name": "girishlade111/Vertical",
+   "default_branch": "main",
+   "pushed_at": "2026-10-02T14:04:43Z",
+   "size_kb": 106082
+  },
+  {
+   "full_name": "wevote/WebApp",
+   "default_branch": "develop",
+   "pushed_at": "2026-11-05T23:39:25Z",
+   "size_kb": 120632
+  },
+  {
+   "full_name": "brown1sh/react-js-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T17:16:16Z",
+   "size_kb": 4382
+  },
+  {
+   "full_name": "Prem-0007/Food_Ordering_Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-19T08:21:52Z",
+   "size_kb": 58
+  },
+  {
+   "full_name": "arishbilal-sudoko/My-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T09:48:03Z",
+   "size_kb": 11823
+  },
+  {
+   "full_name": "AyusmanNanda/college-management-system",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T13:57:50Z",
+   "size_kb": 10447
+  },
+  {
+   "full_name": "ThiveenRoy/react_website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T02:07:19Z",
+   "size_kb": 1217
+  },
+  {
+   "full_name": "andy123-glitch/Rick-et-Morty-React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T18:21:51Z",
+   "size_kb": 835
+  },
+  {
+   "full_name": "ParkerPeterman/React-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T18:37:52Z",
+   "size_kb": 83881
+  },
+  {
+   "full_name": "mahdijihad001/JobPortalWebsiteReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T17:57:33Z",
+   "size_kb": 1273
+  },
+  {
+   "full_name": "jackielarsaphon/water-calculator",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T06:11:44Z",
+   "size_kb": 46
+  },
+  {
+   "full_name": "gntrs/swipefile",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T13:38:05Z",
+   "size_kb": 1069
+  },
+  {
+   "full_name": "smstone0/smstone0.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T18:38:29Z",
+   "size_kb": 24878
+  },
+  {
+   "full_name": "sanoopvas/react-vite-deploy",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T06:49:49Z",
+   "size_kb": 491
+  },
+  {
+   "full_name": "YuriyBaranov83/react-shop",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T17:27:50Z",
+   "size_kb": 20595
+  },
+  {
+   "full_name": "grapeot/FortuneTeller",
+   "default_branch": "master",
+   "pushed_at": "2026-10-20T16:31:35Z",
+   "size_kb": 25699
+  },
+  {
+   "full_name": "Obaid-Sheikh/VITING",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T15:12:05Z",
+   "size_kb": 123
+  },
+  {
+   "full_name": "Kiran-Kumar-K17/laptop_rental_website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T12:14:13Z",
+   "size_kb": 25137
+  },
+  {
+   "full_name": "rank-infinity/react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T17:23:07Z",
+   "size_kb": 34869
+  },
+  {
+   "full_name": "ROXY-BILLION/WEBSITE-DEVELOPMENT-PROJECTS-REACT",
+   "default_branch": "main",
+   "pushed_at": "2026-10-06T15:37:56Z",
+   "size_kb": 53
+  },
+  {
+   "full_name": "haniaaaamir/website-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T02:26:58Z",
+   "size_kb": 41514
+  },
+  {
+   "full_name": "Gavin0726/Website-React",
+   "default_branch": "master",
+   "pushed_at": "2026-10-16T03:31:04Z",
+   "size_kb": 11328
+  },
+  {
+   "full_name": "Sachinxcode-01/portfilio-website",
+   "default_branch": "master",
+   "pushed_at": "2026-10-30T15:55:26Z",
+   "size_kb": 144113
+  },
+  {
+   "full_name": "Sinethwickramaratna/Portfolio-Website-React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T14:45:07Z",
+   "size_kb": 39883
+  },
+  {
+   "full_name": "chrisgoingturbo/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-18T20:12:44Z",
+   "size_kb": 160614
+  },
+  {
+   "full_name": "Hao0321/pos-pro",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T07:40:20Z",
+   "size_kb": 10312
+  },
+  {
+   "full_name": "roni77770090/Reactjs-Website-Sederhana",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T15:43:04Z",
+   "size_kb": 21
+  },
+  {
+   "full_name": "BRYANOOKO738/electron-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T19:36:12Z",
+   "size_kb": 1068
+  },
+  {
+   "full_name": "Anisha0023/OrganicFarmWebsite_ReactJS",
+   "default_branch": "master",
+   "pushed_at": "2026-10-21T17:14:18Z",
+   "size_kb": 2440
+  },
+  {
+   "full_name": "Bhavin2705/React-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T21:31:01Z",
+   "size_kb": 15200
+  },
+  {
+   "full_name": "Deadly-Smile/Deadly-Smile.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T06:23:43Z",
+   "size_kb": 5947
+  },
+  {
+   "full_name": "Vamsi-abc/React-Car-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-13T09:42:08Z",
+   "size_kb": 77
+  },
+  {
+   "full_name": "rehmanzai/React-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T13:14:50Z",
+   "size_kb": 160
+  },
+  {
+   "full_name": "Z-K11/react-vitesting",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T22:23:17Z",
+   "size_kb": 43
+  },
+  {
+   "full_name": "khushiyadav03/React-Blog-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T19:15:52Z",
+   "size_kb": 283
+  },
+  {
+   "full_name": "Tawon13/React-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T11:02:57Z",
+   "size_kb": 33518
+  },
+  {
+   "full_name": "gully-labs/website",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T16:34:43Z",
+   "size_kb": 98737
+  },
+  {
+   "full_name": "vitorsarilio/portfolio-react-vitor",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T21:33:41Z",
+   "size_kb": 4971
+  },
+  {
+   "full_name": "isaacmugwimi/Bright-Coders-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T17:22:33Z",
+   "size_kb": 46809
+  },
+  {
+   "full_name": "het-delwadiya/PC-Parts-E-commerce-Website-Backend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-18T17:39:51Z",
+   "size_kb": 116
+  },
+  {
+   "full_name": "AbhiVarde/syncui",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T12:57:49Z",
+   "size_kb": 101279
+  },
+  {
+   "full_name": "NgTrQuMinh/ReactJS-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T14:53:02Z",
+   "size_kb": 4422
+  },
+  {
+   "full_name": "Ibrahimrahhal/Portfolio-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T17:36:05Z",
+   "size_kb": 139131
+  },
+  {
+   "full_name": "wallpaper-reactor/wallpaper-reactor-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T23:47:26Z",
+   "size_kb": 50428
+  },
+  {
+   "full_name": "Alexanderndi/Ecommerce-Website-in-React",
+   "default_branch": "master",
+   "pushed_at": "2026-10-05T21:23:40Z",
+   "size_kb": 925
+  },
+  {
+   "full_name": "Garvit1000/portfolio-main",
+   "default_branch": "master",
+   "pushed_at": "2026-10-01T16:09:25Z",
+   "size_kb": 35634
+  },
+  {
+   "full_name": "NirajD10/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T11:30:37Z",
+   "size_kb": 9501
+  },
+  {
+   "full_name": "MarynaHaiduk/flask-react-app",
+   "default_branch": "master",
+   "pushed_at": "2026-10-21T14:00:04Z",
+   "size_kb": 92
+  },
+  {
+   "full_name": "michaeljlucas/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T22:59:50Z",
+   "size_kb": 240973
+  },
+  {
+   "full_name": "gowthamvaddi143-pixel/React-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-10T14:45:54Z",
+   "size_kb": 93
+  },
+  {
+   "full_name": "Pawankumar3210/WisdomVault",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T15:57:23Z",
+   "size_kb": 2344
+  },
+  {
+   "full_name": "DevRodrigoPdp/portfolioReact",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T09:50:09Z",
+   "size_kb": 14204
+  },
+  {
+   "full_name": "enesser/vCards-js",
+   "default_branch": "master",
+   "pushed_at": "2026-10-12T16:15:49Z",
+   "size_kb": 141
+  },
+  {
+   "full_name": "BrianLusina/brianlusina.github.io",
+   "default_branch": "develop",
+   "pushed_at": "2026-11-04T05:20:04Z",
+   "size_kb": 37174
+  },
+  {
+   "full_name": "AmineCoder30/AmineFlio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-24T15:02:21Z",
+   "size_kb": 2490
+  },
+  {
+   "full_name": "Oussamassm/react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T18:01:35Z",
+   "size_kb": 2932
+  },
+  {
+   "full_name": "azulgautam79/portfolio-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T08:39:36Z",
+   "size_kb": 4058
+  },
+  {
+   "full_name": "SahinurDEV/SKlinks-URLShortener",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T07:51:18Z",
+   "size_kb": 3446
+  },
+  {
+   "full_name": "NetCoreTemplates/react-spa",
+   "default_branch": "main",
+   "pushed_at": "2026-11-01T15:42:30Z",
+   "size_kb": 1111
+  },
+  {
+   "full_name": "MOHAMED54353/My-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T16:38:49Z",
+   "size_kb": 21037
+  },
+  {
+   "full_name": "toky-todinirina/toky-todinirina.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T15:19:12Z",
+   "size_kb": 22389
+  },
+  {
+   "full_name": "Mohammad-Kolivand/Contact-App-React-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T09:37:36Z",
+   "size_kb": 54
+  },
+  {
+   "full_name": "35ashir/e-commerce-website-reactJs",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T03:30:22Z",
+   "size_kb": 417
+  },
+  {
+   "full_name": "pushpender1043/AI-Image-Enhancer",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T17:22:07Z",
+   "size_kb": 47
+  },
+  {
+   "full_name": "c4kar/website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T20:13:37Z",
+   "size_kb": 30010
+  },
+  {
+   "full_name": "tomfrx12/portfolio-react-tom-fourneaux",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T13:23:42Z",
+   "size_kb": 32543
+  },
+  {
+   "full_name": "Auky216/Cachimbo",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T02:06:00Z",
+   "size_kb": 12944
+  },
+  {
+   "full_name": "keating916/rnp",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T22:31:43Z",
+   "size_kb": 6040
+  },
+  {
+   "full_name": "boby177/My-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T01:54:26Z",
+   "size_kb": 7805
+  },
+  {
+   "full_name": "HimanshuNarware/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T09:02:57Z",
+   "size_kb": 21205
+  },
+  {
+   "full_name": "EselTech/react-vite-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T23:16:55Z",
+   "size_kb": 2011
+  },
+  {
+   "full_name": "ROXY-BILLION/Portfolio-Business-Websites",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T12:57:45Z",
+   "size_kb": 209
+  },
+  {
+   "full_name": "andrewhxd/fast-app",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T17:44:31Z",
+   "size_kb": 903
+  },
+  {
+   "full_name": "sieve-dev-sudo/weather-dashboard",
+   "default_branch": "main",
+   "pushed_at": "2026-10-27T05:01:37Z",
+   "size_kb": 274
+  },
+  {
+   "full_name": "jonathanbcsouza/jonathanbcsouza.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-11-02T09:55:51Z",
+   "size_kb": 31904
+  },
+  {
+   "full_name": "CristiamChica/personalWebsite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T01:30:23Z",
+   "size_kb": 3090
+  },
+  {
+   "full_name": "Luwisiii/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-19T03:33:05Z",
+   "size_kb": 176
+  },
+  {
+   "full_name": "shubh73/devfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-25T08:16:30Z",
+   "size_kb": 13293
+  },
+  {
+   "full_name": "Harshita-Kalsariya/Warehouse_React-Vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-09T05:40:12Z",
+   "size_kb": 123
+  },
+  {
+   "full_name": "jayesh-jadav/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-20T12:22:34Z",
+   "size_kb": 8062
+  },
+  {
+   "full_name": "JohnnyVill/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T22:24:26Z",
+   "size_kb": 1378
+  },
+  {
+   "full_name": "Sleighs/HeroMatchups",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T01:27:22Z",
+   "size_kb": 21287
+  },
+  {
+   "full_name": "haramrit09k/haramrit09k.github.io",
+   "default_branch": "master",
+   "pushed_at": "2026-10-24T18:59:23Z",
+   "size_kb": 50556
+  },
+  {
+   "full_name": "sredevopsorg/sredevopsorg-ghost-theme",
+   "default_branch": "main",
+   "pushed_at": "2026-11-06T12:53:17Z",
+   "size_kb": 4778
+  },
+  {
+   "full_name": "nolimits4web/atropos",
+   "default_branch": "master",
+   "pushed_at": "2026-10-06T17:16:46Z",
+   "size_kb": 5167
+  },
+  {
+   "full_name": "shaooriqbal/Portfolio_template_react-tailwind",
+   "default_branch": "master",
+   "pushed_at": "2026-10-25T17:06:49Z",
+   "size_kb": 7941
+  },
+  {
+   "full_name": "RodrigoGoncalves2/Tremu-Na-Oficina",
+   "default_branch": "main",
+   "pushed_at": "2026-10-02T09:16:43Z",
+   "size_kb": 11100
+  },
+  {
+   "full_name": "shubhanadigv/Portfolio-Shubha",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T07:08:52Z",
+   "size_kb": 817
+  },
+  {
+   "full_name": "maheshshinde9100/ms-ui-kit",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T15:12:42Z",
+   "size_kb": 432
+  },
+  {
+   "full_name": "ELDAROOS/agromarket-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T03:43:49Z",
+   "size_kb": 3042
+  },
+  {
+   "full_name": "mattlol85/fitz-net-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T07:53:53Z",
+   "size_kb": 2894
+  },
+  {
+   "full_name": "royayon/ayonroy",
+   "default_branch": "master",
+   "pushed_at": "2026-11-05T00:43:58Z",
+   "size_kb": 9517
+  },
+  {
+   "full_name": "krishna-kalaria/ForolyWebsiteReact",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T15:54:15Z",
+   "size_kb": 4764
+  },
+  {
+   "full_name": "NareshXcodes/developer-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-05T20:06:29Z",
+   "size_kb": 815
+  },
+  {
+   "full_name": "Seun-A/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-24T10:49:26Z",
+   "size_kb": 146153
+  },
+  {
+   "full_name": "VincentGuo25/react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T09:38:30Z",
+   "size_kb": 14917
+  },
+  {
+   "full_name": "Chathupachamika/PortFolio",
+   "default_branch": "main",
+   "pushed_at": "2026-11-04T07:32:05Z",
+   "size_kb": 110895
+  },
+  {
+   "full_name": "KbWen/agent-virtual-office",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T00:45:16Z",
+   "size_kb": 15460
+  },
+  {
+   "full_name": "suyalcinkaya/onur.dev",
+   "default_branch": "master",
+   "pushed_at": "2026-11-05T21:08:17Z",
+   "size_kb": 30292
+  },
+  {
+   "full_name": "S2508-Suraj/suraj-portfolio-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T20:11:44Z",
+   "size_kb": 1644
+  },
+  {
+   "full_name": "manishaprajapati-27/portfolio-2",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T14:05:57Z",
+   "size_kb": 70594
+  },
+  {
+   "full_name": "Cheremsha44/react-vite-template",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T13:28:36Z",
+   "size_kb": 26
+  },
+  {
+   "full_name": "ittuann/qingshanasd",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T14:14:51Z",
+   "size_kb": 121070
+  },
+  {
+   "full_name": "valterklug/soundcheck-insights-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-21T20:46:38Z",
+   "size_kb": 41017
+  },
+  {
+   "full_name": "morewings/react-library-template",
+   "default_branch": "master",
+   "pushed_at": "2026-11-01T02:10:43Z",
+   "size_kb": 8053
+  },
+  {
+   "full_name": "EL-Codes6/odudu-react-portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-13T15:55:13Z",
+   "size_kb": 40224
+  },
+  {
+   "full_name": "VimalaMoger/vite-react-axios",
+   "default_branch": "master",
+   "pushed_at": "2026-10-08T22:52:08Z",
+   "size_kb": 32552
+  },
+  {
+   "full_name": "blocks/blocks",
+   "default_branch": "master",
+   "pushed_at": "2026-11-06T01:14:27Z",
+   "size_kb": 32521
+  },
+  {
+   "full_name": "codebucks27/React-Portfolio-starter-code-files",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T12:05:21Z",
+   "size_kb": 9274
+  },
+  {
+   "full_name": "tomsamu/vite-react-tailwind",
+   "default_branch": "main",
+   "pushed_at": "2026-10-08T10:07:37Z",
+   "size_kb": 31
+  },
+  {
+   "full_name": "Aznar-7/Mi_Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T01:44:58Z",
+   "size_kb": 81111
+  },
+  {
+   "full_name": "bbwlc/refcard-03-fe-react-vite",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T14:59:04Z",
+   "size_kb": 928
+  },
+  {
+   "full_name": "vedantdashore/react-portfolio-repo",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T06:03:57Z",
+   "size_kb": 822
+  },
+  {
+   "full_name": "SamD20/Portfolio-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T00:45:04Z",
+   "size_kb": 109
+  },
+  {
+   "full_name": "wiridlangit/portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-16T17:44:02Z",
+   "size_kb": 32419
+  },
+  {
+   "full_name": "mojahidmamu/Portfolio-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-14T02:31:09Z",
+   "size_kb": 56825
+  },
+  {
+   "full_name": "prendas-adrian/portfolio",
+   "default_branch": "master",
+   "pushed_at": "2026-10-03T23:50:27Z",
+   "size_kb": 11095
+  },
+  {
+   "full_name": "Cannyokpoto/vite-react-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T17:37:55Z",
+   "size_kb": 9130
+  },
+  {
+   "full_name": "Brunlps/projeto-filtrar-produtos-react",
+   "default_branch": "main",
+   "pushed_at": "2026-10-15T14:08:18Z",
+   "size_kb": 59
+  },
+  {
+   "full_name": "Lunardice/Vite-React-Project",
+   "default_branch": "main",
+   "pushed_at": "2026-10-12T20:11:04Z",
+   "size_kb": 398
+  },
+  {
+   "full_name": "umutxyp/Discord-Bot-Website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T05:41:34Z",
+   "size_kb": 1938
+  },
+  {
+   "full_name": "Jisap/Drivea-frontend",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T15:17:30Z",
+   "size_kb": 129
+  },
+  {
+   "full_name": "Munna-Scriptz/Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-01T14:36:29Z",
+   "size_kb": 60332
+  },
+  {
+   "full_name": "mahin-khalid/react-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-23T11:53:56Z",
+   "size_kb": 37
+  },
+  {
+   "full_name": "itwaasyou/Medisense",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T16:36:25Z",
+   "size_kb": 7406
+  },
+  {
+   "full_name": "KAMO333/Revamped-Portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-31T22:56:13Z",
+   "size_kb": 11204
+  },
+  {
+   "full_name": "111202415765-maker/PSK-REACT-VITE",
+   "default_branch": "main",
+   "pushed_at": "2026-10-28T03:16:08Z",
+   "size_kb": 41
+  },
+  {
+   "full_name": "pooaras/portfolio-page",
+   "default_branch": "master",
+   "pushed_at": "2026-10-19T11:20:01Z",
+   "size_kb": 10390
+  },
+  {
+   "full_name": "AlgonDevGCEK/ALGON_DC_GCEK",
+   "default_branch": "main",
+   "pushed_at": "2026-10-03T07:17:44Z",
+   "size_kb": 11473
+  },
+  {
+   "full_name": "Derrick-MUGISHA/Session-State-Management-in-React",
+   "default_branch": "main",
+   "pushed_at": "2026-10-17T11:06:16Z",
+   "size_kb": 68
+  },
+  {
+   "full_name": "kdghgz/website-profile",
+   "default_branch": "main",
+   "pushed_at": "2026-10-05T07:37:33Z",
+   "size_kb": 34945
+  },
+  {
+   "full_name": "AaronZ345/Athena-personal-academic-page",
+   "default_branch": "main",
+   "pushed_at": "2026-10-30T03:28:57Z",
+   "size_kb": 522
+  },
+  {
+   "full_name": "qblazem/reactportfoliowebsite",
+   "default_branch": "master",
+   "pushed_at": "2026-10-01T20:06:22Z",
+   "size_kb": 24563
+  },
+  {
+   "full_name": "oyfaatuva/oyfa-website",
+   "default_branch": "master",
+   "pushed_at": "2026-11-04T19:19:52Z",
+   "size_kb": 755867
+  },
+  {
+   "full_name": "its-shilpa/react-space-portfolio",
+   "default_branch": "main",
+   "pushed_at": "2026-10-04T19:13:05Z",
+   "size_kb": 45460
+  },
+  {
+   "full_name": "arunragha/react-vite-app",
+   "default_branch": "main",
+   "pushed_at": "2026-10-29T15:01:58Z",
+   "size_kb": 83
+  },
+  {
+   "full_name": "TreunLtd/treun-website",
+   "default_branch": "main",
+   "pushed_at": "2026-10-22T03:36:42Z",
+   "size_kb": 722089
+  },
+  {
+   "full_name": "UMLCloudComputing/UMLCloudComputing.github.io",
+   "default_branch": "main",
+   "pushed_at": "2026-10-26T15:24:46Z",
+   "size_kb": 45926
+  },
+  {
+   "full_name": "reactjs/it.react.dev",
+   "default_branch": "main",
+   "pushed_at": "2026-11-03T09:09:59Z",
+   "size_kb": 171791
+  },
+  {
+   "full_name": "Jefino9488/template-vite-react-node-postgres",
+   "default_branch": "master",
+   "pushed_at": "2026-10-13T16:11:32Z",
+   "size_kb": 536
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "tried": {
+  "manufao/toonhub-react-vite": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "prerna12github/Personal-Portfolio": {
+   "ok": true,
+   "url": "https://github.com/prerna12github/Personal-Portfolio/tree/7c3ae8da0251960af1d584f7744d2de9a6562db6",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Hi, I\u2019m Prerna\")",
+      "text": "Hi, I\u2019m Prerna"
+     },
+     {
+      "selector": "h2:has-text(\"Curiosity isa useful habit.\")",
+      "text": "Curiosity isa useful habit."
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "0xCybri-313/react-starter-project": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "RuslanMustafin87/react-vite": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "Kuberwastaken/Kuberwastaken.github.io": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "Darzjohn/Portfolio-website": {
+   "ok": true,
+   "url": "https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Creative solutions.Reliable support.\")",
+      "text": "Creative solutions.Reliable support."
+     },
+     {
+      "selector": "h2:has-text(\"About Me\")",
+      "text": "About Me"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "MMansy19/E-Commerce-Website": {
+   "ok": false,
+   "why": "build: ob:274:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.16.0\n"
+  },
+  "callibra/Personal-Website": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "chelluanjusri-glitch/foodexpress-react-vite": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "SyedMuhammadImad/react-portfolio": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "gabrielvasc06/barbearia_web": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "Fabian-Gams/Erste-React_Website": {
+   "ok": true,
+   "url": "https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3",
+   "build": "react-scripts",
+   "nav_file": "src/components/navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h2:has-text(\"Wer ist ApfelFreude?\")",
+      "text": "Wer ist ApfelFreude?"
+     },
+     {
+      "selector": "h2:has-text(\"Unsere Versprechen\")",
+      "text": "Unsere Versprechen"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "codewithmuh/fable5-websites": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "As-Raparigas-do-Codigo/ardc-website": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "shushaykebedew/sheqlee-admin-panel": {
+   "ok": false,
+   "why": "build: ob:274:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n\nNode.js v22.16.0\n"
+  },
+  "bhavyasachula/PortfolioReact": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "giasinguyen/devfolio": {
+   "ok": false,
+   "why": "first page shows 1 usable headings (need 2)"
+  },
+  "ZenDem77/React-Website": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "aniruddhaadak80/vite-react-project": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "reactjs/zh-hans.react.dev": {
+   "ok": false,
+   "why": "uses Next.js"
+  },
+  "RichardGuo24/ReactPortfolio": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "luizadaso/Portfolio-Web": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "dpla/dpla-frontend": {
+   "ok": false,
+   "why": "uses Next.js"
+  },
+  "naveennagarajan34/react-vite-website": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "jimGJW/vite-react-demo": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "CodeWithSukhwinder/EcommerceWebsite": {
+   "ok": false,
+   "why": "first page shows 1 usable headings (need 2)"
+  },
+  "EasyWebDev123/Car-Website-with-ReactJS": {
+   "ok": false,
+   "why": "first page shows 0 usable headings (need 2)"
+  },
+  "sachinnayak7017/sachin-portfolio-react": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "BMW-CCA-PSR/bmwccapsr-website-gatsby": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "nahidhk/Github-api-Portfolio": {
+   "ok": true,
+   "url": "https://github.com/nahidhk/Github-api-Portfolio/tree/b3cf76c71d6ece48520b0f5e5e1ec87fd3b74be6",
+   "build": "react-scripts",
+   "nav_file": "src/components/Nav.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"NAHID HK\")",
+      "text": "NAHID HK"
+     },
+     {
+      "selector": "h2:has-text(\"Tech stack\")",
+      "text": "Tech stack"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "axelfhagen/first-website": {
+   "ok": true,
+   "url": "https://github.com/axelfhagen/first-website/tree/7432262c2cdbb7b96ddfc78f6bd6787277af4206",
+   "build": "vite",
+   "nav_file": "src/components/Header.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Hey, I\u2019m Axel!\")",
+      "text": "Hey, I\u2019m Axel!"
+     },
+     {
+      "selector": "h2:has-text(\"Projects\")",
+      "text": "Projects"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "Technical-Club-Flux-SATI/FLUX-FRONTEND": {
+   "ok": true,
+   "url": "https://github.com/Technical-Club-Flux-SATI/FLUX-FRONTEND/tree/01d23d84c8d50efec68e4e179b0c2c24fa310b5e",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"FLUXROBOTICS\")",
+      "text": "FLUXROBOTICS"
+     },
+     {
+      "selector": "h2:has-text(\"Feature Spotlights\")",
+      "text": "Feature Spotlights"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "kyrie25/portfolio": {
+   "ok": false,
+   "why": "not a React site"
+  },
+  "miteshtagadiya/microfrontend-react": {
+   "ok": false,
+   "why": "not a React site"
+  },
+  "Rathish-devoloper/Rathish-Portfolio": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "Shivam-Sharma-1/3D-Portfolio": {
+   "ok": false,
+   "why": "uses Next.js"
+  },
+  "LittleCodr/portfolio": {
+   "ok": false,
+   "why": "uses Next.js"
+  },
+  "reactjs/pt-br.react.dev": {
+   "ok": false,
+   "why": "uses Next.js"
+  },
+  "CREATE-Conference/create-website": {
+   "ok": false,
+   "why": "uses Next.js"
+  },
+  "MuhammadLuthfi2003/portfolio-website": {
+   "ok": false,
+   "why": "first page shows 0 usable headings (need 2)"
+  },
+  "suryaaxc/Portfolio": {
+   "ok": true,
+   "url": "https://github.com/suryaaxc/Portfolio/tree/009c14af0207e27cf29c2296618c856399739be2",
+   "build": "vite",
+   "nav_file": "src/pages/Header/Header.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"HelloI'm Suryakant\")",
+      "text": "HelloI'm Suryakant"
+     },
+     {
+      "selector": "h2:has-text(\"Suryakant\")",
+      "text": "Suryakant"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "m4rri4nne/portfolio": {
+   "ok": false,
+   "why": "first page shows 0 usable headings (need 2)"
+  },
+  "qbreader/website": {
+   "ok": false,
+   "why": "not a React site"
+  },
+  "HallidayInc/HallidayApiPrivyReactExamples": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "rakib-gazi/PortfolioReact": {
+   "ok": true,
+   "url": "https://github.com/rakib-gazi/PortfolioReact/tree/abd8da8f1d6e90cf9fd77a6a6b0bef97f9d8cf9a",
+   "build": "vite",
+   "nav_file": "src/Components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h2:has-text(\"Front-End Developer\")",
+      "text": "Front-End Developer"
+     },
+     {
+      "selector": "h1:has-text(\"Mohammed Rakib Gazi\")",
+      "text": "Mohammed Rakib Gazi"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  }
+ },
+ "swaps": [
+  {
+   "old_host": "https://github.com/nagoloumdaniel/Nagos/tree/8e72a886e004ec4f6428d412ac7936f65220c0f1",
+   "why_failed": "preserved text not found on the first page",
+   "new_host": "https://github.com/prerna12github/Personal-Portfolio/tree/7c3ae8da0251960af1d584f7744d2de9a6562db6",
+   "new_nav_file": "src/components/Navbar.jsx",
+   "new_build": "vite",
+   "date": "2026-11-06"
+  },
+  {
+   "old_host": "https://github.com/uzairkhanadv/My-react-portfolio/tree/2cd0976d97e3f73d2dd3e339ff70293e1ce8cbb0",
+   "why_failed": "preserved text not found on the first page",
+   "new_host": "https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93",
+   "new_nav_file": "src/components/Navbar.jsx",
+   "new_build": "vite",
+   "date": "2026-11-06"
+  },
+  {
+   "old_host": "https://github.com/juanfalibene/music-portfolio/tree/50095714c9fcd86a76fb3ac2f1ef22a4dc2c41c7",
+   "why_failed": "preserved text not found on the first page",
+   "new_host": "https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3",
+   "new_nav_file": "src/components/navbar.jsx",
+   "new_build": "react-scripts",
+   "date": "2026-11-06"
+  },
+  {
+   "old_host": "https://github.com/Milan-960/Myportfolio/tree/4696ddd0430c3849a1ca0282bfa61a98fd51ffec",
+   "why_failed": "preserved text not found on the first page",
+   "new_host": "https://github.com/nahidhk/Github-api-Portfolio/tree/b3cf76c71d6ece48520b0f5e5e1ec87fd3b74be6",
+   "new_nav_file": "src/components/Nav.jsx",
+   "new_build": "react-scripts",
+   "date": "2026-11-06"
+  },
+  {
+   "old_host": "https://github.com/lroy-stack/portfolio-react/tree/0642a6e12ddf13fdc749cf5c74cbd34694b6ac80",
+   "why_failed": "build: vate/tmp/fe-study1-ready/lroy-stack__portfolio-react/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:19705:13)\n    at Object.renderChunk (file:///private/tmp/fe-study1-ready/lroy-stack__portfolio-react/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:19740:27)\n    at file:///private/tmp/fe-study1-ready/lroy-stack__portfolio-react/node_modules/rollup/dist/es/shared/node-entry.js:24031:40\u001b[39m\n",
+   "new_host": "https://github.com/axelfhagen/first-website/tree/7432262c2cdbb7b96ddfc78f6bd6787277af4206",
+   "new_nav_file": "src/components/Header.jsx",
+   "new_build": "vite",
+   "date": "2026-11-06"
+  },
+  {
+   "old_host": "https://github.com/xbnikhil/Nikhil-Portfolio/tree/a7447a80ac6c1c4c61e595c9ccf6202d8df0d4b0",
+   "why_failed": "preserved text not found on the first page",
+   "new_host": "https://github.com/Technical-Club-Flux-SATI/FLUX-FRONTEND/tree/01d23d84c8d50efec68e4e179b0c2c24fa310b5e",
+   "new_nav_file": "src/components/Navbar.jsx",
+   "new_build": "vite",
+   "date": "2026-11-06"
+  },
+  {
+   "old_host": "https://github.com/DbHridoy/React-Router-Portfolio/tree/23935161bbcb94a17ab95c3e48b91f8a88001920",
+   "why_failed": "build: modules/esbuild/lib/main.js:623:9)\n    at handleIncomingPacket (/private/tmp/fe-study1-ready/DbHridoy__React-Router-Portfolio/node_modules/esbuild/lib/main.js:678:12)\n    at Socket.readFromStdout (/private/tmp/fe-study1-ready/DbHridoy__React-Router-Portfolio/node_modules/esbuild/lib/main.js:601:7)\n    at Socket.emit (node:events:518:28)\n    at addChunk (node:internal/streams/readable:561:12)\u001b[39m\n",
+   "new_host": "https://github.com/suryaaxc/Portfolio/tree/009c14af0207e27cf29c2296618c856399739be2",
+   "new_nav_file": "src/pages/Header/Header.jsx",
+   "new_build": "vite",
+   "date": "2026-11-06"
+  },
+  {
+   "old_host": "https://github.com/ZamanDev313/zaman-dev/tree/faa59b2270b190dee2c7ab23116c0cdcc5a25eaf",
+   "why_failed": "preserved text not found on the first page",
+   "new_host": "https://github.com/rakib-gazi/PortfolioReact/tree/abd8da8f1d6e90cf9fd77a6a6b0bef97f9d8cf9a",
+   "new_nav_file": "src/Components/Navbar.jsx",
+   "new_build": "vite",
+   "date": "2026-11-06"
+  }
+ ]
+}

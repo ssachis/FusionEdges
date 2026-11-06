@@ -1,0 +1,138 @@
+829 candidates recorded in experiments/study-1/candidates.json
+8 hosts to replace
+candidate manufao/toonhub-react-vite
+    skip no navbar/nav/header file in src/
+candidate prerna12github/Personal-Portfolio
+    PASS 
+candidate 0xCybri-313/react-starter-project
+    skip no package.json at the root
+candidate RuslanMustafin87/react-vite
+    skip no navbar/nav/header file in src/
+candidate Kuberwastaken/Kuberwastaken.github.io
+    skip no navbar/nav/header file in src/
+candidate Darzjohn/Portfolio-website
+    PASS 
+candidate MMansy19/E-Commerce-Website
+    skip build: ob:274:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.16.0
+
+candidate callibra/Personal-Website
+    skip no navbar/nav/header file in src/
+candidate chelluanjusri-glitch/foodexpress-react-vite
+    skip no navbar/nav/header file in src/
+candidate SyedMuhammadImad/react-portfolio
+    skip no navbar/nav/header file in src/
+candidate gabrielvasc06/barbearia_web
+    skip no navbar/nav/header file in src/
+candidate Fabian-Gams/Erste-React_Website
+    PASS 
+candidate codewithmuh/fable5-websites
+    skip no navbar/nav/header file in src/
+candidate As-Raparigas-do-Codigo/ardc-website
+    skip no navbar/nav/header file in src/
+candidate shushaykebedew/sheqlee-admin-panel
+    skip build: ob:274:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.16.0
+
+candidate bhavyasachula/PortfolioReact
+    skip no package.json at the root
+candidate giasinguyen/devfolio
+    skip first page shows 1 usable headings (need 2)
+candidate ZenDem77/React-Website
+    skip no package.json at the root
+candidate aniruddhaadak80/vite-react-project
+    skip no navbar/nav/header file in src/
+candidate reactjs/zh-hans.react.dev
+    skip uses Next.js
+candidate RichardGuo24/ReactPortfolio
+    skip no navbar/nav/header file in src/
+candidate luizadaso/Portfolio-Web
+    skip no navbar/nav/header file in src/
+candidate dpla/dpla-frontend
+    skip uses Next.js
+candidate naveennagarajan34/react-vite-website
+    skip no navbar/nav/header file in src/
+candidate jimGJW/vite-react-demo
+    skip no navbar/nav/header file in src/
+candidate CodeWithSukhwinder/EcommerceWebsite
+    skip first page shows 1 usable headings (need 2)
+candidate EasyWebDev123/Car-Website-with-ReactJS
+    skip first page shows 0 usable headings (need 2)
+candidate sachinnayak7017/sachin-portfolio-react
+    skip no navbar/nav/header file in src/
+candidate BMW-CCA-PSR/bmwccapsr-website-gatsby
+    skip no package.json at the root
+candidate nahidhk/Github-api-Portfolio
+    PASS 
+candidate axelfhagen/first-website
+    PASS 
+candidate Technical-Club-Flux-SATI/FLUX-FRONTEND
+    PASS 
+candidate kyrie25/portfolio
+    skip not a React site
+candidate miteshtagadiya/microfrontend-react
+    skip not a React site
+candidate Rathish-devoloper/Rathish-Portfolio
+    skip no package.json at the root
+candidate Shivam-Sharma-1/3D-Portfolio
+    skip uses Next.js
+candidate LittleCodr/portfolio
+    skip uses Next.js
+candidate reactjs/pt-br.react.dev
+    skip uses Next.js
+candidate CREATE-Conference/create-website
+    skip uses Next.js
+candidate MuhammadLuthfi2003/portfolio-website
+    skip first page shows 0 usable headings (need 2)
+candidate suryaaxc/Portfolio
+    PASS 
+candidate m4rri4nne/portfolio
+    skip first page shows 0 usable headings (need 2)
+candidate qbreader/website
+    skip not a React site
+candidate HallidayInc/HallidayApiPrivyReactExamples
+    skip no navbar/nav/header file in src/
+candidate rakib-gazi/PortfolioReact
+    PASS 
+  nagoloumdaniel--alemoraru -> prerna12github--alemoraru
+  nagoloumdaniel--divijg19 -> prerna12github--divijg19
+  uzairkhanadv--shubhamverma1811 -> darzjohn--shubhamverma1811
+  uzairkhanadv--alvin-dennis -> darzjohn--alvin-dennis
+  juanfalibene--akhila-ariyachan -> fabian-gams--akhila-ariyachan
+  juanfalibene--tejas164321 -> fabian-gams--tejas164321
+  milan-960--alvin-dennis -> nahidhk--alvin-dennis
+  milan-960--akhila-ariyachan -> nahidhk--akhila-ariyachan
+  lroy-stack--aniruddhaadak80 -> axelfhagen--aniruddhaadak80
+  lroy-stack--divijg19 -> axelfhagen--divijg19
+  xbnikhil--abjt14 -> technical-club-flux-sati--abjt14
+  xbnikhil--alemoraru -> technical-club-flux-sati--alemoraru
+  dbhridoy--tejas164321 -> suryaaxc--tejas164321
+  dbhridoy--ahnafnafee -> suryaaxc--ahnafnafee
+  zamandev313--memoona-tech -> rakib-gazi--memoona-tech
+  zamandev313--alvin-dennis -> rakib-gazi--alvin-dennis
+
+Replaced 8 hosts. Log: experiments/study-1/replacements.json. Now re-run experiments/run-study1-ready.command to confirm all 15.
+host prerna12github/Personal-Portfolio/tree/7c3ae8da0251960af1d58
+    OK  []
+host Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40
+    OK  []
+host Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50
+    OK  []
+host nahidhk/Github-api-Portfolio/tree/b3cf76c71d6ece48520b0f5e5e
+    OK  []
+host axelfhagen/first-website/tree/7432262c2cdbb7b96ddfc78f6bd678
+    OK  []
+host Technical-Club-Flux-SATI/FLUX-FRONTEND/tree/01d23d84c8d50efe
+    OK  ['console: Missing property']
+host suryaaxc/Portfolio/tree/009c14af0207e27cf29c2296618c85639973
+    OK  []
+host rakib-gazi/PortfolioReact/tree/abd8da8f1d6e90cf9fd77a6a6b0be
+    OK  []
+
+hosts ok 15/15, donors ok 14/14
