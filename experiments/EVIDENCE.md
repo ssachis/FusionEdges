@@ -16,9 +16,9 @@ Every FusionEdges run belongs to one batch below. **Only batches marked _study_ 
 | Pilot (27 Oct) | pilot | 12 | 4 | A, D, M1 | gemini-3.5-flash-lite, gemini-3.6-flash | 4 navbar tasks, agent alone vs agent + report, then the first port runs. Models mixed after a quota fallback. |
 | Port v1 (1 Nov) | development | 16 | 16 | M1 | no AI | First rule-based port on 16 tasks, no browser check. |
 | Port v2 (1 Nov) | development | 20 | 20 | M2 | no AI | Rules added after v1's failures; first browser check. |
-| Preliminary navbar comparison (2 Nov) | preliminary | 52 | 20 | A, M | gemini-3.5-flash-lite | 16 navbar tasks: agent alone (2 runs each, gemini-3.5-flash-lite) vs port v3 (no AI), with a side-by-side review. Fair setup, but the port's rules were written while looking at these tasks. |
+| Preliminary navbar comparison (2 Nov) | preliminary | 52 | 20 | A, M3 | gemini-3.5-flash-lite | 16 navbar tasks: agent alone (2 runs each, gemini-3.5-flash-lite) vs port v3 (no AI), with a side-by-side review. Fair setup, but the port's rules were written while looking at these tasks. |
 | Adaptive pilot v1 (2 Nov) | development | 11 | 4 | A, AD | gemini-3.6-flash | 7 of 32 runs across navbar, footer, card, accordion; adaptive runs crashed on a Gemini tool-call bug. |
-| Six-run diagnostic attempts (2 Nov evening) | development | 3 | 1 | AD | gemini-3.6-flash | Card, accordion, footer on two familiar hosts; stopped by the gemini-3.6-flash free quota. |
-| Study 1: navbar, Next.js donor into a React site | study | 0 | 0 | - | - | Frozen pipeline (port v4 + adaptive), ~30 fresh tasks, agent alone vs FusionEdges, 2 runs each, gemini-3.5-flash-lite, blind review of a sample. See experiments/STUDY-1-PLAN.md. |
+| Six-run diagnostic attempts (2 Nov evening) | development | 10 | 3 | A, AD | gemini-3.6-flash | Card, accordion, footer on two familiar hosts; stopped by the gemini-3.6-flash free quota. |
+| Study 1: navbar, Next.js donor into a React site | study | 121 | 30 | A, AD | gemini-3.5-flash-lite | Frozen pipeline (port v4 + adaptive), ~30 fresh tasks, agent alone vs FusionEdges, 2 runs each, gemini-3.5-flash-lite, blind review of a sample. See experiments/STUDY-1-PLAN.md. |
 
 Approach letters: A agent alone · D agent + AI-written report · M FusionEdges port, no AI (M1, M2 earlier versions) · AD adaptive FusionEdges (rules first, report and AI only as needed).

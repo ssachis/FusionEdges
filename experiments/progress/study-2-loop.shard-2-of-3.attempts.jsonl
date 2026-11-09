@@ -1,0 +1,55 @@
+{"event": "started", "cell": "r1|t2|parallel", "run_id": "20261109-074353-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t2|parallel", "run_id": "20261109-074353-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 102718, "seconds": 57.3, "status": "done"}
+{"event": "started", "cell": "r1|t2|prompt", "run_id": "20261109-074451-prompt-w2", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t2|prompt", "run_id": "20261109-074451-prompt-w2", "condition": "prompt", "error": "Could not download Oliver-Sampa/hair-salon-website: remove the file manually to continue.. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t2|loop", "run_id": "20261109-074453-loop-w2", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t2|loop", "run_id": "20261109-074453-loop-w2", "condition": "loop", "quota_retry": false, "tokens": 61819, "seconds": 91.9, "status": "done"}
+{"event": "started", "cell": "r1|t5|parallel", "run_id": "20261109-074626-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t5|parallel", "run_id": "20261109-074626-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 27832, "seconds": 93.1, "status": "done"}
+{"event": "started", "cell": "r1|t5|prompt", "run_id": "20261109-074800-prompt-w2", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t5|prompt", "run_id": "20261109-074800-prompt-w2", "condition": "prompt", "quota_retry": false, "tokens": 9065, "seconds": 46.1, "status": "done"}
+{"event": "started", "cell": "r1|t5|loop", "run_id": "20261109-074847-loop-w2", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t5|loop", "run_id": "20261109-074847-loop-w2", "condition": "loop", "quota_retry": false, "tokens": 36676, "seconds": 110.2, "status": "done"}
+{"event": "started", "cell": "r1|t8|parallel", "run_id": "20261109-075038-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t8|parallel", "run_id": "20261109-075038-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 34537, "seconds": 40.6, "status": "done"}
+{"event": "started", "cell": "r1|t8|prompt", "run_id": "20261109-075120-prompt-w2", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t8|prompt", "run_id": "20261109-075120-prompt-w2", "condition": "prompt", "quota_retry": false, "tokens": 8336, "seconds": 34.5, "status": "done"}
+{"event": "started", "cell": "r1|t8|loop", "run_id": "20261109-075155-loop-w2", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t8|loop", "run_id": "20261109-075155-loop-w2", "condition": "loop", "quota_retry": false, "tokens": 16341, "seconds": 38.9, "status": "done"}
+{"event": "started", "cell": "r1|t11|prompt", "run_id": "20261109-075235-prompt-w2", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t11|prompt", "run_id": "20261109-075235-prompt-w2", "condition": "prompt", "quota_retry": false, "tokens": 12252, "seconds": 38.7, "status": "done"}
+{"event": "started", "cell": "r1|t11|parallel", "run_id": "20261109-075315-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t11|parallel", "run_id": "20261109-075315-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 32231, "seconds": 93.7, "status": "done"}
+{"event": "started", "cell": "r1|t11|loop", "run_id": "20261109-075450-loop-w2", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t11|loop", "run_id": "20261109-075450-loop-w2", "condition": "loop", "quota_retry": false, "tokens": 10997, "seconds": 86.7, "status": "done"}
+{"event": "started", "cell": "r1|t14|prompt", "run_id": "20261109-075617-prompt-w2", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t14|prompt", "run_id": "20261109-075617-prompt-w2", "condition": "prompt", "quota_retry": false, "tokens": 9860, "seconds": 37.3, "status": "done"}
+{"event": "started", "cell": "r1|t14|parallel", "run_id": "20261109-075656-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t14|parallel", "run_id": "20261109-075656-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 29651, "seconds": 60.8, "status": "done"}
+{"event": "started", "cell": "r1|t14|loop", "run_id": "20261109-075758-loop-w2", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t14|loop", "run_id": "20261109-075758-loop-w2", "condition": "loop", "quota_retry": false, "tokens": 43069, "seconds": 105.3, "status": "done"}
+{"event": "started", "cell": "r1|t17|loop", "run_id": "20261109-075944-loop-w2", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t17|loop", "run_id": "20261109-075944-loop-w2", "condition": "loop", "quota_retry": false, "tokens": 36318, "seconds": 203.8, "status": "done"}
+{"event": "started", "cell": "r1|t17|parallel", "run_id": "20261109-080309-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t17|parallel", "run_id": "20261109-080309-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 77932, "seconds": 195.9, "status": "done"}
+{"event": "started", "cell": "r1|t17|prompt", "run_id": "20261109-080626-prompt-w2", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t17|prompt", "run_id": "20261109-080626-prompt-w2", "condition": "prompt", "quota_retry": false, "tokens": 12986, "seconds": 41.7, "status": "done"}
+{"event": "started", "cell": "r1|t20|prompt", "run_id": "20261109-080708-prompt-w2", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t20|prompt", "run_id": "20261109-080708-prompt-w2", "condition": "prompt", "quota_retry": false, "tokens": 23964, "seconds": 13.8, "status": "done"}
+{"event": "started", "cell": "r1|t20|parallel", "run_id": "20261109-080723-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t20|parallel", "run_id": "20261109-080723-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 96596, "seconds": 62.6, "status": "done"}
+{"event": "started", "cell": "r1|t20|loop", "run_id": "20261109-080827-loop-w2", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t20|loop", "run_id": "20261109-080827-loop-w2", "condition": "loop", "quota_retry": false, "tokens": 37988, "seconds": 47.6, "status": "done"}
+{"event": "started", "cell": "r1|t23|parallel", "run_id": "20261109-080915-parallel-w2", "condition": "parallel"}
+{"event": "exception", "cell": "r1|t23|parallel", "run_id": "20261109-080915-parallel-w2", "condition": "parallel", "error": "[Errno 28] No space left on device: '/Users/sachisingh/Desktop/fusionedges-5/output/20261109-080915-parallel-w2/run.json'", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t23|prompt", "run_id": "20261109-080923-prompt-w2", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t23|prompt", "run_id": "20261109-080923-prompt-w2", "condition": "prompt", "error": "[Errno 28] No space left on device: '/Users/sachisingh/Desktop/fusionedges-5/output/20261109-080923-prompt-w2'", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t23|loop", "run_id": "20261109-080924-loop-w2", "condition": "loop"}
+{"event": "exception", "cell": "r1|t23|loop", "run_id": "20261109-080924-loop-w2", "condition": "loop", "error": "[Errno 28] No space left on device: '/Users/sachisingh/Desktop/fusionedges-5/output/20261109-080924-loop-w2/run.json'", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t26|prompt", "run_id": "20261109-080925-prompt-w2", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t26|prompt", "run_id": "20261109-080925-prompt-w2", "condition": "prompt", "error": "[Errno 28] No space left on device: '/Users/sachisingh/Desktop/fusionedges-5/output/20261109-080925-prompt-w2'", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t2|prompt", "run_id": "20261109-083209-prompt-w2", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t2|prompt", "run_id": "20261109-083209-prompt-w2", "condition": "prompt", "quota_retry": false, "tokens": 38804, "seconds": 52.0, "status": "done"}
+{"event": "started", "cell": "r1|t23|parallel", "run_id": "20261109-083302-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t23|parallel", "run_id": "20261109-083302-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 110563, "seconds": 255.3, "status": "done"}
+{"event": "started", "cell": "r1|t23|prompt", "run_id": "20261109-083719-prompt-w2", "condition": "prompt"}

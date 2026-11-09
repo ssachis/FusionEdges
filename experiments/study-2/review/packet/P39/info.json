@@ -1,0 +1,18 @@
+{
+ "pair": "P39",
+ "donor_navbar_file": "src/components/Header.tsx",
+ "host_texts_that_must_survive": [
+  "Full stack engineer, technical lead",
+  "Let's talk"
+ ],
+ "results": {
+  "A": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "B": {
+   "site_built": false,
+   "screenshots": []
+  }
+ }
+}

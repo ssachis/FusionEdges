@@ -531,7 +531,10 @@ def run_edit_agent(task: str, source: Path, donor: Path, output: Path, scan: dic
 
 
 # ------------------------------------------------------------ one-shot editor
-_BLOCK = re.compile(r"<<<FILE\s+(.+?)>>>\n(.*?)\n?<<<END>>>", re.S)
+# A file ends at <<<END>>>. Models (gemini-3.5-flash-lite in Study 2's first runs) often skip <<<END>>> and go straight
+# to the next block or <<<DONE>>>; the old strict pattern silently dropped those files. A block that runs to the end of
+# the answer without any closing marker is still rejected: that is a truncated file, not a finished one.
+_BLOCK = re.compile(r"<<<FILE\s+(.+?)>>>\n(.*?)\n?(?:<<<END>>>|(?=<<<(?:FILE\s|DELETE\s|COPY\s|DONE>>>)))", re.S)
 _DELETE = re.compile(r"<<<DELETE\s+(.+?)>>>")
 _COPYB = re.compile(r"<<<COPY\s+(source|donor):(.+?)\s*->\s*(.+?)>>>")
 
@@ -577,16 +580,11 @@ def files_context(retrieved: dict, roots: dict, budget_chars: int = 48000, per_f
     return "\n\n".join(files_blocks(retrieved, roots, budget_chars, per_file))
 
 
-def run_oneshot(task: str, source: Path, donor: Path, output: Path, scan: dict, build_enabled: bool, log,
-                report: dict | None = None, component: str = "", started_from: str = "source",
-                max_repairs: int = 2, budget_chars: int | None = None, after_build=None) -> dict:
-    """One request returns all files; if the build fails, the errors go back for up to `max_repairs` fixes.
-    `after_build(output)` -> list of problems (the browser check): when the build passes but a user would see a
-    problem, those problems go back the same way, within the same repair budget."""
-    s = Session("oneshot", log)
+def oneshot_first_message(task: str, source: Path, donor: Path, scan: dict, log, report: dict | None = None,
+                          component: str = "", started_from: str = "source", budget_chars: int | None = None):
+    """The one-shot editor's first request (task, both repos' briefs, the component's files, optional report).
+    Shared by run_oneshot and the feedback loop, so their first attempts are built the same way."""
     roots = {"source": source, "donor": donor}
-    ws = Workspace({"source": source, "donor": donor, "output": output}, writable="output",
-                   build_enabled=build_enabled)
     comp = rag.component_context(source, donor, scan, component, budget_chars) if component else None
     if comp is not None and not comp["found"]["donor"]:
         log(f"[oneshot] no '{component}' file found in the donor; falling back to similarity search")
@@ -625,6 +623,21 @@ def run_oneshot(task: str, source: Path, donor: Path, output: Path, scan: dict, 
     log(f"[oneshot] first message: {base_chars:,} chars (~{round(base_chars / 3.5):,} tokens)"
         + (f"; with the report {len(first):,} chars (~{round(len(first) / 3.5):,} tokens)" if report is not None else "")
         + ". If a provider answers 413, its limit is below this plus the answer size.")
+    return first, context_info
+
+
+def run_oneshot(task: str, source: Path, donor: Path, output: Path, scan: dict, build_enabled: bool, log,
+                report: dict | None = None, component: str = "", started_from: str = "source",
+                max_repairs: int = 2, budget_chars: int | None = None, after_build=None) -> dict:
+    """One request returns all files; if the build fails, the errors go back for up to `max_repairs` fixes.
+    `after_build(output)` -> list of problems (the browser check): when the build passes but a user would see a
+    problem, those problems go back the same way, within the same repair budget."""
+    s = Session("oneshot", log)
+    roots = {"source": source, "donor": donor}
+    ws = Workspace({"source": source, "donor": donor, "output": output}, writable="output",
+                   build_enabled=build_enabled)
+    first, context_info = oneshot_first_message(task, source, donor, scan, log, report=report, component=component,
+                                                started_from=started_from, budget_chars=budget_chars)
     messages = [{"role": "user", "text": first}]
     applied = {"written": [], "deleted": [], "copied": [], "errors": []}
     summary, builds, failures, attempts = "", 0, 0, 0

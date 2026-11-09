@@ -1,0 +1,26 @@
+{
+ "pair": "P59",
+ "donor_navbar_file": "src/components/navbar.tsx",
+ "host_texts_that_must_survive": [
+  "Front-End Developer",
+  "Mohammed Rakib Gazi"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg",
+    "A-desktop-component.jpg",
+    "A-mobile-component.jpg"
+   ]
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": [
+    "B-desktop.jpg",
+    "B-mobile.jpg"
+   ]
+  }
+ }
+}

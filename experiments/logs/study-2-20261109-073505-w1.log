@@ -1,0 +1,73 @@
+study-2-feedback: 180 runs planned, 0 already done; worker 1 of 3 runs tasks 1, 4, ...
+
+=== study-2-feedback · task 1/30 · repeat 1/2 · P parallel agents + checker feedback · 1/180 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [parallel] 3 agents at once, up to 2 rounds each; the first to pass every check wins
+    [try 1] [oneshot] context: 12 files (7 donor, 5 source), 13,185 chars (~3,767 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [try 1] [oneshot] first message: 17,542 chars (~5,012 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 1] [try1] sending 18,408 chars (~8,003 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 1] [try1] gemini unavailable (provider error (HTTP 503): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.); switching provider
+    [try 1] [try1] the provider is busy (HTTP 503); waiting 5s and retrying (1/4)
+    [try 2] [oneshot] context: 12 files (7 donor, 5 source), 13,185 chars (~3,767 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [try 2] [oneshot] first message: 17,542 chars (~5,012 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 2] [try2] sending 18,408 chars (~8,003 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 3] [oneshot] context: 12 files (7 donor, 5 source), 13,185 chars (~3,767 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [try 3] [oneshot] first message: 17,542 chars (~5,012 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 3] [try3] sending 18,408 chars (~8,003 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 2] [try2] round 1/2: failing: deps
+    [try 2] [try2] sending 14,984 chars (~6,515 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 3] [try3] round 1/2: PASSES every check
+    [try 1] [try1] round 1/2: PASSES every check
+    [try 2] [try2] round 2/2: failing: deps
+    [parallel] keeping attempt 3 (first to pass)
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: works at desktop and phone width
+    Code changes: 9 files (+301 -73 lines), see changes.diff
+    -> passed 7/7
+
+=== study-2-feedback · task 1/30 · repeat 1/2 · A agent alone · 2/180 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [oneshot] context: 12 files (7 donor, 5 source), 13,185 chars (~3,767 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [oneshot] first message: 17,542 chars (~5,012 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 18,408 chars (~8,003 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 8, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] the page works at desktop and phone width
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: works at desktop and phone width
+    Code changes: 9 files (+301 -73 lines), see changes.diff
+    -> passed 7/7
+
+=== study-2-feedback · task 1/30 · repeat 1/2 · L agent + checker feedback loop · 3/180 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [loop] one agent, up to 6 rounds; it stops at the first round that passes every check
+    [oneshot] context: 12 files (7 donor, 5 source), 13,185 chars (~3,767 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [oneshot] first message: 17,542 chars (~5,012 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [loop] sending 18,408 chars (~8,003 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 1/6: PASSES every check
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: works at desktop and phone width
+    Code changes: 10 files (+320 -73 lines), see changes.diff
+    -> passed 7/7
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/__main__.py", line 165, in <module>
+    sys.exit(main())
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/__main__.py", line 134, in main
+    rows = experiment.run_experiment(spec, conditions=a.conditions.split(",") if a.conditions else None,
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/experiment.py", line 49, in run_experiment
+    return _run(spec, log, conditions, repeats, seed, build)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/experiment.py", line 186, in _run
+    c = _c.get(cid) or _c.record(recs[base]["id"], recs[treated]["id"], experiment=name + tag)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/compare.py", line 191, in record
+    raise ValueError("compare an agent-alone run with a report run")
+ValueError: compare an agent-alone run with a report run

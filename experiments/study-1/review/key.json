@@ -1,0 +1,482 @@
+{
+ "P01": {
+  "task": "oliver-sampa--coderx85",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153305-adaptive-w1",
+  "B_run": "20261106-153208-prompt-w1"
+ },
+ "P02": {
+  "task": "oliver-sampa--coderx85",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160049-adaptive-w1",
+  "B_run": "20261106-160010-prompt-w1"
+ },
+ "P03": {
+  "task": "oliver-sampa--igorkowalczyk",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153212-adaptive-w2",
+  "B_run": "20261106-153407-prompt-w2"
+ },
+ "P04": {
+  "task": "oliver-sampa--igorkowalczyk",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160349-adaptive-w2",
+  "B_run": "20261106-160323-prompt-w2"
+ },
+ "P05": {
+  "task": "xshshahab--tiendat2204",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153304-adaptive-w3",
+  "B_run": "20261106-153217-prompt-w3"
+ },
+ "P06": {
+  "task": "xshshahab--tiendat2204",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-160051-prompt-w3",
+  "B_run": "20261106-160118-adaptive-w3"
+ },
+ "P07": {
+  "task": "xshshahab--coderx85",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-153339-prompt-w1",
+  "B_run": "20261106-153423-adaptive-w1"
+ },
+ "P08": {
+  "task": "xshshahab--coderx85",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-160245-prompt-w1",
+  "B_run": "20261106-160149-adaptive-w1"
+ },
+ "P09": {
+  "task": "prerna12github--alemoraru",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153622-adaptive-w2",
+  "B_run": "20261106-153541-prompt-w2"
+ },
+ "P10": {
+  "task": "prerna12github--alemoraru",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160514-adaptive-w2",
+  "B_run": "20261106-160601-prompt-w2"
+ },
+ "P11": {
+  "task": "prerna12github--divijg19",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153453-adaptive-w3",
+  "B_run": "20261106-153603-prompt-w3"
+ },
+ "P12": {
+  "task": "prerna12github--divijg19",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160308-adaptive-w3",
+  "B_run": "20261106-160157-prompt-w3"
+ },
+ "P13": {
+  "task": "darzjohn--shubhamverma1811",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-153533-prompt-w1",
+  "B_run": "20261106-153603-adaptive-w1"
+ },
+ "P14": {
+  "task": "darzjohn--shubhamverma1811",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160356-adaptive-w1",
+  "B_run": "20261106-160322-prompt-w1"
+ },
+ "P15": {
+  "task": "darzjohn--alvin-dennis",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153752-adaptive-w2",
+  "B_run": "20261106-153923-prompt-w2"
+ },
+ "P16": {
+  "task": "darzjohn--alvin-dennis",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-160645-prompt-w2",
+  "B_run": "20261106-160706-adaptive-w2"
+ },
+ "P17": {
+  "task": "fabian-gams--akhila-ariyachan",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153702-adaptive-w3",
+  "B_run": "20261106-153811-prompt-w3"
+ },
+ "P18": {
+  "task": "fabian-gams--akhila-ariyachan",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-160441-prompt-w3",
+  "B_run": "20261106-160355-adaptive-w3"
+ },
+ "P19": {
+  "task": "fabian-gams--tejas164321",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153631-adaptive-w1",
+  "B_run": "20261106-153844-prompt-w1"
+ },
+ "P20": {
+  "task": "fabian-gams--tejas164321",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160444-adaptive-w1",
+  "B_run": "20261106-160425-prompt-w1"
+ },
+ "P21": {
+  "task": "nahidhk--alvin-dennis",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-154019-adaptive-w2",
+  "B_run": "20261106-154329-prompt-w2"
+ },
+ "P22": {
+  "task": "nahidhk--alvin-dennis",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-161003-adaptive-w2",
+  "B_run": "20261106-160832-prompt-w2"
+ },
+ "P23": {
+  "task": "nahidhk--akhila-ariyachan",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-154112-prompt-w3",
+  "B_run": "20261106-153903-adaptive-w3"
+ },
+ "P24": {
+  "task": "nahidhk--akhila-ariyachan",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160530-adaptive-w3",
+  "B_run": "20261106-160632-prompt-w3"
+ },
+ "P25": {
+  "task": "sri-3116--kaganmert",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-153923-adaptive-w1",
+  "B_run": "20261106-154132-prompt-w1"
+ },
+ "P26": {
+  "task": "sri-3116--kaganmert",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160632-adaptive-w1",
+  "B_run": "20261106-160759-prompt-w1"
+ },
+ "P27": {
+  "task": "sri-3116--aniruddhaadak80",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-154515-prompt-w2",
+  "B_run": "20261106-154416-adaptive-w2"
+ },
+ "P28": {
+  "task": "sri-3116--aniruddhaadak80",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-161238-prompt-w2",
+  "B_run": "20261106-161136-adaptive-w2"
+ },
+ "P29": {
+  "task": "rajharsh03--shubhamverma1811",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-154357-prompt-w3",
+  "B_run": "20261106-154235-adaptive-w3"
+ },
+ "P30": {
+  "task": "rajharsh03--shubhamverma1811",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160814-adaptive-w3",
+  "B_run": "20261106-160757-prompt-w3"
+ },
+ "P31": {
+  "task": "rajharsh03--igorkowalczyk",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-154312-adaptive-w1",
+  "B_run": "20261106-154205-prompt-w1"
+ },
+ "P32": {
+  "task": "rajharsh03--igorkowalczyk",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-160827-prompt-w1",
+  "B_run": "20261106-160947-adaptive-w1"
+ },
+ "P33": {
+  "task": "dineshkumar-mb--abjt14",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-154557-adaptive-w2",
+  "B_run": "20261106-154830-prompt-w2"
+ },
+ "P34": {
+  "task": "dineshkumar-mb--abjt14",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-161315-prompt-w2",
+  "B_run": "20261106-161343-adaptive-w2"
+ },
+ "P35": {
+  "task": "dineshkumar-mb--ahnafnafee",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-154417-adaptive-w3",
+  "B_run": "20261106-154657-prompt-w3"
+ },
+ "P36": {
+  "task": "dineshkumar-mb--ahnafnafee",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-161028-prompt-w3",
+  "B_run": "20261106-160846-adaptive-w3"
+ },
+ "P37": {
+  "task": "mbronstein1--kaganmert",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-154510-prompt-w1",
+  "B_run": "20261106-154714-adaptive-w1"
+ },
+ "P38": {
+  "task": "mbronstein1--kaganmert",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-161159-adaptive-w1",
+  "B_run": "20261106-161301-prompt-w1"
+ },
+ "P39": {
+  "task": "mbronstein1--tiendat2204",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-155149-prompt-w2",
+  "B_run": "20261106-154900-adaptive-w2"
+ },
+ "P40": {
+  "task": "mbronstein1--tiendat2204",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-164502-adaptive-w2",
+  "B_run": "20261106-164736-prompt-w2"
+ },
+ "P41": {
+  "task": "arif596--memoona-tech",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-154813-prompt-w3",
+  "B_run": "20261106-154919-adaptive-w3"
+ },
+ "P42": {
+  "task": "arif596--memoona-tech",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-161153-adaptive-w3",
+  "B_run": "20261106-161116-prompt-w3"
+ },
+ "P43": {
+  "task": "arif596--tejas164321",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-155205-adaptive-w1",
+  "B_run": "20261106-155312-prompt-w1"
+ },
+ "P44": {
+  "task": "arif596--tejas164321",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-164456-adaptive-w1",
+  "B_run": "20261106-161459-prompt-w1"
+ },
+ "P45": {
+  "task": "axelfhagen--aniruddhaadak80",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-155611-prompt-w2",
+  "B_run": "20261106-155256-adaptive-w2"
+ },
+ "P46": {
+  "task": "axelfhagen--aniruddhaadak80",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-164819-adaptive-w2",
+  "B_run": "20261106-165140-prompt-w2"
+ },
+ "P47": {
+  "task": "axelfhagen--divijg19",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-155415-adaptive-w3",
+  "B_run": "20261106-155022-prompt-w3"
+ },
+ "P48": {
+  "task": "axelfhagen--divijg19",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-164756-adaptive-w3",
+  "B_run": "20261106-161210-prompt-w3"
+ },
+ "P49": {
+  "task": "technical-club-flux-sati--abjt14",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-155515-prompt-w1",
+  "B_run": "20261106-155326-adaptive-w1"
+ },
+ "P50": {
+  "task": "technical-club-flux-sati--abjt14",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-164806-prompt-w1",
+  "B_run": "20261106-164639-adaptive-w1"
+ },
+ "P51": {
+  "task": "technical-club-flux-sati--alemoraru",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-155841-adaptive-w2",
+  "B_run": "20261106-155942-prompt-w2"
+ },
+ "P52": {
+  "task": "technical-club-flux-sati--alemoraru",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-165424-prompt-w2",
+  "B_run": "20261106-165400-adaptive-w2"
+ },
+ "P53": {
+  "task": "suryaaxc--tejas164321",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-155744-prompt-w3",
+  "B_run": "20261106-164506-adaptive-w3"
+ },
+ "P54": {
+  "task": "suryaaxc--tejas164321",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-165120-adaptive-w3",
+  "B_run": "20261106-165311-prompt-w3"
+ },
+ "P55": {
+  "task": "suryaaxc--ahnafnafee",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-155741-adaptive-w1",
+  "B_run": "20261106-155931-prompt-w1"
+ },
+ "P56": {
+  "task": "suryaaxc--ahnafnafee",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-165136-prompt-w1",
+  "B_run": "20261106-165015-adaptive-w1"
+ },
+ "P57": {
+  "task": "rakib-gazi--memoona-tech",
+  "repeat": 1,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-160235-adaptive-w2",
+  "B_run": "20261106-160149-prompt-w2"
+ },
+ "P58": {
+  "task": "rakib-gazi--memoona-tech",
+  "repeat": 2,
+  "A": "adaptive",
+  "B": "prompt",
+  "A_run": "20261106-165650-adaptive-w2",
+  "B_run": "20261106-165610-prompt-w2"
+ },
+ "P59": {
+  "task": "rakib-gazi--alvin-dennis",
+  "repeat": 1,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-160023-prompt-w3",
+  "B_run": "20261106-155816-adaptive-w3"
+ },
+ "P60": {
+  "task": "rakib-gazi--alvin-dennis",
+  "repeat": 2,
+  "A": "prompt",
+  "B": "adaptive",
+  "A_run": "20261106-165355-prompt-w3",
+  "B_run": "20261106-165432-adaptive-w3"
+ }
+}

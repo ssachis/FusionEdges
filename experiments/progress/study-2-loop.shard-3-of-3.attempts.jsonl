@@ -1,0 +1,53 @@
+{"event": "started", "cell": "r1|t3|loop", "run_id": "20261109-074358-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t3|loop", "run_id": "20261109-074358-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 59920, "seconds": 60.2, "status": "done"}
+{"event": "started", "cell": "r1|t3|parallel", "run_id": "20261109-074459-parallel-w3", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t3|parallel", "run_id": "20261109-074459-parallel-w3", "condition": "parallel", "quota_retry": false, "tokens": 124915, "seconds": 40.3, "status": "done"}
+{"event": "started", "cell": "r1|t3|prompt", "run_id": "20261109-074541-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t3|prompt", "run_id": "20261109-074541-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 14680, "seconds": 43.8, "status": "done"}
+{"event": "started", "cell": "r1|t6|loop", "run_id": "20261109-074626-loop-w3", "condition": "loop"}
+{"event": "exception", "cell": "r1|t6|loop", "run_id": "20261109-074626-loop-w3", "condition": "loop", "error": "Could not download prerna12github/Personal-Portfolio: remove the file manually to continue.. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t6|parallel", "run_id": "20261109-074627-parallel-w3", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t6|parallel", "run_id": "20261109-074627-parallel-w3", "condition": "parallel", "quota_retry": false, "tokens": 67304, "seconds": 98.7, "status": "done"}
+{"event": "started", "cell": "r1|t6|prompt", "run_id": "20261109-074807-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t6|prompt", "run_id": "20261109-074807-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 23964, "seconds": 70.6, "status": "done"}
+{"event": "started", "cell": "r1|t9|parallel", "run_id": "20261109-074919-parallel-w3", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t9|parallel", "run_id": "20261109-074919-parallel-w3", "condition": "parallel", "quota_retry": false, "tokens": 19317, "seconds": 104.0, "status": "done"}
+{"event": "started", "cell": "r1|t9|loop", "run_id": "20261109-075104-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t9|loop", "run_id": "20261109-075104-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 11522, "seconds": 56.9, "status": "done"}
+{"event": "started", "cell": "r1|t9|prompt", "run_id": "20261109-075202-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t9|prompt", "run_id": "20261109-075202-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 11578, "seconds": 57.0, "status": "done"}
+{"event": "started", "cell": "r1|t12|loop", "run_id": "20261109-075300-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t12|loop", "run_id": "20261109-075300-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 67622, "seconds": 88.8, "status": "done"}
+{"event": "started", "cell": "r1|t12|parallel", "run_id": "20261109-075429-parallel-w3", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t12|parallel", "run_id": "20261109-075429-parallel-w3", "condition": "parallel", "quota_retry": false, "tokens": 150780, "seconds": 159.4, "status": "done"}
+{"event": "started", "cell": "r1|t12|prompt", "run_id": "20261109-075710-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t12|prompt", "run_id": "20261109-075710-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 67622, "seconds": 85.9, "status": "done"}
+{"event": "started", "cell": "r1|t15|loop", "run_id": "20261109-075837-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t15|loop", "run_id": "20261109-075837-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 65283, "seconds": 74.2, "status": "done"}
+{"event": "started", "cell": "r1|t15|prompt", "run_id": "20261109-075952-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t15|prompt", "run_id": "20261109-075952-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 15607, "seconds": 28.3, "status": "done"}
+{"event": "started", "cell": "r1|t15|parallel", "run_id": "20261109-080021-parallel-w3", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t15|parallel", "run_id": "20261109-080021-parallel-w3", "condition": "parallel", "quota_retry": false, "tokens": 48715, "seconds": 54.5, "status": "done"}
+{"event": "started", "cell": "r1|t18|loop", "run_id": "20261109-080117-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t18|loop", "run_id": "20261109-080117-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 16322, "seconds": 110.2, "status": "done"}
+{"event": "started", "cell": "r1|t18|prompt", "run_id": "20261109-080308-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t18|prompt", "run_id": "20261109-080308-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 17217, "seconds": 105.1, "status": "done"}
+{"event": "started", "cell": "r1|t18|parallel", "run_id": "20261109-080454-parallel-w3", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t18|parallel", "run_id": "20261109-080454-parallel-w3", "condition": "parallel", "quota_retry": false, "tokens": 31856, "seconds": 163.7, "status": "done"}
+{"event": "started", "cell": "r1|t21|prompt", "run_id": "20261109-080739-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t21|prompt", "run_id": "20261109-080739-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 18128, "seconds": 65.1, "status": "done"}
+{"event": "started", "cell": "r1|t21|loop", "run_id": "20261109-080845-loop-w3", "condition": "loop"}
+{"event": "exception", "cell": "r1|t21|loop", "run_id": "20261109-080845-loop-w3", "condition": "loop", "error": "[Errno 28] No space left on device: '/Users/sachisingh/Desktop/fusionedges-5/output/20261109-080845-loop-w3/run.json'", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t21|parallel", "run_id": "20261109-080927-parallel-w3", "condition": "parallel"}
+{"event": "exception", "cell": "r1|t21|parallel", "run_id": "20261109-080927-parallel-w3", "condition": "parallel", "error": "[Errno 28] No space left on device: '/Users/sachisingh/Desktop/fusionedges-5/output/20261109-080927-parallel-w3'", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t24|parallel", "run_id": "20261109-080928-parallel-w3", "condition": "parallel"}
+{"event": "exception", "cell": "r1|t24|parallel", "run_id": "20261109-080928-parallel-w3", "condition": "parallel", "error": "[Errno 28] No space left on device: '/Users/sachisingh/Desktop/fusionedges-5/output/20261109-080928-parallel-w3'", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t24|prompt", "run_id": "20261109-080929-prompt-w3", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t24|prompt", "run_id": "20261109-080929-prompt-w3", "condition": "prompt", "error": "[Errno 28] No space left on device: '/Users/sachisingh/Desktop/fusionedges-5/output/20261109-080929-prompt-w3'", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t6|loop", "run_id": "20261109-083214-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t6|loop", "run_id": "20261109-083214-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 64910, "seconds": 124.7, "status": "done"}
+{"event": "started", "cell": "r1|t21|loop", "run_id": "20261109-083420-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t21|loop", "run_id": "20261109-083420-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 19063, "seconds": 91.4, "status": "done"}
+{"event": "started", "cell": "r1|t21|parallel", "run_id": "20261109-083553-parallel-w3", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t21|parallel", "run_id": "20261109-083553-parallel-w3", "condition": "parallel", "quota_retry": false, "tokens": 30051, "seconds": 72.0, "status": "done"}
+{"event": "started", "cell": "r1|t24|parallel", "run_id": "20261109-083706-parallel-w3", "condition": "parallel"}

@@ -1,0 +1,18 @@
+{
+ "pair": "P09",
+ "donor_navbar_file": "src/components/NavigationMenu.tsx",
+ "host_texts_that_must_survive": [
+  "Hi, I\u2019m Prerna",
+  "Curiosity isa useful habit."
+ ],
+ "results": {
+  "A": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": []
+  }
+ }
+}

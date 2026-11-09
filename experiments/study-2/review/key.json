@@ -1,0 +1,482 @@
+{
+ "P01": {
+  "task": "oliver-sampa--coderx85",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-090527-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-090451-prompt-w1"
+ },
+ "P02": {
+  "task": "oliver-sampa--coderx85",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-093215-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-093256-prompt-w1"
+ },
+ "P03": {
+  "task": "oliver-sampa--igorkowalczyk",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-090456-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-090610-loop-w2"
+ },
+ "P04": {
+  "task": "oliver-sampa--igorkowalczyk",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-093852-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-093958-loop-w2"
+ },
+ "P05": {
+  "task": "xshshahab--tiendat2204",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-090501-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-090613-prompt-w3"
+ },
+ "P06": {
+  "task": "xshshahab--tiendat2204",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-093114-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-093210-prompt-w3"
+ },
+ "P07": {
+  "task": "xshshahab--coderx85",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-090642-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-090603-prompt-w1"
+ },
+ "P08": {
+  "task": "xshshahab--coderx85",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-093409-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-093333-prompt-w1"
+ },
+ "P09": {
+  "task": "prerna12github--alemoraru",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-090749-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-090828-loop-w2"
+ },
+ "P10": {
+  "task": "prerna12github--alemoraru",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-094121-loop-w2",
+  "B": "prompt",
+  "B_run": "20261109-094041-prompt-w2"
+ },
+ "P11": {
+  "task": "prerna12github--divijg19",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-090654-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-090857-prompt-w3"
+ },
+ "P12": {
+  "task": "prerna12github--divijg19",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-093530-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-093407-prompt-w3"
+ },
+ "P13": {
+  "task": "darzjohn--shubhamverma1811",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-090802-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-090728-prompt-w1"
+ },
+ "P14": {
+  "task": "darzjohn--shubhamverma1811",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-093616-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-093539-prompt-w1"
+ },
+ "P15": {
+  "task": "darzjohn--alvin-dennis",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-090911-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-091007-loop-w2"
+ },
+ "P16": {
+  "task": "darzjohn--alvin-dennis",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-094419-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-094201-loop-w2"
+ },
+ "P17": {
+  "task": "fabian-gams--akhila-ariyachan",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091104-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-091017-loop-w3"
+ },
+ "P18": {
+  "task": "fabian-gams--akhila-ariyachan",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-093916-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-093829-prompt-w3"
+ },
+ "P19": {
+  "task": "fabian-gams--tejas164321",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-090857-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-090839-prompt-w1"
+ },
+ "P20": {
+  "task": "fabian-gams--tejas164321",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-093700-prompt-w1",
+  "B": "loop",
+  "B_run": "20261109-093729-loop-w1"
+ },
+ "P21": {
+  "task": "nahidhk--alvin-dennis",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091201-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-091320-loop-w2"
+ },
+ "P22": {
+  "task": "nahidhk--alvin-dennis",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-094512-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-094649-loop-w2"
+ },
+ "P23": {
+  "task": "nahidhk--akhila-ariyachan",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091409-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-091148-loop-w3"
+ },
+ "P24": {
+  "task": "nahidhk--akhila-ariyachan",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-094001-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-094301-prompt-w3"
+ },
+ "P25": {
+  "task": "sri-3116--kaganmert",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091018-prompt-w1",
+  "B": "loop",
+  "B_run": "20261109-090948-loop-w1"
+ },
+ "P26": {
+  "task": "sri-3116--kaganmert",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-093828-prompt-w1",
+  "B": "loop",
+  "B_run": "20261109-093906-loop-w1"
+ },
+ "P27": {
+  "task": "sri-3116--aniruddhaadak80",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091546-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-091619-loop-w2"
+ },
+ "P28": {
+  "task": "sri-3116--aniruddhaadak80",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-095132-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-095208-loop-w2"
+ },
+ "P29": {
+  "task": "rajharsh03--shubhamverma1811",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091634-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-091539-loop-w3"
+ },
+ "P30": {
+  "task": "rajharsh03--shubhamverma1811",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-094435-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-094523-loop-w3"
+ },
+ "P31": {
+  "task": "rajharsh03--igorkowalczyk",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-091050-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-091316-prompt-w1"
+ },
+ "P32": {
+  "task": "rajharsh03--igorkowalczyk",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-093943-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-094137-prompt-w1"
+ },
+ "P33": {
+  "task": "dineshkumar-mb--abjt14",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091910-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-091705-loop-w2"
+ },
+ "P34": {
+  "task": "dineshkumar-mb--abjt14",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-095549-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-095250-loop-w2"
+ },
+ "P35": {
+  "task": "dineshkumar-mb--ahnafnafee",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091834-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-091650-loop-w3"
+ },
+ "P36": {
+  "task": "dineshkumar-mb--ahnafnafee",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-094547-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-094738-loop-w3"
+ },
+ "P37": {
+  "task": "mbronstein1--kaganmert",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-091446-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-091658-prompt-w1"
+ },
+ "P38": {
+  "task": "mbronstein1--kaganmert",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-094443-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-094256-prompt-w1"
+ },
+ "P39": {
+  "task": "mbronstein1--tiendat2204",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-092106-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-092137-loop-w2"
+ },
+ "P40": {
+  "task": "mbronstein1--tiendat2204",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-095627-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-095638-loop-w2"
+ },
+ "P41": {
+  "task": "arif596--memoona-tech",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091941-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-092024-loop-w3"
+ },
+ "P42": {
+  "task": "arif596--memoona-tech",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-095104-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-095001-prompt-w3"
+ },
+ "P43": {
+  "task": "arif596--tejas164321",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-091917-prompt-w1",
+  "B": "loop",
+  "B_run": "20261109-092005-loop-w1"
+ },
+ "P44": {
+  "task": "arif596--tejas164321",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-094545-loop-w1",
+  "B": "prompt",
+  "B_run": "20261109-094639-prompt-w1"
+ },
+ "P45": {
+  "task": "axelfhagen--aniruddhaadak80",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-092647-loop-w2",
+  "B": "prompt",
+  "B_run": "20261109-092352-prompt-w2"
+ },
+ "P46": {
+  "task": "axelfhagen--aniruddhaadak80",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-095758-loop-w2",
+  "B": "prompt",
+  "B_run": "20261109-100309-prompt-w2"
+ },
+ "P47": {
+  "task": "axelfhagen--divijg19",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-092315-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-092105-prompt-w3"
+ },
+ "P48": {
+  "task": "axelfhagen--divijg19",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-095628-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-095142-loop-w3"
+ },
+ "P49": {
+  "task": "technical-club-flux-sati--abjt14",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-092116-prompt-w1",
+  "B": "loop",
+  "B_run": "20261109-092407-loop-w1"
+ },
+ "P50": {
+  "task": "technical-club-flux-sati--abjt14",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-095655-prompt-w1",
+  "B": "loop",
+  "B_run": "20261109-094737-loop-w1"
+ },
+ "P51": {
+  "task": "technical-club-flux-sati--alemoraru",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-092942-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-093249-loop-w2"
+ },
+ "P52": {
+  "task": "technical-club-flux-sati--alemoraru",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-101838-loop-w2",
+  "B": "prompt",
+  "B_run": "20261109-101531-prompt-w2"
+ },
+ "P53": {
+  "task": "suryaaxc--tejas164321",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-092707-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-092528-prompt-w3"
+ },
+ "P54": {
+  "task": "suryaaxc--tejas164321",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261109-095951-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-100333-prompt-w3"
+ },
+ "P55": {
+  "task": "suryaaxc--ahnafnafee",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261109-093050-prompt-w1",
+  "B": "loop",
+  "B_run": "20261109-093015-loop-w1"
+ },
+ "P56": {
+  "task": "suryaaxc--ahnafnafee",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-100144-prompt-w1",
+  "B": "loop",
+  "B_run": "20261109-100252-loop-w1"
+ },
+ "P57": {
+  "task": "rakib-gazi--memoona-tech",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-093803-loop-w2",
+  "B": "prompt",
+  "B_run": "20261109-093721-prompt-w2"
+ },
+ "P58": {
+  "task": "rakib-gazi--memoona-tech",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-102255-prompt-w2",
+  "B": "loop",
+  "B_run": "20261109-102340-loop-w2"
+ },
+ "P59": {
+  "task": "rakib-gazi--alvin-dennis",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261109-092752-loop-w3",
+  "B": "prompt",
+  "B_run": "20261109-093002-prompt-w3"
+ },
+ "P60": {
+  "task": "rakib-gazi--alvin-dennis",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261109-100421-prompt-w3",
+  "B": "loop",
+  "B_run": "20261109-100953-loop-w3"
+ }
+}

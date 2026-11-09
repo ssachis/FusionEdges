@@ -31,6 +31,8 @@ def main(argv=None):
     r.add_argument("--no-style", action="store_true")
     r.add_argument("--component", help="add this component from the donor (e.g. navbar) instead of migrating")
     r.add_argument("--agent", action="store_true", help="use the multi-step agent instead of one-shot + repairs")
+    r.add_argument("--loop", action="store_true", help="checker feedback loop: repair until every check passes (FUSIONEDGES_LOOP_ROUNDS)")
+    r.add_argument("--parallel", action="store_true", help="several agents at once with the feedback loop; first to pass wins (FUSIONEDGES_PARALLEL)")
     r.add_argument("--prompt-file", help="use this prompt instead of the default")
     r.add_argument("--inputs-file", help="JSON props and data attributes for deterministic component wiring")
     r.add_argument("--acceptance-file", help="JSON component/host/behavior acceptance contract")
@@ -71,8 +73,13 @@ def main(argv=None):
     sbs.add_argument("file")
     sub.add_parser("metrics", help="fill run_metrics for every earlier run and print the per-condition table")
     res.add_argument("--experiment")
+    sub.add_parser("mcp", help="run the FusionEdges checker as an MCP server (stdio) for coding agents")
     a = ap.parse_args(argv)
 
+    if a.cmd == "mcp":
+        from .mcp_server import serve
+        serve()
+        return 0
     if a.cmd == "providers":
         for p in llm.status():
             print(f"{'ON ' if p['has_key'] else 'off'}  {p['name']:<11} {p['model']:<40} {'' if p['has_key'] else 'set ' + p['key_env']}")
@@ -143,7 +150,7 @@ def main(argv=None):
     prompt = Path(a.prompt_file).read_text() if a.prompt_file else default_prompt(mig, sty, a.component or "")
     rec = run({"component_inputs": json.loads(Path(a.inputs_file).read_text()) if a.inputs_file else None, "acceptance": json.loads(Path(a.acceptance_file).read_text()) if a.acceptance_file else None, "mode": a.mode or ("port-ai" if a.port_ai else "port" if a.port else "history" if a.history else "report" if a.report else "prompt"), "source": a.source, "donor": a.donor,
                "migration": mig, "style": sty, "add_component": bool(a.component), "component": a.component or "",
-               "edit": "agent" if a.agent else "oneshot", "prompt": prompt, "build": not a.no_build},
+               "edit": "agent" if a.agent else "parallel" if a.parallel else "loop" if a.loop else "oneshot", "prompt": prompt, "build": not a.no_build},
               log=print, stage=lambda sid, state, note="": print(f"-- {sid}: {state} {note}"))
     c = rec["checks"]
     print(f"\n{c['outcome'].upper()} ({c['score']} checks)")

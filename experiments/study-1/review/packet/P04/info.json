@@ -1,0 +1,21 @@
+{
+ "pair": "P04",
+ "donor_navbar_file": "components/Navigation.tsx",
+ "host_texts_that_must_survive": [
+  "Welcome to Laritza's Hair Salon",
+  "Fresh cuts, sharp fades, and styles for everyone."
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg"
+   ]
+  },
+  "B": {
+   "site_built": false,
+   "screenshots": []
+  }
+ }
+}

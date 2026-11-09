@@ -1,0 +1,1021 @@
+study-1-navbar: 120 runs planned, 0 already done; worker 1 of 3 runs tasks 1, 4, ...
+
+=== study-1-navbar · task 1/30 · repeat 1/2 · A agent alone · 1/120 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Cloning Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a into examples/
+    Cloning Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 into examples/
+    [browser] building the original site once, to know which errors it already has
+    [oneshot] context: 12 files (7 donor, 5 source), 13,185 chars (~3,767 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [oneshot] first message: 17,542 chars (~5,012 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 18,408 chars (~8,003 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] gemini unavailable (provider error (HTTP 503): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.); switching provider
+    [oneshot] the provider is busy (HTTP 503); waiting 5s and retrying (1/4)
+    [oneshot] attempt 1: wrote 10, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 1/2)
+    [oneshot] sending 17,468 chars (~7,595 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: wrote 2, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 2/2)
+    [oneshot] sending 18,753 chars (~8,153 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 3: wrote 4, deleted 0, copied 0
+    [oneshot] build still failing; out of repair attempts
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 16 files (+446 -87 lines), see changes.diff
+    -> failed 5/6
+
+=== study-1-navbar · task 1/30 · repeat 1/2 · AD adaptive rules/report/agent · 2/120 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [port] 12 files under src/fusion/navbar, 7 packages, 0 assets; resolved 11, left for AI 5 (missing-import, css-assets, layout-positioning, component-name-collision, css-variable-undefined); mount: replaced
+    [adaptive] report: missing-import: local imports outside the copied files: src/components/menubar/MenuOverlay.tsx: ./Navbar; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: /bg.jpg; layout-positioning: Donor uses fixed/sticky positioning; it can overlap the source's own header or content and often relies on body padding set elsewhere.; component-name-collision: Source already has a component named Navbar. Copying the donor file to the same name would overwrite the source's component. Evidence: src/components/Navbar.jsx; css-variable-undefined: 2 variable(s) used by the section are defined nowhere. Not defined in either repo's scanned stylesheets; may come from an unscanned file. Evidence: --color-gray-200; --color-secondary-foreground; Builds
+    [report] context: 13 files (7 donor, 6 source), 17,333 chars (~4,952 tokens) from the navbar and what it imports
+    [report] first message: system prompt ~594, scanner facts ~886, code ~6,169, repo descriptions ~288 = ~7,937 tokens (est.); one call, no tools
+    [report] sending 32,747 chars (~14,238 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "Transfer the donor's navbar component into the React site, replacing the existing Navbar component. The donor uses Next.js and Tailwind CSS while the source is a Vite SPA using React Router and Styled Components. Compatibility steps include adapting Next.js Link/router to Reac
+    [adaptive] agent: Select editor from unresolved compatibility signals
+    [agent] sending 14,308 chars (~6,221 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output src/fusion/navbar
+    [agent] sending 14,943 chars (~6,497 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/index.jsx
+    [agent] sending 15,477 chars (~6,729 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/components/Navbar.jsx
+    [agent] sending 19,916 chars (~8,659 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/next-shims.jsx
+    [agent] sending 22,880 chars (~9,948 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/components/Layout.jsx
+    [agent] sending 24,673 chars (~10,727 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 27,945 chars (~12,150 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/fusion.css
+    [agent] sending 32,965 chars (~14,333 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/fusion.css
+    [agent] reached the step limit (8)
+    [agent] sending 38,055 chars (~16,546 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    Code changes: 15 files (+313 -4 lines), see changes.diff
+    -> failed 5/6
+
+*** AD adaptive rules/report/agent vs A agent alone: NO CHANGE
+    No change in the checks: both runs passed 5/6. Both failed: Builds. Code: agent alone changed 16 files (+446 -87), with the report 15 files (+313 -4). Only agent alone wrote: output/package.json, output/vite.config.js, output:package.json, output:vite.config.js, src/components/Navbar.jsx, src/components/ThemeToggle.jsx …. Only the report run wrote: src/components/Layout.jsx, src/fusion/navbar/components/Navbar.jsx, src/fusion/navbar/components/ThemeToggle.jsx, src/fusion/navbar/components/menubar/MenuOverlay.jsx, src/fusion/navbar/components/menubar/Navlink.jsx, src/fusion/navbar/components/ui/button.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 2 of 3 testable report items (0 partly); agent alone did 0 of the same 3 without being told. Handled only with the report: Next.js routing to React Router; Tailwind CSS compilation and scoping. Existing files changed beyond the mount point: agent alone 3 (src/index.css, src/main.jsx, vite.config.js), with the report 0. Tokens: 86,666 with the report vs 22,887 without (+279%).
+
+=== study-1-navbar · task 4/30 · repeat 1/2 · A agent alone · 3/120 ===
+    https://github.com/xshshahab/portfolio/tree/89298c18dd2fd44920c8e28102d835f61bc7a0f0  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating xshshahab/portfolio@89298c18dd2fd44920c8e28102d835f61bc7a0f0 in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [oneshot] context: 13 files (7 donor, 6 source), 14,171 chars (~4,049 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [oneshot] first message: 18,550 chars (~5,300 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 19,416 chars (~8,442 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 32,756 chars (~14,242 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 12, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] the page works at desktop and phone width
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: works at desktop and phone width
+    Code changes: 13 files (+425 -52 lines), see changes.diff
+    -> partial 7/8
+
+=== study-1-navbar · task 4/30 · repeat 1/2 · AD adaptive rules/report/agent · 4/120 ===
+    https://github.com/xshshahab/portfolio/tree/89298c18dd2fd44920c8e28102d835f61bc7a0f0  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating xshshahab/portfolio@89298c18dd2fd44920c8e28102d835f61bc7a0f0 in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [port] 11 files under src/fusion/navbar, 6 packages, 0 assets; resolved 10, left for AI 5 (missing-import, styling-config, css-assets, layout-positioning, css-variable-undefined); mount: replaced
+    [adaptive] report: missing-import: local imports outside the copied files: src/components/menubar/MenuOverlay.tsx: ./Navbar; styling-config: Donor's Tailwind config extends animation, borderRadius, colors, keyframes; custom utilities (e.g. bg-brand-500) will not exist in the source unless the theme is merged.; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: /bg.jpg; layout-positioning: Donor uses fixed/sticky positioning; it can overlap the source's own header or content and often relies on body padding set elsewhere.; css-variable-undefined: 2 variable(s) used by the section are defined nowhere. Not defined in either repo's scanned stylesheets; may come from an unscanned file. Evidence: --color-gray-200; --color-secondary-foreground
+    [report] context: 13 files (7 donor, 6 source), 17,123 chars (~4,892 tokens) from the navbar and what it imports
+    [report] first message: system prompt ~594, scanner facts ~783, code ~6,080, repo descriptions ~310 = ~7,767 tokens (est.); one call, no tools
+    [report] sending 31,789 chars (~13,821 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor navbar component and its child items (MenuOverlay, Navlink, Button, ThemeToggle) have been mapped to React Router and Vite using shims and relative paths. The component is wrapped with the required test locator and mounts cleanly into the source App layout replacing 
+    [adaptive] agent: Select editor from unresolved compatibility signals
+    [agent] sending 13,192 chars (~5,736 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files donor
+    [agent] sending 15,306 chars (~6,655 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output
+    [agent] sending 15,913 chars (~6,919 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output src/fusion/navbar
+    [agent] sending 16,519 chars (~7,182 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/App.jsx
+    [agent] sending 17,853 chars (~7,762 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/index.jsx
+    [agent] sending 18,357 chars (~7,981 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 19,697 chars (~8,564 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output Currently learning
+    [agent] sending 19,958 chars (~8,677 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output Activity
+    [agent] reached the step limit (8)
+    [agent] sending 20,436 chars (~8,885 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; automated-pass
+    [browser] final check: works at desktop and phone width
+    Code changes: 14 files (+226 -1 lines), see changes.diff
+    -> passed 8/8
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 8/8 checks passed, without it 7/8. The report run fixed: Imported packages are in package.json. Code: agent alone changed 13 files (+425 -52), with the report 14 files (+226 -1). Only agent alone wrote: src/components/Nav.jsx, src/components/Navbar.jsx, src/components/ThemeToggle.jsx, src/components/menubar/MenuOverlay.jsx, src/components/menubar/Navlink.jsx, src/components/ui/button.jsx …. Only the report run wrote: src/App.jsx, src/fusion/navbar/components/Navbar.jsx, src/fusion/navbar/components/ThemeToggle.jsx, src/fusion/navbar/components/menubar/MenuOverlay.jsx, src/fusion/navbar/components/menubar/Navlink.jsx, src/fusion/navbar/components/ui/button.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 1 testable report items (0 partly); agent alone did 1 of the same 1 without being told. Existing files changed beyond the mount point: agent alone 4 (src/components/Nav.jsx, src/components/ThemeToggle.jsx, src/index.css, vite.config.js), with the report 0. Tokens: 65,294 with the report vs 20,863 without (+213%).
+
+=== study-1-navbar · task 7/30 · repeat 1/2 · A agent alone · 5/120 ===
+    https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93  <-  https://github.com/ShubhamVerma1811/Website/tree/87516ab444578e4900bd9d2222df85eea4981815  (navbar)
+    Cloning Darzjohn/Portfolio-website@a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93 into examples/
+    Cloning ShubhamVerma1811/Website@87516ab444578e4900bd9d2222df85eea4981815 into examples/
+    [browser] building the original site once, to know which errors it already has
+    [oneshot] context: 10 files (3 donor, 7 source), 18,543 chars (~5,298 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [oneshot] first message: 22,268 chars (~6,362 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 23,134 chars (~10,058 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 4, deleted 1, copied 0
+    [oneshot] build failed; sending the errors back (repair 1/2)
+    [oneshot] sending 11,192 chars (~4,866 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: wrote 1, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 2/2)
+    [oneshot] sending 11,469 chars (~4,987 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 3: wrote 1, deleted 0, copied 0
+    [oneshot] build still failing; out of repair attempts
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 6 files (+199 -161 lines), see changes.diff
+    -> failed 7/8
+
+=== study-1-navbar · task 7/30 · repeat 1/2 · AD adaptive rules/report/agent · 6/120 ===
+    https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93  <-  https://github.com/ShubhamVerma1811/Website/tree/87516ab444578e4900bd9d2222df85eea4981815  (navbar)
+    Updating Darzjohn/Portfolio-website@a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93 in examples/
+    Updating ShubhamVerma1811/Website@87516ab444578e4900bd9d2222df85eea4981815 in examples/
+    [port] 5 files under src/fusion/navbar, 4 packages, 0 assets; resolved 9, left for AI 4 (version-mismatch, styling-system, styling-config, css-assets); mount: replaced
+    [adaptive] report: version-mismatch: tailwindcss major version differs: donor ^3.4.19, source ^4.3.3. v4 is configured in CSS (@theme), v3 in tailwind.config.js; several utilities were renamed.; styling-system: Tailwind v3 (donor) vs v4 (source): config format and some utility names differ.; styling-config: Donor's Tailwind config extends fontFamily; custom utilities (e.g. bg-brand-500) will not exist in the source unless the theme is merged.; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: ../../public/assets/fonts/Karla/Karla.woff, ../../public/assets/fonts/Mona-Sans/Mona-Sans.woff2; Builds
+    [report] context: 10 files (3 donor, 7 source), 18,634 chars (~5,324 tokens) from the navbar and what it imports
+    [report] first message: system prompt ~594, scanner facts ~512, code ~6,730, repo descriptions ~290 = ~8,126 tokens (est.); one call, no tools
+    [report] sending 32,660 chars (~14,200 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor header component (Header.tsx) and ThemeToggler need to be transferred to replace the source Navbar.jsx, while adapting Next.js imports to local shims, converting TypeScript to JavaScript, wrapping the output with the required test locator, and scoping donor styles to
+    [adaptive] agent: Select editor from unresolved compatibility signals
+    [agent] sending 11,995 chars (~5,215 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files donor
+    [agent] sending 14,087 chars (~6,125 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output
+    [agent] sending 14,606 chars (~6,350 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output src/fusion/navbar
+    [agent] sending 14,821 chars (~6,444 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/index.jsx
+    [agent] sending 15,339 chars (~6,669 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/components/Header.jsx
+    [agent] sending 16,929 chars (~7,360 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor src/components/Header.tsx
+    [agent] sending 18,791 chars (~8,170 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search donor GITHUB_URL
+    [agent] sending 19,155 chars (~8,328 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor src/services/util.ts
+    [agent] reached the step limit (8)
+    [agent] sending 21,054 chars (~9,154 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    Code changes: 7 files (+138 -2 lines), see changes.diff
+    -> failed 7/8
+
+*** AD adaptive rules/report/agent vs A agent alone: NO CHANGE
+    No change in the checks: both runs passed 7/8. Both failed: Builds. Code: agent alone changed 6 files (+199 -161), with the report 7 files (+138 -2). Only agent alone wrote: path/relative/to/output/src/components/Footer.jsx, src/components/Footer.jsx, src/components/Header.jsx, src/components/Icons.jsx, src/components/Navbar.jsx, src/index.css. Only the report run wrote: package.json, src/App.jsx, src/fusion/navbar/components/Header.jsx, src/fusion/navbar/components/Icons.jsx, src/fusion/navbar/components/ThemeToggler.jsx, src/fusion/navbar/index.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 2 testable report items (0 partly); agent alone did 0 of the same 2 without being told. Handled only with the report: Tailwind major version mismatch. Existing files changed beyond the mount point: agent alone 3 (src/components/Footer.jsx, src/components/Navbar.jsx, src/index.css), with the report 0. Tokens: 67,979 with the report vs 25,411 without (+168%).
+
+=== study-1-navbar · task 10/30 · repeat 1/2 · AD adaptive rules/report/agent · 7/120 ===
+    https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3  <-  https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526  (navbar)
+    Cloning Fabian-Gams/Erste-React_Website@69a88f6e3d1048afbe6af50ad67e1fb646101af3 into examples/
+    Cloning Tejas164321/TejasFolio@ce05d062aa8f53835182cf2309a2bc806e7de526 into examples/
+    [browser] building the original site once, to know which errors it already has
+    [port] 8 files under src/fusion/navbar, 8 packages, 0 assets; resolved 11, left for AI 1 (version-mismatch); mount: replaced
+    [adaptive] report: version-mismatch: react major version differs: donor ^18.3.1, source ^19.3.1. check for removed APIs (e.g. ReactDOM.render, defaultProps on function components in 19).
+    [report] context: 6 files (2 donor, 4 source), 19,711 chars (~5,632 tokens) from the navbar and what it imports; left out for size: 3
+    [report] first message: system prompt ~594, scanner facts ~398, code ~6,511, repo descriptions ~270 = ~7,773 tokens (est.); one call, no tools
+    [report] sending 31,702 chars (~13,783 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "Transfers the donor's header component (src/components/layout/header.tsx) into the source React site, replacing the existing navbar (src/components/navbar.jsx). CSS utilities are scoped to .fe-navbar, Next.js imports are shimmed, and dependencies are aligned for React 19.",
+ "
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 16,016 chars (~6,963 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] attempt 1: wrote 0 files
+    [port-ai] the deterministic port works; no AI call needed
+    [adaptive] accept: Local correction passed required verification
+    [browser] final check: works at desktop and phone width
+    Code changes: 11 files (+361 -1 lines), see changes.diff
+    -> passed 9/9
+
+=== study-1-navbar · task 10/30 · repeat 1/2 · A agent alone · 8/120 ===
+    https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3  <-  https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526  (navbar)
+    Updating Fabian-Gams/Erste-React_Website@69a88f6e3d1048afbe6af50ad67e1fb646101af3 in examples/
+    Updating Tejas164321/TejasFolio@ce05d062aa8f53835182cf2309a2bc806e7de526 in examples/
+    [oneshot] context: 6 files (2 donor, 4 source), 19,448 chars (~5,557 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/lib/utils.ts, src/components/ui/sheet.tsx, src/components/ui/button.tsx
+    [oneshot] first message: 23,112 chars (~6,603 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 23,978 chars (~10,425 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] gemini unavailable (provider error (HTTP 503): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.); switching provider
+    [oneshot] the provider is busy (HTTP 503); waiting 5s and retrying (1/4)
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 37,732 chars (~16,405 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 7, deleted 1, copied 0
+    [oneshot] npm install failed (network or package problem, not the code); not retrying
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 8 files (+360 -214 lines), see changes.diff
+    -> failed 7/8
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 9/9 checks passed, without it 7/9. The report run fixed: Builds. Code: agent alone changed 8 files (+360 -214), with the report 11 files (+361 -1). Only agent alone wrote: src/components/layout/header.jsx, src/components/navbar.jsx, src/components/theme-toggle.jsx, src/components/ui/button.tsx, src/components/ui/sheet.tsx, src/lib/utils.ts. Only the report run wrote: src/fusion/navbar/components/layout/header.jsx, src/fusion/navbar/components/theme-toggle.jsx, src/fusion/navbar/components/ui/button.jsx, src/fusion/navbar/components/ui/sheet.jsx, src/fusion/navbar/fusion.css, src/fusion/navbar/index.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 2 testable report items (0 partly); agent alone did 0 of the same 2 without being told. Handled only with the report: Tailwind CSS scoping. Tokens: 15,795 with the report vs 21,915 without (-28%).
+
+=== study-1-navbar · task 13/30 · repeat 1/2 · AD adaptive rules/report/agent · 9/120 ===
+    https://github.com/Sri-3116/Portfolio/tree/90cab1d3cd20fcc0e9ef97ffe1bec31be914bff7  <-  https://github.com/kaganmert/next-shadcn-sanity-blog/tree/403919a95e3c8ae423c64d304fc61e7646f725be  (navbar)
+    Cloning Sri-3116/Portfolio@90cab1d3cd20fcc0e9ef97ffe1bec31be914bff7 into examples/
+    Cloning kaganmert/next-shadcn-sanity-blog@403919a95e3c8ae423c64d304fc61e7646f725be into examples/
+    [browser] building the original site once, to know which errors it already has
+    [port] 3 files under src/fusion/navbar, 0 packages, 0 assets; resolved 10, left for AI 3 (styling-system, css-assets, layout-positioning); mount: replaced
+    [adaptive] report: styling-system: Donor styling uses styled-components, which the source does not have.; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: %23n; layout-positioning: Donor uses fixed/sticky positioning; it can overlap the source's own header or content and often relies on body padding set elsewhere.; Works in the browser (desktop + phone); On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("Professional Experience"); found 0; On desktop (1280px): expected exactly one h2:has-text("Skills"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("Professional Experience"); found 0; On phone (390px): expected exactly one h2:has-text("Skills"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [report] context: 12 files (7 donor, 5 source), 17,463 chars (~4,989 tokens) from the navbar and what it imports; left out for size: 5
+    [report] first message: system prompt ~594, scanner facts ~484, code ~6,168, repo descriptions ~281 = ~7,526 tokens (est.); one call, no tools
+    [report] sending 32,001 chars (~13,913 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor's navbar component (SiteHeader) needs to be ported from Next.js to the source Vite React app, replacing the existing Navbar in src/Component/Navbar.jsx. Since the donor navbar uses Next.js links, Sanity server fetching, and next-themes, we must adapt it to use React 
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 15,758 chars (~6,851 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] gemini unavailable (provider error (HTTP 503): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.); switching provider
+    [port-ai] the provider is busy (HTTP 503); waiting 5s and retrying (1/4)
+    [port-ai] gemini unavailable (provider error (HTTP 503): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.); switching provider
+    [port-ai] the provider is busy (HTTP 503); waiting 10s and retrying (2/4)
+    [port-ai] attempt 1: wrote 1 files
+    [port-ai] still failing; out of repair attempts
+    [adaptive] agent: Local correction did not satisfy verification
+    [agent] sending 12,575 chars (~5,467 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files source
+    [agent] sending 12,920 chars (~5,617 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output
+    [agent] sending 13,296 chars (~5,781 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files donor
+    [agent] sending 16,232 chars (~7,057 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file source package.json
+    [agent] sending 17,222 chars (~7,488 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor package.json
+    [agent] sending 19,489 chars (~8,473 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor components/site-header.tsx
+    [agent] sending 21,405 chars (~9,307 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor components/nav-links.tsx
+    [agent] sending 23,125 chars (~10,054 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor components/seal.tsx
+    [agent] reached the step limit (8)
+    [agent] sending 23,936 chars (~10,407 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("Professional Experience"); found 0; On desktop (1280px): expected exactly one h2:has-text("Skills"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("Professional Experience"); found 0; On phone (390px): expected exactly one h2:has-text("Skills"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [lessons] proposed (not in the report): Write the mount change first (the file that renders the old component), and make sure the new component is imp
+    Code changes: 7 files (+94 -4 lines), see changes.diff
+    -> partial 6/7
+
+=== study-1-navbar · task 13/30 · repeat 1/2 · A agent alone · 10/120 ===
+    https://github.com/Sri-3116/Portfolio/tree/90cab1d3cd20fcc0e9ef97ffe1bec31be914bff7  <-  https://github.com/kaganmert/next-shadcn-sanity-blog/tree/403919a95e3c8ae423c64d304fc61e7646f725be  (navbar)
+    Updating Sri-3116/Portfolio@90cab1d3cd20fcc0e9ef97ffe1bec31be914bff7 in examples/
+    Updating kaganmert/next-shadcn-sanity-blog@403919a95e3c8ae423c64d304fc61e7646f725be in examples/
+    [oneshot] context: 12 files (7 donor, 5 source), 17,463 chars (~4,989 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/button.tsx, sanity/lib/client.ts, src/App.css, src/index.css, sanity/lib/queries.ts
+    [oneshot] first message: 21,479 chars (~6,137 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 22,345 chars (~9,715 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: no <<<FILE>>> block found in an answer of 7,656 chars. Starts: '<<<FILE src/Component/Navbar.jsx>>>\nimport { Link, useLocation } from "react-router-dom";\nimport { useState, useEffect } from "react";\nimport { Sun, Moon, Menu, X } from "lucide-react";\n\nexport defaul' ... ends: 'hile preserving host app structure and functionality.\n- Added scope CSS variables and styles to prevent host regressions and support dark/light modes.'
+    [oneshot] attempt 1: wrote 0, deleted 0, copied 0
+    [oneshot] sending 26,435 chars (~11,493 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: no <<<FILE>>> block found in an answer of 6,070 chars. Starts: '<<<FILE src/Component/Navbar.jsx>>>\nimport { Link, useLocation } from "react-router-dom";\nimport { useState, useEffect } from "react";\nimport { Sun, Moon, Menu, X } from "lucide-react";\n\nexport defaul' ... ends: 'outer and wrapped in the `data-fe-transfer="study1-navbar"` locator attribute while preserving its styling, links, theme toggle, and design structure.'
+    [oneshot] attempt 2: wrote 0, deleted 0, copied 0
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0
+    Code changes: 0 files (+0 -0 lines), see changes.diff
+    -> failed 3/7
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 6/7 checks passed, without it 3/7. The report run fixed: Something was added, The donor's navbar code is in the result, The navbar is rendered. Both failed: Works in the browser (desktop + phone). Code: agent alone changed 0 files (+0 -0), with the report 7 files (+94 -4). Only the report run wrote: src/Component/About.jsx, src/Component/Contact.jsx, src/Component/Home.jsx, src/Component/Project.jsx, src/fusion/navbar/components/nav-links.jsx, src/fusion/navbar/index.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 2 testable report items (0 partly); agent alone did 0 of the same 2 without being told. Handled only with the report: Next.js Link and usePathname in React Router. Existing files changed beyond the mount point: agent alone 0, with the report 4 (src/Component/About.jsx, src/Component/Contact.jsx, src/Component/Home.jsx, src/Component/Project.jsx). Tokens: 72,867 with the report vs 18,122 without (+302%).
+
+=== study-1-navbar · task 16/30 · repeat 1/2 · A agent alone · 11/120 ===
+    https://github.com/RajHarsh03/Portfolio/tree/c11b84c7fc9876f13327ae3ca29c1017ef40727d  <-  https://github.com/IgorKowalczyk/igorkowalczyk.dev/tree/fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517  (navbar)
+    Cloning RajHarsh03/Portfolio@c11b84c7fc9876f13327ae3ca29c1017ef40727d into examples/
+    Updating IgorKowalczyk/igorkowalczyk.dev@fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517 in examples/
+    [browser] building the original site once, to know which errors it already has
+    [oneshot] context: 6 files (3 donor, 3 source), 14,974 chars (~4,278 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/index.css, components/ui/Icons.tsx, components/Settings.tsx, components/ui/Drawer.tsx, lib/utils.ts, lib/types.ts, components/ui/Button.tsx, config/metadata.ts, src/components/layout/Navbar.jsx, vite.config.js
+    [oneshot] first message: 19,903 chars (~5,687 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 20,769 chars (~9,030 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 33,764 chars (~14,680 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 10, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 1/2)
+    [oneshot] sending 18,842 chars (~8,192 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: wrote 2, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 2/2)
+    [oneshot] sending 18,160 chars (~7,896 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 3: wrote 2, deleted 0, copied 0
+    [oneshot] build still failing; out of repair attempts
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 13 files (+733 -156 lines), see changes.diff
+    -> failed 5/6
+
+=== study-1-navbar · task 16/30 · repeat 1/2 · AD adaptive rules/report/agent · 12/120 ===
+    https://github.com/RajHarsh03/Portfolio/tree/c11b84c7fc9876f13327ae3ca29c1017ef40727d  <-  https://github.com/IgorKowalczyk/igorkowalczyk.dev/tree/fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517  (navbar)
+    Updating RajHarsh03/Portfolio@c11b84c7fc9876f13327ae3ca29c1017ef40727d in examples/
+    Updating IgorKowalczyk/igorkowalczyk.dev@fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517 in examples/
+    [port] 17 files under src/fusion/navbar, 11 packages, 0 assets; resolved 10, left for AI 3 (component-usage, env-var, env-access); mount: replaced
+    [adaptive] report: component-usage: components/Navigation.tsx gets its content (links, logo) from a parent page; ported alone it may render an empty bar; env-var: Donor reads env var PORT; the source does not define it. In Vite, only VITE_* variables are exposed via import.meta.env.; env-access: Env vars must be read the source's way (import.meta.env.VITE_X).; Works in the browser (desktop + phone); On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("GitHub Activity"); found 0; On desktop (1280px): expected exactly one h2:has-text("Projects"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("GitHub Activity"); found 0; On phone (390px): expected exactly one h2:has-text("Projects"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [report] context: 6 files (3 donor, 3 source), 15,361 chars (~4,389 tokens) from the navbar and what it imports; left out for size: 10
+    [report] first message: system prompt ~594, scanner facts ~422, code ~5,168, repo descriptions ~266 = ~6,449 tokens (est.); one call, no tools
+    [report] sending 28,537 chars (~12,407 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor navbar component relies on Next.js routing (<Link> and usePathname) and requires wrapper configuration to integrate into the Vite SPA source site (React Router). As noted in the rules, routing imports and path aliases have been pre-shimmed, but the component must be 
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 15,809 chars (~6,873 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] attempt 1: wrote 2 files
+    [port-ai] still failing; out of repair attempts
+    [adaptive] agent: Local correction did not satisfy verification
+    [agent] sending 15,476 chars (~6,729 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output study1-navbar
+    [agent] sending 15,567 chars (~6,768 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output GitHub Activity
+    [agent] sending 15,667 chars (~6,812 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output Projects
+    [agent] sending 20,299 chars (~8,826 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/layouts/AppShell.jsx
+    [agent] sending 22,902 chars (~9,957 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/index.jsx
+    [agent] sending 23,440 chars (~10,191 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/components/Navigation.jsx
+    [agent] sending 28,884 chars (~12,558 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 30,887 chars (~13,429 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/config/navigation.js
+    [agent] reached the step limit (8)
+    [agent] sending 32,446 chars (~14,107 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("GitHub Activity"); found 0; On desktop (1280px): expected exactly one h2:has-text("Projects"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("GitHub Activity"); found 0; On phone (390px): expected exactly one h2:has-text("Projects"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [lessons] proposed (not in the report): Write the mount change first (the file that renders the old component), and make sure the new component is imp
+    Code changes: 22 files (+899 -2 lines), see changes.diff
+    -> partial 6/7
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 6/7 checks passed, without it 5/7. The report run fixed: Builds. The report run newly failed: Works in the browser (desktop + phone). Code: agent alone changed 13 files (+733 -156), with the report 22 files (+899 -2). Only agent alone wrote: output:src/components/Navigation.jsx, output:src/components/ui/NavigationMenu.jsx, src/components/Navigation.jsx, src/components/Settings.jsx, src/components/layout/Navbar.jsx, src/components/ui/Button.jsx …. Only the report run wrote: output:src/fusion/navbar/components/Navigation.jsx, output:src/fusion/navbar/components/Settings.jsx, src/fusion/navbar/components/Navigation.jsx, src/fusion/navbar/components/Settings.jsx, src/fusion/navbar/components/ui/Button.jsx, src/fusion/navbar/components/ui/Dialog.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 0 of 1 testable report items (1 partly); agent alone did 0 of the same 1 without being told. Tokens: 87,393 with the report vs 40,966 without (+113%).
+
+=== study-1-navbar · task 19/30 · repeat 1/2 · A agent alone · 13/120 ===
+    https://github.com/mbronstein1/new-portfolio/tree/ab9b5ccf8d68ef25cba048c962321e74f0876d17  <-  https://github.com/kaganmert/next-shadcn-sanity-blog/tree/403919a95e3c8ae423c64d304fc61e7646f725be  (navbar)
+    Cloning mbronstein1/new-portfolio@ab9b5ccf8d68ef25cba048c962321e74f0876d17 into examples/
+    Updating kaganmert/next-shadcn-sanity-blog@403919a95e3c8ae423c64d304fc61e7646f725be in examples/
+    [browser] building the original site once, to know which errors it already has
+    [oneshot] context: 13 files (7 donor, 6 source), 18,866 chars (~5,390 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/button.tsx, sanity/lib/client.ts, src/index.css, sanity/lib/queries.ts
+    [oneshot] first message: 24,065 chars (~6,876 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 24,931 chars (~10,840 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 3, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] On desktop (1280px) the navbar is 800px tall: it is probably unstyled.
+    [browser] On phone (390px) the navbar is 844px tall: it is probably unstyled.
+    [browser] sending what a user would see back (repair 1/2)
+    [oneshot] sending 7,270 chars (~3,161 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: no <<<FILE>>> block found in an answer of 3,384 chars. Starts: '<<<FILE output:src/components/Navbar/Navbar.module.css>>>\n.navbarWrapper {\n  position: sticky;\n  top: 0;\n  z-index: 100;\n  width: 100%;\n}\n\n.header {\n  display: flex;\n  align-items: center;\n  justify-c' ... ends: 'ss` (replaced with explicit `width` and `height`), which prevented CSS parsing and caused the navbar styles to fail to apply correctly across devices.'
+    [oneshot] attempt 2: wrote 0, deleted 0, copied 0
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px) the navbar is 800px tall: it is probably unstyled.; On phone (390px) the navbar is 844px tall: it is probably unstyled.
+    [lessons] proposed (agent alone): Port the component's look to the site's own styling system (its CSS files or its Bootstrap classes). Class nam
+    Code changes: 3 files (+178 -107 lines), see changes.diff
+    -> partial 6/7
+
+=== study-1-navbar · task 19/30 · repeat 1/2 · AD adaptive rules/report/agent · 14/120 ===
+    https://github.com/mbronstein1/new-portfolio/tree/ab9b5ccf8d68ef25cba048c962321e74f0876d17  <-  https://github.com/kaganmert/next-shadcn-sanity-blog/tree/403919a95e3c8ae423c64d304fc61e7646f725be  (navbar)
+    Updating mbronstein1/new-portfolio@ab9b5ccf8d68ef25cba048c962321e74f0876d17 in examples/
+    Updating kaganmert/next-shadcn-sanity-blog@403919a95e3c8ae423c64d304fc61e7646f725be in examples/
+    [port] 4 files under src/fusion/navbar, 0 packages, 0 assets; resolved 11, left for AI 3 (version-mismatch, css-assets, layout-positioning); mount: replaced
+    [adaptive] report: version-mismatch: react major version differs: donor 19.3.1, source ^18.2.0. check for removed APIs (e.g. ReactDOM.render, defaultProps on function components in 19).; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: %23n; layout-positioning: Donor uses fixed/sticky positioning; it can overlap the source's own header or content and often relies on body padding set elsewhere.; Works in the browser (desktop + phone); On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("Full stack engineer, technical lead"); found 0; On desktop (1280px): expected exactly one h2:has-text("Let's talk"); found 0; On desktop (1280px) no navbar is visible.; On desktop (1280px) the page throws when the page loads: console: TypeError: Cannot read properties of undefined (reading 'map') (+1 more); On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("Full stack engineer, technical lead"); found 0; On phone (390px): expected exactly one h2:has-text("Let's talk"); found 0; On phone (390px) no navbar is visible.; On phone (390px) the page scrolls sideways (something is wider than the screen).
+    [report] context: 13 files (7 donor, 6 source), 18,866 chars (~5,390 tokens) from the navbar and what it imports; left out for size: 4
+    [report] first message: system prompt ~594, scanner facts ~622, code ~6,796, repo descriptions ~246 = ~8,258 tokens (est.); one call, no tools
+    [report] sending 35,284 chars (~15,341 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor navbar component (components/site-header.tsx and dependencies) needs to be ported into the React CRA source site, replacing src/components/Navbar/Navbar.jsx. Since the source lacks Next.js and Tailwind, all necessary components, styling, and shims have been pre-compi
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 11,661 chars (~5,070 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] attempt 1: wrote 1 files
+    [port-ai] still failing; out of repair attempts
+    [adaptive] agent: Local correction did not satisfy verification
+    [agent] sending 17,042 chars (~7,410 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files source
+    [agent] sending 17,908 chars (~7,786 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output src/fusion/navbar
+    [agent] sending 18,070 chars (~7,857 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files source src/components/UI
+    [agent] sending 18,330 chars (~7,970 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file source src/components/UI/Layout.jsx
+    [agent] sending 19,416 chars (~8,442 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file source src/components/Navbar/Navbar.jsx
+    [agent] sending 21,486 chars (~9,342 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/index.jsx
+    [agent] sending 22,039 chars (~9,582 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/components/nav-links.jsx
+    [agent] sending 23,416 chars (~10,181 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search donor site-header
+    [agent] reached the step limit (8)
+    [agent] sending 23,565 chars (~10,246 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("Full stack engineer, technical lead"); found 0; On desktop (1280px): expected exactly one h2:has-text("Let's talk"); found 0; On desktop (1280px) no navbar is visible.; On desktop (1280px) the page throws when the page loads: console: TypeError: Cannot read properties of undefined (reading 'map') (+1 more); On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("Full stack engineer, technical lead"); found 0; On phone (390px): expected exactly one h2:has-text("Let's talk"); found 0; On phone (390px) no navbar is visible.; On phone (390px) the page scrolls sideways (something is wider than the screen).
+    [lessons] proposed (not in the report): Write the mount change first (the file that renders the old component), and make sure the new component is imp
+    [lessons] proposed (not in the report): The page threw after the transfer (console: TypeError: Cannot read properties of undefined (reading 'map') (+1
+    [lessons] proposed (not in the report): Keep the component within a phone's width: no fixed widths or min-widths above about 360px, and let menus wrap
+    Code changes: 6 files (+188 -1 lines), see changes.diff
+    -> partial 6/7
+
+*** AD adaptive rules/report/agent vs A agent alone: NO CHANGE
+    No change in the checks: both runs passed 6/7. Both failed: Works in the browser (desktop + phone). Code: agent alone changed 3 files (+178 -107), with the report 6 files (+188 -1). Only agent alone wrote: src/components/Navbar/Navbar.jsx, src/components/Navbar/Navbar.module.css. Only the report run wrote: path/relative/to/output, src/fusion/navbar/components/nav-links.jsx, src/fusion/navbar/fusion.css, src/fusion/navbar/index.jsx, src/fusion/navbar/next-shims.jsx. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 1 testable report items (0 partly); agent alone did 0 of the same 1 without being told. Handled only with the report: Missing wrapper data attribute and styling overflow. Existing files changed beyond the mount point: agent alone 1 (src/components/Navbar/Navbar.module.css), with the report 0. Tokens: 77,298 with the report vs 13,139 without (+488%).
+
+=== study-1-navbar · task 22/30 · repeat 1/2 · AD adaptive rules/report/agent · 15/120 ===
+    https://github.com/Arif596/Portfolio/tree/6e3758df3a7a4d3d2afef852e4970d1aefcef39b  <-  https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526  (navbar)
+    Updating Arif596/Portfolio@6e3758df3a7a4d3d2afef852e4970d1aefcef39b in examples/
+    Updating Tejas164321/TejasFolio@ce05d062aa8f53835182cf2309a2bc806e7de526 in examples/
+    [port] 7 files under src/fusion/navbar, 6 packages, 0 assets; resolved 10, left for AI 3 (version-mismatch, styling-system, styling-config); mount: replaced
+    [adaptive] report: version-mismatch: react major version differs: donor ^18.3.1, source ^19.2.4. check for removed APIs (e.g. ReactDOM.render, defaultProps on function components in 19).; styling-system: Tailwind v3 (donor) vs v4 (source): config format and some utility names differ.; styling-config: Donor's Tailwind config extends animation, borderRadius, colors, fontFamily, keyframes, screens; custom utilities (e.g. bg-brand-500) will not exist in the source unless the theme is merged.
+    [report] context: 8 files (3 donor, 5 source), 19,799 chars (~5,657 tokens) from the navbar and what it imports; left out for size: 3
+    [report] first message: system prompt ~594, scanner facts ~594, code ~6,749, repo descriptions ~313 = ~8,250 tokens (est.); one call, no tools
+    [report] sending 33,390 chars (~14,517 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "Transfer the donor's header component (src/components/layout/header.tsx) into the source Vite/React 19 site, replacing src/Component/Navbar.jsx. The header uses Next.js link components, Radix sheet primitives, Framer Motion, and Tailwind CSS. We will resolve Next.js imports us
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 16,147 chars (~7,020 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] attempt 1: wrote 0 files
+    [port-ai] the deterministic port works; no AI call needed
+    [adaptive] accept: Local correction passed required verification
+    [browser] final check: works at desktop and phone width
+    Code changes: 10 files (+288 -1 lines), see changes.diff
+    -> passed 8/8
+
+=== study-1-navbar · task 22/30 · repeat 1/2 · A agent alone · 16/120 ===
+    https://github.com/Arif596/Portfolio/tree/6e3758df3a7a4d3d2afef852e4970d1aefcef39b  <-  https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526  (navbar)
+    Updating Arif596/Portfolio@6e3758df3a7a4d3d2afef852e4970d1aefcef39b in examples/
+    Updating Tejas164321/TejasFolio@ce05d062aa8f53835182cf2309a2bc806e7de526 in examples/
+    [oneshot] context: 8 files (3 donor, 5 source), 19,600 chars (~5,600 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/lib/utils.ts, src/index.css, src/components/ui/sheet.tsx
+    [oneshot] first message: 23,702 chars (~6,772 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 24,568 chars (~10,682 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 38,286 chars (~16,646 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 7, deleted 0, copied 0
+    [browser] not checked: no built site to open (no build/, dist/ or out/ with index.html)
+    [browser] the page works at desktop and phone width
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 7 files (+398 -307 lines), see changes.diff
+    -> partial 6/7
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 8/8 checks passed, without it 6/8. The report run fixed: Imported packages are in package.json. Code: agent alone changed 7 files (+398 -307), with the report 10 files (+288 -1). Only agent alone wrote: src/Component/Navbar.jsx, src/components/layout/header.tsx, src/components/theme-toggle.tsx, src/components/ui/button.tsx, src/components/ui/sheet.tsx, src/lib/utils.ts. Only the report run wrote: src/App.jsx, src/fusion/navbar/components/layout/header.jsx, src/fusion/navbar/components/theme-toggle.jsx, src/fusion/navbar/components/ui/button.jsx, src/fusion/navbar/components/ui/sheet.jsx, src/fusion/navbar/index.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 2 testable report items (0 partly); agent alone did 1 of the same 2 without being told. Tokens: 18,214 with the report vs 23,322 without (-22%).
+
+=== study-1-navbar · task 25/30 · repeat 1/2 · AD adaptive rules/report/agent · 17/120 ===
+    https://github.com/Technical-Club-Flux-SATI/FLUX-FRONTEND/tree/01d23d84c8d50efec68e4e179b0c2c24fa310b5e  <-  https://github.com/abjt14/portfolio-v7/tree/30be0ea6c903ada7b88d0a39bd2d5c93098479de  (navbar)
+    Cloning Technical-Club-Flux-SATI/FLUX-FRONTEND@01d23d84c8d50efec68e4e179b0c2c24fa310b5e into examples/
+    Updating abjt14/portfolio-v7@30be0ea6c903ada7b88d0a39bd2d5c93098479de in examples/
+    [browser] building the original site once, to know which errors it already has
+    [port] 14 files under src/fusion/navbar, 4 packages, 0 assets; resolved 9, left for AI 2 (styling-config, styling-system); mount: replaced
+    [adaptive] report: styling-config: Donor's Tailwind config extends animation, colors, fontFamily, keyframes; custom utilities (e.g. bg-brand-500) will not exist in the source unless the theme is merged.; styling-system: Donor styling uses css-modules, which the source does not have.; Works in the browser (desktop + phone); On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h1:has-text("FLUXROBOTICS"); found 0; On desktop (1280px): expected exactly one h2:has-text("Feature Spotlights"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h1:has-text("FLUXROBOTICS"); found 0; On phone (390px): expected exactly one h2:has-text("Feature Spotlights"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [report] context: 7 files (1 donor, 6 source), 11,447 chars (~3,271 tokens) from the navbar and what it imports; left out for size: 11
+    [report] first message: system prompt ~594, scanner facts ~446, code ~3,976, repo descriptions ~342 = ~5,358 tokens (est.); one call, no tools
+    [report] sending 24,137 chars (~10,494 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor navbar and its subcomponents (MainMenu, SocialMenu, SoundControl, ThemeControl, GradientBlur, etc.) need to be ported to the Vite React SPA while wrapping the entire mounted component with data-fe-transfer=\"study1-navbar\". Missing dependencies, Tailwind configurati
+    [adaptive] stop: Compatibility investigation failed: unhashable type: 'dict'
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h1:has-text("FLUXROBOTICS"); found 0; On desktop (1280px): expected exactly one h2:has-text("Feature Spotlights"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h1:has-text("FLUXROBOTICS"); found 0; On phone (390px): expected exactly one h2:has-text("Feature Spotlights"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [lessons] proposed (not in the report): Write the mount change first (the file that renders the old component), and make sure the new component is imp
+    Code changes: 17 files (+526 -1 lines), see changes.diff
+    -> partial 7/8
+
+=== study-1-navbar · task 25/30 · repeat 1/2 · A agent alone · 18/120 ===
+    https://github.com/Technical-Club-Flux-SATI/FLUX-FRONTEND/tree/01d23d84c8d50efec68e4e179b0c2c24fa310b5e  <-  https://github.com/abjt14/portfolio-v7/tree/30be0ea6c903ada7b88d0a39bd2d5c93098479de  (navbar)
+    Updating Technical-Club-Flux-SATI/FLUX-FRONTEND@01d23d84c8d50efec68e4e179b0c2c24fa310b5e in examples/
+    Updating abjt14/portfolio-v7@30be0ea6c903ada7b88d0a39bd2d5c93098479de in examples/
+    [oneshot] context: 7 files (1 donor, 6 source), 11,350 chars (~3,243 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/components/icons.tsx, src/context/SoundProvider.tsx, src/components/Navigation/ConsumingStarsOffscreenCanvas.tsx, src/components/Navigation/MenuWrapper.tsx, src/index.css, src/components/Navigation/MainMenu.tsx, src/components/Navigation/ThemeControl.tsx, src/components/Navigation/SoundControl.tsx, src/components/Navigation/GradientBlur.tsx, src/components/Navigation/SocialMenu.tsx, src/components/Navbar.jsx
+    [oneshot] first message: 16,867 chars (~4,819 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 17,733 chars (~7,710 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 10, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] On desktop (1280px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    [browser] On desktop (1280px) the navbar shows only 1 link(s) (FLUXROBOTICS): its links are probably hidden.
+    [browser] On phone (390px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    [browser] On phone (390px) no navbar is visible.
+    [browser] sending what a user would see back (repair 1/2)
+    [oneshot] sending 14,280 chars (~6,209 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: wrote 1, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] On desktop (1280px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    [browser] On desktop (1280px) the navbar shows only 1 link(s) (FLUXROBOTICS): its links are probably hidden.
+    [browser] On phone (390px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    [browser] On phone (390px) no navbar is visible.
+    [browser] sending what a user would see back (repair 2/2)
+    [oneshot] sending 14,976 chars (~6,511 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 3: no <<<FILE>>> block found in an answer of 1,049 chars. Starts: '<<<FILE output:src/components/Navigation/index.tsx>>>\nimport GradientBlur from "./GradientBlur";\nimport MainMenu from "./MainMenu";\nimport SocialMenu from "./SocialMenu";\nimport SoundControl from "./S' ... ends: ': contents`) and the working desktop/mobile navbar layout so that the navigation links remain fully visible and responsive at 1280px and 390px widths.'
+    [oneshot] attempt 3: wrote 0, deleted 0, copied 0
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px): unexpected visibility: [data-fe-transfer="study1-navbar"]; On desktop (1280px) the navbar shows only 1 link(s) (FLUXROBOTICS): its links are probably hidden.; On phone (390px): unexpected visibility: [data-fe-transfer="study1-navbar"]; On phone (390px) no navbar is visible.; On phone (390px) the page throws when the page loads: navigation: Page.goto: Timeout 30000ms exceeded.
+    [lessons] proposed (agent alone): Do not express responsive classes (hidden md:flex, sm:hidden, lg:block) as inline styles: inline styles have n
+    [lessons] proposed (agent alone): Write the mount change first (the file that renders the old component), and make sure the new component is imp
+    [lessons] proposed (agent alone): The page threw after the transfer (navigation: Page.goto: Timeout 30000ms exceeded.). Check for code that runs
+    Code changes: 12 files (+315 -511 lines), see changes.diff
+    -> partial 7/8
+
+*** AD adaptive rules/report/agent vs A agent alone: INCONCLUSIVE
+    Inconclusive: the AI call failed for the report run, so nothing was written to compare. Both failed: Works in the browser (desktop + phone). Code: agent alone changed 12 files (+315 -511), with the report 17 files (+526 -1). Only agent alone wrote: path/output:src/components/Navigation/index.tsx, src/components/Navbar.jsx, src/components/Navigation/ConsumingStarsOffscreenCanvas.tsx, src/components/Navigation/GradientBlur.tsx, src/components/Navigation/MainMenu.tsx, src/components/Navigation/MenuWrapper.tsx …. Only the report run wrote: src/App.jsx, src/fusion/navbar/components/Navigation/ConsumingStarsOffscreenCanvas.jsx, src/fusion/navbar/components/Navigation/GradientBlur.jsx, src/fusion/navbar/components/Navigation/MainMenu.jsx, src/fusion/navbar/components/Navigation/MenuWrapper.jsx, src/fusion/navbar/components/Navigation/SocialMenu.jsx …. Existing files changed beyond the mount point: agent alone 1 (src/components/Navbar.jsx), with the report 1 (src/App.jsx).
+
+=== study-1-navbar · task 28/30 · repeat 1/2 · AD adaptive rules/report/agent · 19/120 ===
+    https://github.com/suryaaxc/Portfolio/tree/009c14af0207e27cf29c2296618c856399739be2  <-  https://github.com/ahnafnafee/ahnafnafee.dev/tree/390a1b583d7246c0712391c4018f8ec14260c9c0  (navbar)
+    Cloning suryaaxc/Portfolio@009c14af0207e27cf29c2296618c856399739be2 into examples/
+    Updating ahnafnafee/ahnafnafee.dev@390a1b583d7246c0712391c4018f8ec14260c9c0 in examples/
+    [browser] building the original site once, to know which errors it already has
+    [port] 13 files under src/fusion/navbar, 1 packages, 0 assets; resolved 8, left for AI 4 (version-mismatch, styling-system, styling-config, css-assets); mount: replaced
+    [adaptive] report: version-mismatch: react major version differs: donor 19.2.1, source ^18.3.1. check for removed APIs (e.g. ReactDOM.render, defaultProps on function components in 19).; styling-system: Tailwind v4 (donor) vs v3 (source): config format and some utility names differ.; styling-config: Donor's Tailwind config extends animation, colors, fontFamily, keyframes; custom utilities (e.g. bg-brand-500) will not exist in the source unless the theme is merged.; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: /fonts/inter-var-latin.woff2; Works in the browser (desktop + phone); On phone (390px) the page scrolls sideways (something is wider than the screen).
+    [report] context: 16 files (9 donor, 7 source), 16,394 chars (~4,684 tokens) from the navbar and what it imports; left out for size: 1
+    [report] first message: system prompt ~594, scanner facts ~566, code ~6,030, repo descriptions ~373 = ~7,562 tokens (est.); one call, no tools
+    [report] sending 30,885 chars (~13,428 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "Transfer the donor's navbar component (`Header.tsx`) into the Vite React source site, replacing the existing navigation while keeping its styles and routes functioning via shims and React Router.",
+ "donor_files": [
+  {"path": "src/components/site/common/Header/Header.tsx", "r
+    [adaptive] agent: Select editor from unresolved compatibility signals
+    [agent] sending 16,723 chars (~7,271 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output study1-navbar
+    [agent] sending 16,814 chars (~7,310 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output Header
+    [agent] sending 17,614 chars (~7,658 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/App.jsx
+    [agent] sending 19,214 chars (~8,354 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 21,609 chars (~9,395 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output overflow-x
+    [agent] sending 21,823 chars (~9,488 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output overflow
+    [agent] sending 25,711 chars (~11,179 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output w-screen
+    [agent] sending 25,723 chars (~11,184 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output absolute
+    [agent] reached the step limit (8)
+    [agent] sending 33,451 chars (~14,544 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    [browser] final check: On phone (390px) the page scrolls sideways (something is wider than the screen).
+    [lessons] proposed (not in the report): Keep the component within a phone's width: no fixed widths or min-widths above about 360px, and let menus wrap
+    Code changes: 16 files (+397 -1 lines), see changes.diff
+    -> partial 7/8
+
+=== study-1-navbar · task 28/30 · repeat 1/2 · A agent alone · 20/120 ===
+    https://github.com/suryaaxc/Portfolio/tree/009c14af0207e27cf29c2296618c856399739be2  <-  https://github.com/ahnafnafee/ahnafnafee.dev/tree/390a1b583d7246c0712391c4018f8ec14260c9c0  (navbar)
+    Updating suryaaxc/Portfolio@009c14af0207e27cf29c2296618c856399739be2 in examples/
+    Updating ahnafnafee/ahnafnafee.dev@390a1b583d7246c0712391c4018f8ec14260c9c0 in examples/
+    [oneshot] context: 16 files (8 donor, 8 source), 17,101 chars (~4,886 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/components/ui/dropdown-menu.tsx, src/components/ui/button.tsx
+    [oneshot] first message: 22,681 chars (~6,480 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 23,547 chars (~10,238 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: no <<<FILE>>> block found in an answer of 0 chars. Starts: '' ... ends: ''
+    [oneshot] attempt 1: wrote 0, deleted 0, copied 0
+    [oneshot] sending 23,637 chars (~10,277 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: no <<<FILE>>> block found in an answer of 0 chars. Starts: '' ... ends: ''
+    [oneshot] attempt 2: wrote 0, deleted 0, copied 0
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px) the page scrolls sideways (something is wider than the screen).
+    [lessons] proposed (agent alone): Keep the component within a phone's width: no fixed widths or min-widths above about 360px, and let menus wrap
+    Code changes: 0 files (+0 -0 lines), see changes.diff
+    -> failed 4/8
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 7/8 checks passed, without it 4/8. The report run fixed: Something was added, The donor's navbar code is in the result, The navbar is rendered. Both failed: Works in the browser (desktop + phone). Code: agent alone changed 0 files (+0 -0), with the report 16 files (+397 -1). Only the report run wrote: package.json, src/App.jsx, src/fusion/navbar/components/site/common/Header/Header.jsx, src/fusion/navbar/components/site/common/Header/MobileNav.jsx, src/fusion/navbar/components/site/common/Header/ThemeMenu.jsx, src/fusion/navbar/components/ui/button.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 0 of 2 testable report items (1 partly); agent alone did 0 of the same 2 without being told. Existing files changed beyond the mount point: agent alone 0, with the report 1 (src/App.jsx). Tokens: 81,785 with the report vs 14,760 without (+454%).
+
+=== study-1-navbar · task 1/30 · repeat 2/2 · A agent alone · 21/120 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [oneshot] context: 12 files (7 donor, 5 source), 13,185 chars (~3,767 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [oneshot] first message: 17,542 chars (~5,012 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 18,408 chars (~8,003 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 9, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] the page works at desktop and phone width
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: works at desktop and phone width
+    Code changes: 10 files (+307 -73 lines), see changes.diff
+    -> passed 7/7
+
+=== study-1-navbar · task 1/30 · repeat 2/2 · AD adaptive rules/report/agent · 22/120 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [port] 12 files under src/fusion/navbar, 7 packages, 0 assets; resolved 11, left for AI 5 (missing-import, css-assets, layout-positioning, component-name-collision, css-variable-undefined); mount: replaced
+    [adaptive] report: missing-import: local imports outside the copied files: src/components/menubar/MenuOverlay.tsx: ./Navbar; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: /bg.jpg; layout-positioning: Donor uses fixed/sticky positioning; it can overlap the source's own header or content and often relies on body padding set elsewhere.; component-name-collision: Source already has a component named Navbar. Copying the donor file to the same name would overwrite the source's component. Evidence: src/components/Navbar.jsx; css-variable-undefined: 2 variable(s) used by the section are defined nowhere. Not defined in either repo's scanned stylesheets; may come from an unscanned file. Evidence: --color-gray-200; --color-secondary-foreground; Builds
+    [report] context: 13 files (7 donor, 6 source), 17,333 chars (~4,952 tokens) from the navbar and what it imports
+    [report] first message: system prompt ~594, scanner facts ~886, code ~6,169, repo descriptions ~288 = ~7,937 tokens (est.); one call, no tools
+    [report] sending 32,747 chars (~14,238 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "Transfer the donor's navbar component into the React site, replacing src/components/Navbar.jsx while keeping the donor navigation's logo, links, and styling. Wrap the transferred navbar inside a single wrapper with data-fe-transfer=\"study1-navbar\" and scope all styles to avo
+    [adaptive] agent: Select editor from unresolved compatibility signals
+    [agent] sending 14,521 chars (~6,313 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 17,793 chars (~7,736 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output breakpoint
+    [agent] sending 18,074 chars (~7,858 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/fusion.css
+    [agent] sending 23,094 chars (~10,041 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/fusion.css
+    [agent] sending 28,114 chars (~12,223 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] write_file  src/fusion/navbar/fusion.css
+    [agent] sending 28,161 chars (~12,244 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 29,011 chars (~12,613 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 29,861 chars (~12,983 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] I have successfully transferred the donor's navbar component into the existing React site with all required specifications:
+
+1. **Exact Donor Implementation**: Ported the donor's `Navbar.tsx` and its child components/constants/hooks into JavaScript (`src/fusion/navbar/`), preserving the original don
+    [adaptive] stop: Agent budget exhausted; automated-pass
+    [browser] final check: works at desktop and phone width
+    Code changes: 15 files (+310 -4 lines), see changes.diff
+    -> passed 7/7
+
+*** AD adaptive rules/report/agent vs A agent alone: NO CHANGE
+    No change in the checks: both runs passed 7/7. Code: agent alone changed 10 files (+307 -73), with the report 15 files (+310 -4). Only agent alone wrote: src/components/Navbar.jsx, src/components/ThemeToggle.jsx, src/components/menubar/MenuOverlay.jsx, src/components/menubar/Navlink.jsx, src/components/ui/button.jsx, src/constants/navLinks.js …. Only the report run wrote: src/components/Layout.jsx, src/fusion/navbar/components/Navbar.jsx, src/fusion/navbar/components/ThemeToggle.jsx, src/fusion/navbar/components/menubar/MenuOverlay.jsx, src/fusion/navbar/components/menubar/Navlink.jsx, src/fusion/navbar/components/ui/button.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 2 testable report items (1 partly); agent alone did 0 of the same 2 without being told. Handled only with the report: Tailwind CSS scoping. Existing files changed beyond the mount point: agent alone 1 (src/index.css), with the report 0. Tokens: 91,287 with the report vs 8,760 without (+942%).
+
+=== study-1-navbar · task 4/30 · repeat 2/2 · AD adaptive rules/report/agent · 23/120 ===
+    https://github.com/xshshahab/portfolio/tree/89298c18dd2fd44920c8e28102d835f61bc7a0f0  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating xshshahab/portfolio@89298c18dd2fd44920c8e28102d835f61bc7a0f0 in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [port] 11 files under src/fusion/navbar, 6 packages, 0 assets; resolved 10, left for AI 5 (missing-import, styling-config, css-assets, layout-positioning, css-variable-undefined); mount: replaced
+    [adaptive] report: missing-import: local imports outside the copied files: src/components/menubar/MenuOverlay.tsx: ./Navbar; styling-config: Donor's Tailwind config extends animation, borderRadius, colors, keyframes; custom utilities (e.g. bg-brand-500) will not exist in the source unless the theme is merged.; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: /bg.jpg; layout-positioning: Donor uses fixed/sticky positioning; it can overlap the source's own header or content and often relies on body padding set elsewhere.; css-variable-undefined: 2 variable(s) used by the section are defined nowhere. Not defined in either repo's scanned stylesheets; may come from an unscanned file. Evidence: --color-gray-200; --color-secondary-foreground
+    [report] context: 13 files (7 donor, 6 source), 17,123 chars (~4,892 tokens) from the navbar and what it imports
+    [report] first message: system prompt ~594, scanner facts ~783, code ~6,080, repo descriptions ~310 = ~7,767 tokens (est.); one call, no tools
+    [report] sending 31,789 chars (~13,821 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor navbar component is being transferred into a Vite SPA React 19 site using React Router 7. Next.js specific modules (link, router) have been shimmed and TypeScript types stripped, and the component is successfully mounted in App.jsx via src/fusion/navbar/index.jsx, wr
+    [adaptive] agent: Select editor from unresolved compatibility signals
+    [agent] sending 12,541 chars (~5,453 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output study1-navbar
+    [agent] sending 12,632 chars (~5,492 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output Nav
+    [agent] sending 15,160 chars (~6,591 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/index.jsx
+    [agent] sending 15,664 chars (~6,810 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 17,004 chars (~7,393 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/App.jsx
+    [agent] sending 18,338 chars (~7,973 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/pages/Home.jsx
+    [agent] sending 19,054 chars (~8,284 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] I have successfully transferred the donor's navbar component into the existing React site.
+
+### Summary of Work:
+1. **Donor Component Transfer**: Ported the exact donor navbar component (`src/components/Navbar.tsx` and its required subcomponents/constants/shims) into the project.
+2. **Mounting & Wra
+    [adaptive] stop: Agent budget exhausted; automated-pass
+    [browser] final check: works at desktop and phone width
+    Code changes: 14 files (+226 -1 lines), see changes.diff
+    -> passed 8/8
+
+=== study-1-navbar · task 4/30 · repeat 2/2 · A agent alone · 24/120 ===
+    https://github.com/xshshahab/portfolio/tree/89298c18dd2fd44920c8e28102d835f61bc7a0f0  <-  https://github.com/Coderx85/Portfolio/tree/bcfdb60c17e66b945f4bc5abdbaef5c91047ed80  (navbar)
+    Updating xshshahab/portfolio@89298c18dd2fd44920c8e28102d835f61bc7a0f0 in examples/
+    Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+    [oneshot] context: 13 files (7 donor, 6 source), 14,171 chars (~4,049 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [oneshot] first message: 18,550 chars (~5,300 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 19,416 chars (~8,442 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 11, deleted 1, copied 0
+    [oneshot] build passed
+    [browser] the page works at desktop and phone width
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: works at desktop and phone width
+    Code changes: 13 files (+318 -70 lines), see changes.diff
+    -> partial 7/8
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 8/8 checks passed, without it 7/8. The report run fixed: Imported packages are in package.json. Code: agent alone changed 13 files (+318 -70), with the report 14 files (+226 -1). Only agent alone wrote: src/components/Nav.jsx, src/components/Navbar.jsx, src/components/ThemeToggle.jsx, src/components/menubar/MenuOverlay.jsx, src/components/menubar/Navlink.jsx, src/components/ui/button.jsx …. Only the report run wrote: src/fusion/navbar/components/Navbar.jsx, src/fusion/navbar/components/ThemeToggle.jsx, src/fusion/navbar/components/menubar/MenuOverlay.jsx, src/fusion/navbar/components/menubar/Navlink.jsx, src/fusion/navbar/components/ui/button.jsx, src/fusion/navbar/constants/navLinks.js …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 1 testable report items (0 partly); agent alone did 1 of the same 1 without being told. Existing files changed beyond the mount point: agent alone 2 (src/components/ThemeToggle.jsx, vite.config.js), with the report 0. Tokens: 49,457 with the report vs 9,617 without (+414%).
+
+=== study-1-navbar · task 7/30 · repeat 2/2 · A agent alone · 25/120 ===
+    https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93  <-  https://github.com/ShubhamVerma1811/Website/tree/87516ab444578e4900bd9d2222df85eea4981815  (navbar)
+    Updating Darzjohn/Portfolio-website@a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93 in examples/
+    Updating ShubhamVerma1811/Website@87516ab444578e4900bd9d2222df85eea4981815 in examples/
+    [oneshot] context: 10 files (3 donor, 7 source), 18,543 chars (~5,298 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+    [oneshot] first message: 22,268 chars (~6,362 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 23,134 chars (~10,058 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 2, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] the page works at desktop and phone width
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: works at desktop and phone width
+    Code changes: 2 files (+178 -123 lines), see changes.diff
+    -> passed 9/9
+
+=== study-1-navbar · task 7/30 · repeat 2/2 · AD adaptive rules/report/agent · 26/120 ===
+    https://github.com/Darzjohn/Portfolio-website/tree/a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93  <-  https://github.com/ShubhamVerma1811/Website/tree/87516ab444578e4900bd9d2222df85eea4981815  (navbar)
+    Updating Darzjohn/Portfolio-website@a0a10e14ff5e5cf7b4651dae7e40b072d7d46c93 in examples/
+    Updating ShubhamVerma1811/Website@87516ab444578e4900bd9d2222df85eea4981815 in examples/
+    [port] 5 files under src/fusion/navbar, 4 packages, 0 assets; resolved 9, left for AI 4 (version-mismatch, styling-system, styling-config, css-assets); mount: replaced
+    [adaptive] report: version-mismatch: tailwindcss major version differs: donor ^3.4.19, source ^4.3.3. v4 is configured in CSS (@theme), v3 in tailwind.config.js; several utilities were renamed.; styling-system: Tailwind v3 (donor) vs v4 (source): config format and some utility names differ.; styling-config: Donor's Tailwind config extends fontFamily; custom utilities (e.g. bg-brand-500) will not exist in the source unless the theme is merged.; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: ../../public/assets/fonts/Karla/Karla.woff, ../../public/assets/fonts/Mona-Sans/Mona-Sans.woff2; Builds
+    [report] context: 10 files (3 donor, 7 source), 18,634 chars (~5,324 tokens) from the navbar and what it imports
+    [report] first message: system prompt ~594, scanner facts ~512, code ~6,730, repo descriptions ~290 = ~8,126 tokens (est.); one call, no tools
+    [report] sending 32,660 chars (~14,200 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "Transfer the donor's Header component (`src/components/Header.tsx`) into the source site, replacing `src/components/Navbar.jsx`. Map Next.js Link/router imports, wrap with `data-fe-transfer=\"study1-navbar\"`, adapt Tailwind v3 classes to v4, and scope CSS rules.",
+ "donor_fil
+    [adaptive] agent: Select editor from unresolved compatibility signals
+    [agent] sending 11,280 chars (~4,904 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output src
+    [agent] sending 11,746 chars (~5,107 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output src/fusion/navbar
+    [agent] sending 11,961 chars (~5,200 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/index.jsx
+    [agent] sending 12,479 chars (~5,426 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/components/Header.jsx
+    [agent] sending 14,069 chars (~6,117 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/App.jsx
+    [agent] sending 14,799 chars (~6,434 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] sending 15,260 chars (~6,635 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output package.json
+    [agent] sending 16,256 chars (~7,068 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search output services
+    [agent] reached the step limit (8)
+    [agent] sending 16,791 chars (~7,300 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    Code changes: 7 files (+138 -2 lines), see changes.diff
+    -> failed 7/8
+
+*** AD adaptive rules/report/agent vs A agent alone: WORSE
+    Worse: with the report 7/9 checks passed, without it 9/9. The report run newly failed: Builds. Code: agent alone changed 2 files (+178 -123), with the report 7 files (+138 -2). Only agent alone wrote: src/components/Navbar.jsx, src/index.css. Only the report run wrote: package.json, src/App.jsx, src/fusion/navbar/components/Header.jsx, src/fusion/navbar/components/Icons.jsx, src/fusion/navbar/components/ThemeToggler.jsx, src/fusion/navbar/index.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 0 of 1 testable report items (0 partly); agent alone did 0 of the same 1 without being told. Existing files changed beyond the mount point: agent alone 1 (src/index.css), with the report 1 (src/App.jsx). Tokens: 60,951 with the report vs 14,024 without (+335%).
+
+=== study-1-navbar · task 10/30 · repeat 2/2 · A agent alone · 27/120 ===
+    https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3  <-  https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526  (navbar)
+    Updating Fabian-Gams/Erste-React_Website@69a88f6e3d1048afbe6af50ad67e1fb646101af3 in examples/
+    Updating Tejas164321/TejasFolio@ce05d062aa8f53835182cf2309a2bc806e7de526 in examples/
+    [oneshot] context: 6 files (2 donor, 4 source), 19,448 chars (~5,557 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/lib/utils.ts, src/components/ui/sheet.tsx, src/components/ui/button.tsx
+    [oneshot] first message: 23,112 chars (~6,603 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 23,978 chars (~10,425 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 37,685 chars (~16,385 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 6, deleted 0, copied 0
+    [oneshot] npm install failed (network or package problem, not the code); not retrying
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 6 files (+482 -0 lines), see changes.diff
+    -> failed 6/8
+
+=== study-1-navbar · task 10/30 · repeat 2/2 · AD adaptive rules/report/agent · 28/120 ===
+    https://github.com/Fabian-Gams/Erste-React_Website/tree/69a88f6e3d1048afbe6af50ad67e1fb646101af3  <-  https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526  (navbar)
+    Updating Fabian-Gams/Erste-React_Website@69a88f6e3d1048afbe6af50ad67e1fb646101af3 in examples/
+    Updating Tejas164321/TejasFolio@ce05d062aa8f53835182cf2309a2bc806e7de526 in examples/
+    [port] 8 files under src/fusion/navbar, 8 packages, 0 assets; resolved 11, left for AI 1 (version-mismatch); mount: replaced
+    [adaptive] report: version-mismatch: react major version differs: donor ^18.3.1, source ^19.3.1. check for removed APIs (e.g. ReactDOM.render, defaultProps on function components in 19).
+    [report] context: 6 files (2 donor, 4 source), 19,711 chars (~5,632 tokens) from the navbar and what it imports; left out for size: 3
+    [report] first message: system prompt ~594, scanner facts ~398, code ~6,511, repo descriptions ~270 = ~7,773 tokens (est.); one call, no tools
+    [report] sending 31,702 chars (~13,783 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "Transferred the donor's header component into the React CRA source site, replacing the existing Navbar component in App.jsx. Handled Next.js to CRA compatibility by aliasing Next imports via shims, converting TypeScript to JavaScript, mapping Tailwind styles to scoped CSS (.fe
+    [report] answer was not valid JSON; asking once more
+    [report] sending 35,070 chars (~15,248 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 16,001 chars (~6,957 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] attempt 1: wrote 0 files
+    [port-ai] the deterministic port works; no AI call needed
+    [adaptive] accept: Local correction passed required verification
+    [browser] final check: works at desktop and phone width
+    Code changes: 11 files (+361 -1 lines), see changes.diff
+    -> passed 9/9
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 9/9 checks passed, without it 6/9. The report run fixed: Builds, The navbar is rendered. Code: agent alone changed 6 files (+482 -0), with the report 11 files (+361 -1). Only agent alone wrote: src/components/layout/header.tsx, src/components/theme-toggle.tsx, src/components/ui/button.tsx, src/components/ui/sheet.tsx, src/lib/utils.ts. Only the report run wrote: src/App.jsx, src/fusion/navbar/components/layout/header.jsx, src/fusion/navbar/components/theme-toggle.jsx, src/fusion/navbar/components/ui/button.jsx, src/fusion/navbar/components/ui/sheet.jsx, src/fusion/navbar/fusion.css …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 1 testable report items (0 partly); agent alone did 0 of the same 1 without being told. Handled only with the report: Tailwind CSS not present in source. Tokens: 27,358 with the report vs 22,919 without (+19%).
+
+=== study-1-navbar · task 13/30 · repeat 2/2 · AD adaptive rules/report/agent · 29/120 ===
+    https://github.com/Sri-3116/Portfolio/tree/90cab1d3cd20fcc0e9ef97ffe1bec31be914bff7  <-  https://github.com/kaganmert/next-shadcn-sanity-blog/tree/403919a95e3c8ae423c64d304fc61e7646f725be  (navbar)
+    Updating Sri-3116/Portfolio@90cab1d3cd20fcc0e9ef97ffe1bec31be914bff7 in examples/
+    Updating kaganmert/next-shadcn-sanity-blog@403919a95e3c8ae423c64d304fc61e7646f725be in examples/
+    [port] 3 files under src/fusion/navbar, 0 packages, 0 assets; resolved 10, left for AI 3 (styling-system, css-assets, layout-positioning); mount: replaced
+    [adaptive] report: styling-system: Donor styling uses styled-components, which the source does not have.; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: %23n; layout-positioning: Donor uses fixed/sticky positioning; it can overlap the source's own header or content and often relies on body padding set elsewhere.; Works in the browser (desktop + phone); On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("Professional Experience"); found 0; On desktop (1280px): expected exactly one h2:has-text("Skills"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("Professional Experience"); found 0; On phone (390px): expected exactly one h2:has-text("Skills"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [report] context: 12 files (7 donor, 5 source), 17,463 chars (~4,989 tokens) from the navbar and what it imports; left out for size: 5
+    [report] first message: system prompt ~594, scanner facts ~484, code ~6,168, repo descriptions ~281 = ~7,526 tokens (est.); one call, no tools
+    [report] sending 32,001 chars (~13,913 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor's Next.js header component needs to be ported into the React + Vite source site by replacing src/Component/Navbar.jsx. Next.js specific modules (next/link, next/navigation, next-themes, server actions) must be shimmed or adapted to React Router and local React state,
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 15,618 chars (~6,790 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] attempt 1: wrote 2 files
+    [port-ai] still failing; out of repair attempts
+    [adaptive] agent: Local correction did not satisfy verification
+    [agent] sending 11,941 chars (~5,192 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files source
+    [agent] sending 12,286 chars (~5,342 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files donor
+    [agent] sending 15,222 chars (~6,618 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file source src/Component/Navbar.jsx
+    [agent] sending 19,473 chars (~8,467 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor components/site-header.tsx
+    [agent] sending 21,389 chars (~9,300 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor components/nav-links.tsx
+    [agent] sending 23,109 chars (~10,047 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor components/seal.tsx
+    [agent] sending 23,850 chars (~10,370 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor components/theme-toggle.tsx
+    [agent] sending 25,938 chars (~11,277 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file donor lib/routes.ts
+    [agent] reached the step limit (8)
+    [agent] sending 27,526 chars (~11,968 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("Professional Experience"); found 0; On desktop (1280px): expected exactly one h2:has-text("Skills"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("Professional Experience"); found 0; On phone (390px): expected exactly one h2:has-text("Skills"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [lessons] proposed (not in the report): Write the mount change first (the file that renders the old component), and make sure the new component is imp
+    Code changes: 9 files (+383 -4 lines), see changes.diff
+    -> partial 6/7
+
+=== study-1-navbar · task 13/30 · repeat 2/2 · A agent alone · 30/120 ===
+    https://github.com/Sri-3116/Portfolio/tree/90cab1d3cd20fcc0e9ef97ffe1bec31be914bff7  <-  https://github.com/kaganmert/next-shadcn-sanity-blog/tree/403919a95e3c8ae423c64d304fc61e7646f725be  (navbar)
+    Updating Sri-3116/Portfolio@90cab1d3cd20fcc0e9ef97ffe1bec31be914bff7 in examples/
+    Updating kaganmert/next-shadcn-sanity-blog@403919a95e3c8ae423c64d304fc61e7646f725be in examples/
+    [oneshot] context: 12 files (7 donor, 5 source), 17,463 chars (~4,989 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/button.tsx, sanity/lib/client.ts, src/App.css, src/index.css, sanity/lib/queries.ts
+    [oneshot] first message: 21,479 chars (~6,137 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 22,345 chars (~9,715 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: no <<<FILE>>> block found in an answer of 8,286 chars. Starts: '<<<FILE src/Component/Navbar.jsx>>>\nimport React, { useState, useEffect } from "react";\nimport { Link, useLocation } from "react-router-dom";\nimport { Moon, Sun, Menu, X } from "lucide-react";\n\n/**\n *' ... ends: 't SPA equivalents (`react-router-dom`, `lucide-react`, custom theme toggling logic) while preserving the exact look, feel, animations, and typography.'
+    [oneshot] attempt 1: wrote 0, deleted 0, copied 0
+    [oneshot] sending 26,435 chars (~11,493 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: no <<<FILE>>> block found in an answer of 7,108 chars. Starts: '<<<FILE src/Component/Navbar.jsx>>>\nimport React, { useState, useEffect } from "react";\nimport { Link, useLocation } from "react-router-dom";\nimport { Moon, Sun, Menu, X } from "lucide-react";\n\n/**\n *' ... ends: 'etaining exact styling, seal, theme toggle mechanism, and responsive behavior.\n- Preserved all existing site pages, routes, images, and functionality.'
+    [oneshot] attempt 2: wrote 0, deleted 0, copied 0
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0
+    Code changes: 0 files (+0 -0 lines), see changes.diff
+    -> failed 3/7
+
+*** AD adaptive rules/report/agent vs A agent alone: IMPROVED
+    Improved: with the report 6/7 checks passed, without it 3/7. The report run fixed: Something was added, The donor's navbar code is in the result, The navbar is rendered. Both failed: Works in the browser (desktop + phone). Code: agent alone changed 0 files (+0 -0), with the report 9 files (+383 -4). Only the report run wrote: output:src/Component/About.jsx, output:src/fusion/navbar/index.jsx, src/Component/About.jsx, src/Component/Contact.jsx, src/Component/Home.jsx, src/Component/Project.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 1 of 1 testable report items (0 partly); agent alone did 0 of the same 1 without being told. Handled only with the report: Next.js Link and usePathname vs React Router. Existing files changed beyond the mount point: agent alone 0, with the report 4 (src/Component/About.jsx, src/Component/Contact.jsx, src/Component/Home.jsx, src/Component/Project.jsx). Tokens: 83,553 with the report vs 18,512 without (+351%).
+
+=== study-1-navbar · task 16/30 · repeat 2/2 · A agent alone · 31/120 ===
+    https://github.com/RajHarsh03/Portfolio/tree/c11b84c7fc9876f13327ae3ca29c1017ef40727d  <-  https://github.com/IgorKowalczyk/igorkowalczyk.dev/tree/fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517  (navbar)
+    Updating RajHarsh03/Portfolio@c11b84c7fc9876f13327ae3ca29c1017ef40727d in examples/
+    Updating IgorKowalczyk/igorkowalczyk.dev@fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517 in examples/
+    [oneshot] context: 6 files (3 donor, 3 source), 14,974 chars (~4,278 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/index.css, components/ui/Icons.tsx, components/Settings.tsx, components/ui/Drawer.tsx, lib/utils.ts, lib/types.ts, components/ui/Button.tsx, config/metadata.ts, src/components/layout/Navbar.jsx, vite.config.js
+    [oneshot] first message: 19,903 chars (~5,687 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 20,769 chars (~9,030 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 33,789 chars (~14,691 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 10, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 1/2)
+    [oneshot] sending 18,250 chars (~7,935 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: wrote 2, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] On desktop (1280px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    [browser] On phone (390px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    [browser] sending what a user would see back (repair 2/2)
+    [oneshot] sending 15,976 chars (~6,946 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 3: wrote 2, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] On desktop (1280px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    [browser] On phone (390px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    [browser] still failing in the browser; out of repair attempts
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px): unexpected visibility: [data-fe-transfer="study1-navbar"]; On phone (390px): unexpected visibility: [data-fe-transfer="study1-navbar"]
+    Code changes: 13 files (+582 -156 lines), see changes.diff
+    -> partial 6/7
+
+=== study-1-navbar · task 16/30 · repeat 2/2 · AD adaptive rules/report/agent · 32/120 ===
+    https://github.com/RajHarsh03/Portfolio/tree/c11b84c7fc9876f13327ae3ca29c1017ef40727d  <-  https://github.com/IgorKowalczyk/igorkowalczyk.dev/tree/fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517  (navbar)
+    Updating RajHarsh03/Portfolio@c11b84c7fc9876f13327ae3ca29c1017ef40727d in examples/
+    Updating IgorKowalczyk/igorkowalczyk.dev@fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517 in examples/
+    [port] 17 files under src/fusion/navbar, 11 packages, 0 assets; resolved 10, left for AI 3 (component-usage, env-var, env-access); mount: replaced
+    [adaptive] report: component-usage: components/Navigation.tsx gets its content (links, logo) from a parent page; ported alone it may render an empty bar; env-var: Donor reads env var PORT; the source does not define it. In Vite, only VITE_* variables are exposed via import.meta.env.; env-access: Env vars must be read the source's way (import.meta.env.VITE_X).; Works in the browser (desktop + phone); On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("GitHub Activity"); found 0; On desktop (1280px): expected exactly one h2:has-text("Projects"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("GitHub Activity"); found 0; On phone (390px): expected exactly one h2:has-text("Projects"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [report] context: 6 files (3 donor, 3 source), 15,361 chars (~4,389 tokens) from the navbar and what it imports; left out for size: 10
+    [report] first message: system prompt ~594, scanner facts ~422, code ~5,168, repo descriptions ~266 = ~6,449 tokens (est.); one call, no tools
+    [report] sending 28,537 chars (~12,407 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor navbar component is being transferred from a Next.js/Tailwind repo into a Vite SPA using React Router. The routing model needs to use React Router instead of Next.js links and hooks, and the component must be wrapped in the required data attribute while scoping CSS r
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 15,647 chars (~6,803 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] attempt 1: wrote 0 files
+    [port-ai] still failing; out of repair attempts
+    [adaptive] agent: Local correction did not satisfy verification
+    [agent] sending 15,056 chars (~6,546 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] search source Navbar
+    [agent] sending 15,457 chars (~6,720 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file source src/layouts/AppShell.jsx
+    [agent] sending 18,075 chars (~7,859 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] list_files output src/fusion/navbar
+    [agent] sending 18,839 chars (~8,191 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/index.jsx
+    [agent] sending 19,377 chars (~8,425 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/components/layout/Navbar.jsx
+    [agent] sending 27,538 chars (~11,973 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/components/Navigation.jsx
+    [agent] sending 32,982 chars (~14,340 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] read_file output src/fusion/navbar/config/navigation.js
+    [agent] sending 34,471 chars (~14,987 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [agent] run_build
+    [agent] reached the step limit (8)
+    [agent] sending 36,544 chars (~15,889 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [adaptive] stop: Agent budget exhausted; failed
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("GitHub Activity"); found 0; On desktop (1280px): expected exactly one h2:has-text("Projects"); found 0; On desktop (1280px) the page is blank (almost no text rendered).; On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("GitHub Activity"); found 0; On phone (390px): expected exactly one h2:has-text("Projects"); found 0; On phone (390px) the page is blank (almost no text rendered).
+    [lessons] proposed (not in the report): Write the mount change first (the file that renders the old component), and make sure the new component is imp
+    Code changes: 20 files (+701 -2 lines), see changes.diff
+    -> partial 6/7
+
+*** AD adaptive rules/report/agent vs A agent alone: NO CHANGE
+    No change in the checks: both runs passed 6/7. Both failed: Works in the browser (desktop + phone). Code: agent alone changed 13 files (+582 -156), with the report 20 files (+701 -2). Only agent alone wrote: output:src/components/layout/Navbar.jsx, output:src/components/ui/NavigationMenu.jsx, src/components/Navigation.jsx, src/components/Settings.jsx, src/components/layout/Navbar.jsx, src/components/ui/Button.jsx …. Only the report run wrote: src/fusion/navbar/components/Navigation.jsx, src/fusion/navbar/components/Settings.jsx, src/fusion/navbar/components/ui/Button.jsx, src/fusion/navbar/components/ui/Dialog.jsx, src/fusion/navbar/components/ui/Drawer.jsx, src/fusion/navbar/components/ui/Icons.jsx …. Report adherence (read from the diff, automatic): the agent fully acted on 0 of 1 testable report items (1 partly); agent alone did 0 of the same 1 without being told. Tokens: 92,686 with the report vs 37,420 without (+148%).
+
+=== study-1-navbar · task 19/30 · repeat 2/2 · AD adaptive rules/report/agent · 33/120 ===
+    https://github.com/mbronstein1/new-portfolio/tree/ab9b5ccf8d68ef25cba048c962321e74f0876d17  <-  https://github.com/kaganmert/next-shadcn-sanity-blog/tree/403919a95e3c8ae423c64d304fc61e7646f725be  (navbar)
+    Updating mbronstein1/new-portfolio@ab9b5ccf8d68ef25cba048c962321e74f0876d17 in examples/
+    Updating kaganmert/next-shadcn-sanity-blog@403919a95e3c8ae423c64d304fc61e7646f725be in examples/
+    [port] 4 files under src/fusion/navbar, 0 packages, 0 assets; resolved 11, left for AI 3 (version-mismatch, css-assets, layout-positioning); mount: replaced
+    [adaptive] report: version-mismatch: react major version differs: donor 19.3.1, source ^18.2.0. check for removed APIs (e.g. ReactDOM.render, defaultProps on function components in 19).; css-assets: Donor CSS references files via url() (images/fonts) that must be copied and re-pathed: %23n; layout-positioning: Donor uses fixed/sticky positioning; it can overlap the source's own header or content and often relies on body padding set elsewhere.; Works in the browser (desktop + phone); On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("Full stack engineer, technical lead"); found 0; On desktop (1280px): expected exactly one h2:has-text("Let's talk"); found 0; On desktop (1280px) no navbar is visible.; On desktop (1280px) the page throws when the page loads: console: TypeError: Cannot read properties of undefined (reading 'map') (+1 more); On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("Full stack engineer, technical lead"); found 0; On phone (390px): expected exactly one h2:has-text("Let's talk"); found 0; On phone (390px) no navbar is visible.; On phone (390px) the page scrolls sideways (something is wider than the screen).
+    [report] context: 13 files (7 donor, 6 source), 18,866 chars (~5,390 tokens) from the navbar and what it imports; left out for size: 4
+    [report] first message: system prompt ~594, scanner facts ~622, code ~6,796, repo descriptions ~246 = ~8,258 tokens (est.); one call, no tools
+    [report] sending 35,284 chars (~15,341 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "The donor navbar component (components/site-header.tsx and its subcomponents) needs to replace the source navbar (src/components/Navbar/Navbar.jsx). Since the source uses React 18 / Create React App without Tailwind or Next.js, the donor's TypeScript files, Next.js routing/lin
+    [adaptive] stop: Compatibility investigation failed: unhashable type: 'dict'
+    [browser] final check: On desktop (1280px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On desktop (1280px): expected exactly one h2:has-text("Full stack engineer, technical lead"); found 0; On desktop (1280px): expected exactly one h2:has-text("Let's talk"); found 0; On desktop (1280px) no navbar is visible.; On desktop (1280px) the page throws when the page loads: console: TypeError: Cannot read properties of undefined (reading 'map') (+1 more); On phone (390px): expected exactly one [data-fe-transfer="study1-navbar"]; found 0; On phone (390px): expected exactly one h2:has-text("Full stack engineer, technical lead"); found 0; On phone (390px): expected exactly one h2:has-text("Let's talk"); found 0; On phone (390px) no navbar is visible.; On phone (390px) the page scrolls sideways (something is wider than the screen).
+    [lessons] proposed (not in the report): Write the mount change first (the file that renders the old component), and make sure the new component is imp
+    [lessons] proposed (not in the report): The page threw after the transfer (console: TypeError: Cannot read properties of undefined (reading 'map') (+1
+    [lessons] proposed (not in the report): Keep the component within a phone's width: no fixed widths or min-widths above about 360px, and let menus wrap
+    Code changes: 5 files (+161 -1 lines), see changes.diff
+    -> partial 6/7
+
+=== study-1-navbar · task 19/30 · repeat 2/2 · A agent alone · 34/120 ===
+    https://github.com/mbronstein1/new-portfolio/tree/ab9b5ccf8d68ef25cba048c962321e74f0876d17  <-  https://github.com/kaganmert/next-shadcn-sanity-blog/tree/403919a95e3c8ae423c64d304fc61e7646f725be  (navbar)
+    Updating mbronstein1/new-portfolio@ab9b5ccf8d68ef25cba048c962321e74f0876d17 in examples/
+    Updating kaganmert/next-shadcn-sanity-blog@403919a95e3c8ae423c64d304fc61e7646f725be in examples/
+    [oneshot] context: 13 files (7 donor, 6 source), 18,866 chars (~5,390 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/button.tsx, sanity/lib/client.ts, src/index.css, sanity/lib/queries.ts
+    [oneshot] first message: 24,065 chars (~6,876 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 24,931 chars (~10,840 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 2, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] On desktop (1280px) the navbar is 800px tall: it is probably unstyled.
+    [browser] On phone (390px) the navbar is 844px tall: it is probably unstyled.
+    [browser] sending what a user would see back (repair 1/2)
+    [oneshot] sending 7,220 chars (~3,139 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 13,032 chars (~5,666 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: wrote 1, deleted 0, copied 0
+    [oneshot] build passed
+    [browser] On desktop (1280px) the navbar is 800px tall: it is probably unstyled.
+    [browser] On phone (390px) the navbar is 844px tall: it is probably unstyled.
+    [browser] sending what a user would see back (repair 2/2)
+    [oneshot] sending 9,591 chars (~4,170 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 3: no <<<FILE>>> block found in an answer of 2,592 chars. Starts: "<<<FILE output:src/components/Navbar/Navbar.jsx>>>\nimport React from 'react';\nimport { Link, useLocation } from 'react-router-dom';\nimport classes from './Navbar.module.css';\nimport { useTheme } from " ... ends: 'ity classes and restored the robust scoped CSS from `Navbar.module.css` so the header sizes and layouts render correctly at desktop and mobile widths.'
+    [oneshot] attempt 3: wrote 0, deleted 0, copied 0
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px) the navbar is 800px tall: it is probably unstyled.; On phone (390px) the navbar is 844px tall: it is probably unstyled.
+    [lessons] proposed (agent alone): Port the component's look to the site's own styling system (its CSS files or its Bootstrap classes). Class nam
+    Code changes: 3 files (+222 -98 lines), see changes.diff
+    -> partial 6/7
+
+*** AD adaptive rules/report/agent vs A agent alone: INCONCLUSIVE
+    Inconclusive: the AI call failed for the report run, so nothing was written to compare. Both failed: Works in the browser (desktop + phone). Code: agent alone changed 3 files (+222 -98), with the report 5 files (+161 -1). Only agent alone wrote: output:src/components/Navbar/Navbar.jsx, src/components/Navbar/Navbar.jsx, src/components/Navbar/Navbar.module.css. Only the report run wrote: src/components/UI/Layout.jsx, src/fusion/navbar/components/nav-links.jsx, src/fusion/navbar/fusion.css, src/fusion/navbar/index.jsx, src/fusion/navbar/next-shims.jsx. Existing files changed beyond the mount point: agent alone 2 (src/components/Navbar/Navbar.jsx, src/components/Navbar/Navbar.module.css), with the report 1 (src/components/UI/Layout.jsx).
+
+=== study-1-navbar · task 22/30 · repeat 2/2 · A agent alone · 35/120 ===
+    https://github.com/Arif596/Portfolio/tree/6e3758df3a7a4d3d2afef852e4970d1aefcef39b  <-  https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526  (navbar)
+    Updating Arif596/Portfolio@6e3758df3a7a4d3d2afef852e4970d1aefcef39b in examples/
+    Updating Tejas164321/TejasFolio@ce05d062aa8f53835182cf2309a2bc806e7de526 in examples/
+    [oneshot] context: 8 files (3 donor, 5 source), 19,600 chars (~5,600 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/lib/utils.ts, src/index.css, src/components/ui/sheet.tsx
+    [oneshot] first message: 23,702 chars (~6,772 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 24,568 chars (~10,682 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 7, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 1/2)
+    [oneshot] sending 18,437 chars (~8,016 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: wrote 3, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 2/2)
+    [oneshot] sending 19,469 chars (~8,465 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 3: wrote 1, deleted 1, copied 0
+    [oneshot] build still failing; out of repair attempts
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 8 files (+353 -305 lines), see changes.diff
+    -> failed 6/7
+
+=== study-1-navbar · task 22/30 · repeat 2/2 · AD adaptive rules/report/agent · 36/120 ===
+    https://github.com/Arif596/Portfolio/tree/6e3758df3a7a4d3d2afef852e4970d1aefcef39b  <-  https://github.com/Tejas164321/TejasFolio/tree/ce05d062aa8f53835182cf2309a2bc806e7de526  (navbar)
+    Updating Arif596/Portfolio@6e3758df3a7a4d3d2afef852e4970d1aefcef39b in examples/
+    Updating Tejas164321/TejasFolio@ce05d062aa8f53835182cf2309a2bc806e7de526 in examples/
+    [port] 7 files under src/fusion/navbar, 6 packages, 0 assets; resolved 10, left for AI 3 (version-mismatch, styling-system, styling-config); mount: replaced
+    [adaptive] report: version-mismatch: react major version differs: donor ^18.3.1, source ^19.2.4. check for removed APIs (e.g. ReactDOM.render, defaultProps on function components in 19).; styling-system: Tailwind v3 (donor) vs v4 (source): config format and some utility names differ.; styling-config: Donor's Tailwind config extends animation, borderRadius, colors, fontFamily, keyframes, screens; custom utilities (e.g. bg-brand-500) will not exist in the source unless the theme is merged.
+    [report] context: 8 files (3 donor, 5 source), 19,799 chars (~5,657 tokens) from the navbar and what it imports; left out for size: 3
+    [report] first message: system prompt ~594, scanner facts ~594, code ~6,749, repo descriptions ~313 = ~8,250 tokens (est.); one call, no tools
+    [report] sending 33,390 chars (~14,517 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [report] ```json
+{
+ "summary": "Transfer the donor's header/navbar component (src/components/layout/header.tsx) into the React Vite site, replacing the existing Navbar in src/Component/Navbar.jsx (mounted via src/fusion/navbar/index.jsx in App.jsx). Adapt Next.js imports, path aliases, and routing to use the
+    [adaptive] local: Select editor from unresolved compatibility signals
+    [port-ai] sending 16,334 chars (~7,102 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [port-ai] attempt 1: wrote 0 files
+    [port-ai] the deterministic port works; no AI call needed
+    [adaptive] accept: Local correction passed required verification
+    note: could not compute the code diff ([Errno 28] No space left on device)
+    -> passed 7/7
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/__main__.py", line 158, in <module>
+    sys.exit(main())
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/__main__.py", line 127, in main
+    rows = experiment.run_experiment(spec, conditions=a.conditions.split(",") if a.conditions else None,
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/experiment.py", line 45, in run_experiment
+    return _run(spec, log, conditions, repeats, seed, build)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/experiment.py", line 182, in _run
+    c = _c.get(cid) or _c.record(recs[base]["id"], recs[treated]["id"], experiment=name + tag)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/compare.py", line 192, in record
+    dp, dr = diffs.for_run(p), diffs.for_run(r)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/diffs.py", line 189, in for_run
+    tmp = Path(tempfile.mkdtemp(prefix="fe-base-"))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/tempfile.py", line 359, in mkdtemp
+    _os.mkdir(file, 0o700)
+OSError: [Errno 28] No space left on device: '/var/folders/lr/nt_9hmbd1fx5ntqlx0dtryn40000gn/T/fe-base-lw_6480h'

@@ -1,0 +1,21 @@
+{
+ "pair": "P33",
+ "donor_navbar_file": "src/components/Navigation/MainMenu.tsx",
+ "host_texts_that_must_survive": [
+  "Full Stack Developer",
+  "Currently Exploring"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg"
+   ]
+  },
+  "B": {
+   "site_built": false,
+   "screenshots": []
+  }
+ }
+}

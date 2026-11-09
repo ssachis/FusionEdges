@@ -23,16 +23,19 @@ from .prompts import default_prompt
 NAMES = {"adaptive": "AD adaptive rules/report/agent", "prompt": "A agent alone", "report": "D with report", "history": "E report + history",
          "agent": "A2 multi-step agent alone", "agent+report": "D2 multi-step agent + report",
          "port": "M deterministic port, no AI", "port-ai": "MA deterministic port + AI only on failure", "port-report": "MR rules + report + AI",
-         "port-report-memory": "MRM rules + report + frozen memory + AI"}
+         "port-report-memory": "MRM rules + report + frozen memory + AI",
+         "loop": "L agent + checker feedback loop", "parallel": "P parallel agents + checker feedback"}
 # condition -> (pipeline mode, edit mode). Each treated condition is compared with the baseline of the same harness.
 CONDITIONS = {"adaptive": ("adaptive", "oneshot"), "prompt": ("prompt", "oneshot"), "report": ("report", "oneshot"), "history": ("history", "oneshot"),
               "agent": ("prompt", "agent"), "agent+report": ("report", "agent"),
               "port": ("port", "oneshot"), "port-ai": ("port-ai", "oneshot"), "port-report": ("port-report", "oneshot"),
-              "port-report-memory": ("port-report-memory", "oneshot")}
+              "port-report-memory": ("port-report-memory", "oneshot"),
+              "loop": ("prompt", "loop"), "parallel": ("prompt", "parallel")}
 PAIRS = [("prompt", "adaptive", " [adaptive]"), ("prompt", "report", ""), ("prompt", "history", ""), ("agent", "agent+report", " [multi-step]"),
          ("prompt", "port", " [deterministic]"), ("prompt", "port-ai", " [deterministic + AI]"),
          ("prompt", "port-report-memory", " [full stack]"), ("port-ai", "port-report", " [report ablation]"),
          ("port-report", "port-report-memory", " [memory ablation]")]
+# loop / parallel are compared by experiments/study2_analyze.py from the run records, not by compare.record
 
 
 def run_experiment(spec: dict, log=print, conditions=None, repeats=None, seed=None, build=True) -> list:
@@ -155,7 +158,7 @@ def _run(spec: dict, log, conditions, repeats, seed, build) -> list:
                         stop = QuotaReached(str(e)[:300])
                     time.sleep(1)
                     continue
-                agent_err = (rec.get("agent") or {}).get("error") or ""
+                agent_err = (rec.get("agent") or {}).get("error") or (rec.get("agent") or {}).get("repair_error") or ""
                 if spec.get("evidence_version"):
                     # Preserve retry attempts as costs, even when quota errors do not complete a cell.
                     usage = [rec.get("agent") or {}, rec.get("report_usage") or {}]

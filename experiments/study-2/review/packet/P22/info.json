@@ -1,0 +1,26 @@
+{
+ "pair": "P22",
+ "donor_navbar_file": "src/components/navbar.tsx",
+ "host_texts_that_must_survive": [
+  "NAHID HK",
+  "Tech stack"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg",
+    "A-desktop-component.jpg",
+    "A-mobile-component.jpg"
+   ]
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": [
+    "B-desktop.jpg",
+    "B-mobile.jpg"
+   ]
+  }
+ }
+}

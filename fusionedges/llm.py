@@ -64,6 +64,21 @@ CUSTOM: dict = {}
 _COOLDOWN: dict = {}   # provider name -> unix time until which it is skipped
 
 
+def _image_parts(m: dict) -> list:
+    """(mime, base64) for every readable image path in a user message's optional "images" list."""
+    import base64
+    out = []
+    for p in m.get("images") or []:
+        try:
+            with open(p, "rb") as fh:
+                data = fh.read()
+        except OSError:
+            continue
+        mime = "image/jpeg" if str(p).lower().endswith((".jpg", ".jpeg")) else "image/png"
+        out.append((mime, base64.b64encode(data).decode("ascii")))
+    return out
+
+
 class LLMError(RuntimeError):
     pass
 
@@ -202,7 +217,9 @@ def _anthropic(spec, model, key, system, messages, tools, max_tokens):
 
     for m in messages:
         if m["role"] == "user":
-            push("user", [{"type": "text", "text": m["text"] or "(empty)"}])
+            push("user", [{"type": "text", "text": m["text"] or "(empty)"}]
+                 + [{"type": "image", "source": {"type": "base64", "media_type": mime, "data": b64}}
+                    for mime, b64 in _image_parts(m)])
         elif m["role"] == "assistant":
             blocks = []
             if (m.get("text") or "").strip():
@@ -233,7 +250,12 @@ def _openai(spec, model, key, system, messages, tools, max_tokens):
     out = [{"role": "system", "content": system}]
     for m in messages:
         if m["role"] == "user":
-            out.append({"role": "user", "content": m["text"]})
+            imgs = _image_parts(m)
+            if imgs:   # screenshots (feedback loop): text first, then the images
+                out.append({"role": "user", "content": [{"type": "text", "text": m["text"]}] + [
+                    {"type": "image_url", "image_url": {"url": f"data:{mime};base64,{b64}"}} for mime, b64 in imgs]})
+            else:
+                out.append({"role": "user", "content": m["text"]})
         elif m["role"] == "assistant":
             msg = {"role": "assistant", "content": m.get("text") or ""}
             if m.get("tool_calls"):

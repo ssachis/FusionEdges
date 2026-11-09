@@ -1,0 +1,3369 @@
+{
+ "study": "study-2-final",
+ "code_sha256": "26bacf84db1ac641cca5954dad2f273446651948073908848178541aae0b9f2c",
+ "complete": true,
+ "tasks": 30,
+ "runs": 120,
+ "primary": {
+  "treated": "loop",
+  "baseline": "prompt",
+  "tasks": 30,
+  "treated_better": 10,
+  "baseline_better": 0,
+  "tied": 20,
+  "sign_test_two_sided_p": 0.001953125
+ },
+ "comparisons": [
+  {
+   "treated": "loop",
+   "baseline": "prompt",
+   "tasks": 30,
+   "treated_better": 10,
+   "baseline_better": 0,
+   "tied": 20,
+   "sign_test_two_sided_p": 0.001953125
+  }
+ ],
+ "arms": {
+  "prompt": {
+   "runs": 60,
+   "strict_success": 16,
+   "strict_success_rate": 0.26666666666666666,
+   "tasks_with_any_success": 10,
+   "built": 51,
+   "host_regression": 30,
+   "tokens_median": 16341.5,
+   "tokens_mean": 21206.816666666666,
+   "requests_mean": 2.5833333333333335,
+   "redone_attempts": 0,
+   "redone_attempt_tokens": 0,
+   "tokens_all_attempts": 1272409,
+   "tokens_per_working_result": 79525.5625,
+   "seconds_median": 59.4,
+   "runs_missing_metrics": 0
+  },
+  "loop": {
+   "runs": 60,
+   "strict_success": 27,
+   "strict_success_rate": 0.45,
+   "tasks_with_any_success": 17,
+   "built": 48,
+   "host_regression": 18,
+   "tokens_median": 38652.5,
+   "tokens_mean": 41477.3,
+   "requests_mean": 4.633333333333334,
+   "redone_attempts": 0,
+   "redone_attempt_tokens": 0,
+   "tokens_all_attempts": 2488638,
+   "tokens_per_working_result": 92171.77777777778,
+   "seconds_median": 75.1,
+   "runs_missing_metrics": 0,
+   "passed_at_round": {
+    "1": 19,
+    "4": 3,
+    "6": 1,
+    "2": 1,
+    "5": 2,
+    "3": 1
+   },
+   "round1_failures": {
+    "build": 20,
+    "browser": 16,
+    "deps": 8,
+    "no-files": 3,
+    "mounted": 2,
+    "donor_code": 1
+   },
+   "recovered_from": {
+    "deps": 4,
+    "build": 2,
+    "browser": 3,
+    "no-files": 1,
+    "donor_code": 1
+   }
+  }
+ },
+ "per_task": {
+  "oliver-sampa--coderx85": {
+   "loop": 1.0,
+   "prompt": 1.0
+  },
+  "oliver-sampa--igorkowalczyk": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "xshshahab--tiendat2204": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "xshshahab--coderx85": {
+   "loop": 1.0,
+   "prompt": 0.5
+  },
+  "prerna12github--alemoraru": {
+   "loop": 1.0,
+   "prompt": 1.0
+  },
+  "prerna12github--divijg19": {
+   "loop": 0.5,
+   "prompt": 0.0
+  },
+  "darzjohn--shubhamverma1811": {
+   "loop": 1.0,
+   "prompt": 1.0
+  },
+  "darzjohn--alvin-dennis": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "fabian-gams--akhila-ariyachan": {
+   "loop": 1.0,
+   "prompt": 1.0
+  },
+  "fabian-gams--tejas164321": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "nahidhk--alvin-dennis": {
+   "loop": 0.5,
+   "prompt": 0.0
+  },
+  "nahidhk--akhila-ariyachan": {
+   "loop": 0.5,
+   "prompt": 0.0
+  },
+  "sri-3116--kaganmert": {
+   "loop": 1.0,
+   "prompt": 1.0
+  },
+  "sri-3116--aniruddhaadak80": {
+   "loop": 1.0,
+   "prompt": 0.0
+  },
+  "rajharsh03--shubhamverma1811": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "rajharsh03--igorkowalczyk": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "dineshkumar-mb--abjt14": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "dineshkumar-mb--ahnafnafee": {
+   "loop": 1.0,
+   "prompt": 0.5
+  },
+  "mbronstein1--kaganmert": {
+   "loop": 0.5,
+   "prompt": 0.0
+  },
+  "mbronstein1--tiendat2204": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "arif596--memoona-tech": {
+   "loop": 1.0,
+   "prompt": 0.5
+  },
+  "arif596--tejas164321": {
+   "loop": 0.5,
+   "prompt": 0.5
+  },
+  "axelfhagen--aniruddhaadak80": {
+   "loop": 0.5,
+   "prompt": 0.0
+  },
+  "axelfhagen--divijg19": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "technical-club-flux-sati--abjt14": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "technical-club-flux-sati--alemoraru": {
+   "loop": 0.5,
+   "prompt": 0.0
+  },
+  "suryaaxc--tejas164321": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "suryaaxc--ahnafnafee": {
+   "loop": 0.0,
+   "prompt": 0.0
+  },
+  "rakib-gazi--memoona-tech": {
+   "loop": 1.0,
+   "prompt": 1.0
+  },
+  "rakib-gazi--alvin-dennis": {
+   "loop": 0.0,
+   "prompt": 0.0
+  }
+ },
+ "runs_detail": [
+  {
+   "cell": "r1|t10|loop",
+   "run_id": "20261109-090857-loop-w1",
+   "repeat": 1,
+   "task": 10,
+   "arm": "loop",
+   "task_id": "fabian-gams--tejas164321",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 57080,
+   "seconds": 50.4,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t10|prompt",
+   "run_id": "20261109-090839-prompt-w1",
+   "repeat": 1,
+   "task": 10,
+   "arm": "prompt",
+   "task_id": "fabian-gams--tejas164321",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 22396,
+   "seconds": 17.4,
+   "requests": 2,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t13|loop",
+   "run_id": "20261109-090948-loop-w1",
+   "repeat": 1,
+   "task": 13,
+   "arm": "loop",
+   "task_id": "sri-3116--kaganmert",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 7863,
+   "seconds": 28.5,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t13|prompt",
+   "run_id": "20261109-091018-prompt-w1",
+   "repeat": 1,
+   "task": 13,
+   "arm": "prompt",
+   "task_id": "sri-3116--kaganmert",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 8544,
+   "seconds": 30.9,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t16|loop",
+   "run_id": "20261109-091050-loop-w1",
+   "repeat": 1,
+   "task": 16,
+   "arm": "loop",
+   "task_id": "rajharsh03--igorkowalczyk",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 72522,
+   "seconds": 144.9,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t16|prompt",
+   "run_id": "20261109-091316-prompt-w1",
+   "repeat": 1,
+   "task": 16,
+   "arm": "prompt",
+   "task_id": "rajharsh03--igorkowalczyk",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 39735,
+   "seconds": 89.6,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t19|loop",
+   "run_id": "20261109-091446-loop-w1",
+   "repeat": 1,
+   "task": 19,
+   "arm": "loop",
+   "task_id": "mbronstein1--kaganmert",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 40703,
+   "seconds": 130.4,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "deps",
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t19|prompt",
+   "run_id": "20261109-091658-prompt-w1",
+   "repeat": 1,
+   "task": 19,
+   "arm": "prompt",
+   "task_id": "mbronstein1--kaganmert",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 18712,
+   "seconds": 137.9,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t1|loop",
+   "run_id": "20261109-090527-loop-w1",
+   "repeat": 1,
+   "task": 1,
+   "arm": "loop",
+   "task_id": "oliver-sampa--coderx85",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9132,
+   "seconds": 35.0,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t1|prompt",
+   "run_id": "20261109-090451-prompt-w1",
+   "repeat": 1,
+   "task": 1,
+   "arm": "prompt",
+   "task_id": "oliver-sampa--coderx85",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 8924,
+   "seconds": 34.5,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t22|loop",
+   "run_id": "20261109-092005-loop-w1",
+   "repeat": 1,
+   "task": 22,
+   "arm": "loop",
+   "task_id": "arif596--tejas164321",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 45798,
+   "seconds": 69.8,
+   "requests": 5,
+   "rounds_used": 4,
+   "loop_passed": true,
+   "round_failures": [
+    [
+     "deps",
+     "build"
+    ],
+    [
+     "deps",
+     "build"
+    ],
+    [
+     "deps"
+    ],
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t22|prompt",
+   "run_id": "20261109-091917-prompt-w1",
+   "repeat": 1,
+   "task": 22,
+   "arm": "prompt",
+   "task_id": "arif596--tejas164321",
+   "strict_success": false,
+   "built": true,
+   "host_regression": false,
+   "tokens": 23329,
+   "seconds": 47.2,
+   "requests": 2,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t25|loop",
+   "run_id": "20261109-092407-loop-w1",
+   "repeat": 1,
+   "task": 25,
+   "arm": "loop",
+   "task_id": "technical-club-flux-sati--abjt14",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 46978,
+   "seconds": 367.4,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t25|prompt",
+   "run_id": "20261109-092116-prompt-w1",
+   "repeat": 1,
+   "task": 25,
+   "arm": "prompt",
+   "task_id": "technical-club-flux-sati--abjt14",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 48909,
+   "seconds": 170.3,
+   "requests": 5,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t28|loop",
+   "run_id": "20261109-093015-loop-w1",
+   "repeat": 1,
+   "task": 28,
+   "arm": "loop",
+   "task_id": "suryaaxc--ahnafnafee",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 14764,
+   "seconds": 33.3,
+   "requests": 2,
+   "rounds_used": 2,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "no-files"
+    ],
+    [
+     "no-files"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t28|prompt",
+   "run_id": "20261109-093050-prompt-w1",
+   "repeat": 1,
+   "task": 28,
+   "arm": "prompt",
+   "task_id": "suryaaxc--ahnafnafee",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 40660,
+   "seconds": 83.9,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t4|loop",
+   "run_id": "20261109-090642-loop-w1",
+   "repeat": 1,
+   "task": 4,
+   "arm": "loop",
+   "task_id": "xshshahab--coderx85",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 20923,
+   "seconds": 45.3,
+   "requests": 2,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t4|prompt",
+   "run_id": "20261109-090603-prompt-w1",
+   "repeat": 1,
+   "task": 4,
+   "arm": "prompt",
+   "task_id": "xshshahab--coderx85",
+   "strict_success": false,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9986,
+   "seconds": 37.9,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t7|loop",
+   "run_id": "20261109-090802-loop-w1",
+   "repeat": 1,
+   "task": 7,
+   "arm": "loop",
+   "task_id": "darzjohn--shubhamverma1811",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 13910,
+   "seconds": 35.6,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t7|prompt",
+   "run_id": "20261109-090728-prompt-w1",
+   "repeat": 1,
+   "task": 7,
+   "arm": "prompt",
+   "task_id": "darzjohn--shubhamverma1811",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 13934,
+   "seconds": 32.8,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t10|loop",
+   "run_id": "20261109-093729-loop-w1",
+   "repeat": 2,
+   "task": 10,
+   "arm": "loop",
+   "task_id": "fabian-gams--tejas164321",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 59370,
+   "seconds": 58.2,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t10|prompt",
+   "run_id": "20261109-093700-prompt-w1",
+   "repeat": 2,
+   "task": 10,
+   "arm": "prompt",
+   "task_id": "fabian-gams--tejas164321",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 28751,
+   "seconds": 28.0,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t13|loop",
+   "run_id": "20261109-093906-loop-w1",
+   "repeat": 2,
+   "task": 13,
+   "arm": "loop",
+   "task_id": "sri-3116--kaganmert",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 8627,
+   "seconds": 36.0,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t13|prompt",
+   "run_id": "20261109-093828-prompt-w1",
+   "repeat": 2,
+   "task": 13,
+   "arm": "prompt",
+   "task_id": "sri-3116--kaganmert",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 8402,
+   "seconds": 36.5,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t16|loop",
+   "run_id": "20261109-093943-loop-w1",
+   "repeat": 2,
+   "task": 16,
+   "arm": "loop",
+   "task_id": "rajharsh03--igorkowalczyk",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 65533,
+   "seconds": 113.1,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t16|prompt",
+   "run_id": "20261109-094137-prompt-w1",
+   "repeat": 2,
+   "task": 16,
+   "arm": "prompt",
+   "task_id": "rajharsh03--igorkowalczyk",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 36335,
+   "seconds": 78.6,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t19|loop",
+   "run_id": "20261109-094443-loop-w1",
+   "repeat": 2,
+   "task": 19,
+   "arm": "loop",
+   "task_id": "mbronstein1--kaganmert",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9623,
+   "seconds": 61.4,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t19|prompt",
+   "run_id": "20261109-094256-prompt-w1",
+   "repeat": 2,
+   "task": 19,
+   "arm": "prompt",
+   "task_id": "mbronstein1--kaganmert",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 20966,
+   "seconds": 105.4,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t1|loop",
+   "run_id": "20261109-093215-loop-w1",
+   "repeat": 2,
+   "task": 1,
+   "arm": "loop",
+   "task_id": "oliver-sampa--coderx85",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9140,
+   "seconds": 40.2,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t1|prompt",
+   "run_id": "20261109-093256-prompt-w1",
+   "repeat": 2,
+   "task": 1,
+   "arm": "prompt",
+   "task_id": "oliver-sampa--coderx85",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9197,
+   "seconds": 35.9,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t22|loop",
+   "run_id": "20261109-094545-loop-w1",
+   "repeat": 2,
+   "task": 22,
+   "arm": "loop",
+   "task_id": "arif596--tejas164321",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 60565,
+   "seconds": 52.8,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t22|prompt",
+   "run_id": "20261109-094639-prompt-w1",
+   "repeat": 2,
+   "task": 22,
+   "arm": "prompt",
+   "task_id": "arif596--tejas164321",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 20955,
+   "seconds": 57.0,
+   "requests": 2,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t25|loop",
+   "run_id": "20261109-094737-loop-w1",
+   "repeat": 2,
+   "task": 25,
+   "arm": "loop",
+   "task_id": "technical-club-flux-sati--abjt14",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 47372,
+   "seconds": 557.1,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t25|prompt",
+   "run_id": "20261109-095655-prompt-w1",
+   "repeat": 2,
+   "task": 25,
+   "arm": "prompt",
+   "task_id": "technical-club-flux-sati--abjt14",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 29008,
+   "seconds": 287.8,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t28|loop",
+   "run_id": "20261109-100252-loop-w1",
+   "repeat": 2,
+   "task": 28,
+   "arm": "loop",
+   "task_id": "suryaaxc--ahnafnafee",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 14764,
+   "seconds": 40.8,
+   "requests": 2,
+   "rounds_used": 2,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "no-files"
+    ],
+    [
+     "no-files"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t28|prompt",
+   "run_id": "20261109-100144-prompt-w1",
+   "repeat": 2,
+   "task": 28,
+   "arm": "prompt",
+   "task_id": "suryaaxc--ahnafnafee",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 14760,
+   "seconds": 66.4,
+   "requests": 2,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t4|loop",
+   "run_id": "20261109-093409-loop-w1",
+   "repeat": 2,
+   "task": 4,
+   "arm": "loop",
+   "task_id": "xshshahab--coderx85",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 40400,
+   "seconds": 89.2,
+   "requests": 5,
+   "rounds_used": 4,
+   "loop_passed": true,
+   "round_failures": [
+    [
+     "deps"
+    ],
+    [
+     "deps"
+    ],
+    [
+     "deps"
+    ],
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t4|prompt",
+   "run_id": "20261109-093333-prompt-w1",
+   "repeat": 2,
+   "task": 4,
+   "arm": "prompt",
+   "task_id": "xshshahab--coderx85",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9885,
+   "seconds": 34.9,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t7|loop",
+   "run_id": "20261109-093616-loop-w1",
+   "repeat": 2,
+   "task": 7,
+   "arm": "loop",
+   "task_id": "darzjohn--shubhamverma1811",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 14080,
+   "seconds": 42.9,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t7|prompt",
+   "run_id": "20261109-093539-prompt-w1",
+   "repeat": 2,
+   "task": 7,
+   "arm": "prompt",
+   "task_id": "darzjohn--shubhamverma1811",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 14019,
+   "seconds": 36.2,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t11|loop",
+   "run_id": "20261109-091320-loop-w2",
+   "repeat": 1,
+   "task": 11,
+   "arm": "loop",
+   "task_id": "nahidhk--alvin-dennis",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 29037,
+   "seconds": 144.2,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": true,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "changed",
+     "donor_code",
+     "mounted",
+     "build"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t11|prompt",
+   "run_id": "20261109-091201-prompt-w2",
+   "repeat": 1,
+   "task": 11,
+   "arm": "prompt",
+   "task_id": "nahidhk--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 9592,
+   "seconds": 78.8,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t14|loop",
+   "run_id": "20261109-091619-loop-w2",
+   "repeat": 1,
+   "task": 14,
+   "arm": "loop",
+   "task_id": "sri-3116--aniruddhaadak80",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 14519,
+   "seconds": 44.8,
+   "requests": 2,
+   "rounds_used": 2,
+   "loop_passed": true,
+   "round_failures": [
+    [
+     "deps"
+    ],
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t14|prompt",
+   "run_id": "20261109-091546-prompt-w2",
+   "repeat": 1,
+   "task": 14,
+   "arm": "prompt",
+   "task_id": "sri-3116--aniruddhaadak80",
+   "strict_success": false,
+   "built": true,
+   "host_regression": false,
+   "tokens": 10300,
+   "seconds": 32.4,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t17|loop",
+   "run_id": "20261109-091705-loop-w2",
+   "repeat": 1,
+   "task": 17,
+   "arm": "loop",
+   "task_id": "dineshkumar-mb--abjt14",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 32764,
+   "seconds": 124.0,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t17|prompt",
+   "run_id": "20261109-091910-prompt-w2",
+   "repeat": 1,
+   "task": 17,
+   "arm": "prompt",
+   "task_id": "dineshkumar-mb--abjt14",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 34318,
+   "seconds": 114.8,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t20|loop",
+   "run_id": "20261109-092137-loop-w2",
+   "repeat": 1,
+   "task": 20,
+   "arm": "loop",
+   "task_id": "mbronstein1--tiendat2204",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 115343,
+   "seconds": 134.4,
+   "requests": 9,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "mounted",
+     "deps",
+     "browser"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t20|prompt",
+   "run_id": "20261109-092106-prompt-w2",
+   "repeat": 1,
+   "task": 20,
+   "arm": "prompt",
+   "task_id": "mbronstein1--tiendat2204",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 22236,
+   "seconds": 30.2,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t23|loop",
+   "run_id": "20261109-092647-loop-w2",
+   "repeat": 1,
+   "task": 23,
+   "arm": "loop",
+   "task_id": "axelfhagen--aniruddhaadak80",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 26034,
+   "seconds": 174.4,
+   "requests": 2,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t23|prompt",
+   "run_id": "20261109-092352-prompt-w2",
+   "repeat": 1,
+   "task": 23,
+   "arm": "prompt",
+   "task_id": "axelfhagen--aniruddhaadak80",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 37661,
+   "seconds": 173.5,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t26|loop",
+   "run_id": "20261109-093249-loop-w2",
+   "repeat": 1,
+   "task": 26,
+   "arm": "loop",
+   "task_id": "technical-club-flux-sati--alemoraru",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 50425,
+   "seconds": 270.5,
+   "requests": 5,
+   "rounds_used": 5,
+   "loop_passed": true,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t26|prompt",
+   "run_id": "20261109-092942-prompt-w2",
+   "repeat": 1,
+   "task": 26,
+   "arm": "prompt",
+   "task_id": "technical-club-flux-sati--alemoraru",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 33985,
+   "seconds": 185.9,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t29|loop",
+   "run_id": "20261109-093803-loop-w2",
+   "repeat": 1,
+   "task": 29,
+   "arm": "loop",
+   "task_id": "rakib-gazi--memoona-tech",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9652,
+   "seconds": 47.3,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t29|prompt",
+   "run_id": "20261109-093721-prompt-w2",
+   "repeat": 1,
+   "task": 29,
+   "arm": "prompt",
+   "task_id": "rakib-gazi--memoona-tech",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9334,
+   "seconds": 41.7,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t2|loop",
+   "run_id": "20261109-090610-loop-w2",
+   "repeat": 1,
+   "task": 2,
+   "arm": "loop",
+   "task_id": "oliver-sampa--igorkowalczyk",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 70141,
+   "seconds": 98.0,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t2|prompt",
+   "run_id": "20261109-090456-prompt-w2",
+   "repeat": 1,
+   "task": 2,
+   "arm": "prompt",
+   "task_id": "oliver-sampa--igorkowalczyk",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 39454,
+   "seconds": 73.2,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t5|loop",
+   "run_id": "20261109-090828-loop-w2",
+   "repeat": 1,
+   "task": 5,
+   "arm": "loop",
+   "task_id": "prerna12github--alemoraru",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9391,
+   "seconds": 41.8,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t5|prompt",
+   "run_id": "20261109-090749-prompt-w2",
+   "repeat": 1,
+   "task": 5,
+   "arm": "prompt",
+   "task_id": "prerna12github--alemoraru",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 8914,
+   "seconds": 38.4,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t8|loop",
+   "run_id": "20261109-091007-loop-w2",
+   "repeat": 1,
+   "task": 8,
+   "arm": "loop",
+   "task_id": "darzjohn--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 31389,
+   "seconds": 112.3,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t8|prompt",
+   "run_id": "20261109-090911-prompt-w2",
+   "repeat": 1,
+   "task": 8,
+   "arm": "prompt",
+   "task_id": "darzjohn--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 12214,
+   "seconds": 55.2,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t11|loop",
+   "run_id": "20261109-094649-loop-w2",
+   "repeat": 2,
+   "task": 11,
+   "arm": "loop",
+   "task_id": "nahidhk--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 43180,
+   "seconds": 282.0,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t11|prompt",
+   "run_id": "20261109-094512-prompt-w2",
+   "repeat": 2,
+   "task": 11,
+   "arm": "prompt",
+   "task_id": "nahidhk--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 10204,
+   "seconds": 96.2,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t14|loop",
+   "run_id": "20261109-095208-loop-w2",
+   "repeat": 2,
+   "task": 14,
+   "arm": "loop",
+   "task_id": "sri-3116--aniruddhaadak80",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 10031,
+   "seconds": 40.6,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t14|prompt",
+   "run_id": "20261109-095132-prompt-w2",
+   "repeat": 2,
+   "task": 14,
+   "arm": "prompt",
+   "task_id": "sri-3116--aniruddhaadak80",
+   "strict_success": false,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9719,
+   "seconds": 35.4,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t17|loop",
+   "run_id": "20261109-095250-loop-w2",
+   "repeat": 2,
+   "task": 17,
+   "arm": "loop",
+   "task_id": "dineshkumar-mb--abjt14",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 78703,
+   "seconds": 178.5,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "mounted",
+     "build"
+    ],
+    [
+     "mounted",
+     "build"
+    ],
+    [
+     "mounted",
+     "build"
+    ],
+    [
+     "mounted",
+     "browser"
+    ],
+    [
+     "mounted",
+     "browser"
+    ],
+    [
+     "mounted",
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t17|prompt",
+   "run_id": "20261109-095549-prompt-w2",
+   "repeat": 2,
+   "task": 17,
+   "arm": "prompt",
+   "task_id": "dineshkumar-mb--abjt14",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 17923,
+   "seconds": 36.2,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t20|loop",
+   "run_id": "20261109-095638-loop-w2",
+   "repeat": 2,
+   "task": 20,
+   "arm": "loop",
+   "task_id": "mbronstein1--tiendat2204",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 54254,
+   "seconds": 79.1,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t20|prompt",
+   "run_id": "20261109-095627-prompt-w2",
+   "repeat": 2,
+   "task": 20,
+   "arm": "prompt",
+   "task_id": "mbronstein1--tiendat2204",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 11279,
+   "seconds": 10.2,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t23|loop",
+   "run_id": "20261109-095758-loop-w2",
+   "repeat": 2,
+   "task": 23,
+   "arm": "loop",
+   "task_id": "axelfhagen--aniruddhaadak80",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 57502,
+   "seconds": 310.3,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t23|prompt",
+   "run_id": "20261109-100309-prompt-w2",
+   "repeat": 2,
+   "task": 23,
+   "arm": "prompt",
+   "task_id": "axelfhagen--aniruddhaadak80",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 41031,
+   "seconds": 741.1,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t26|loop",
+   "run_id": "20261109-101838-loop-w2",
+   "repeat": 2,
+   "task": 26,
+   "arm": "loop",
+   "task_id": "technical-club-flux-sati--alemoraru",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 80182,
+   "seconds": 257.0,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "donor_code",
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t26|prompt",
+   "run_id": "20261109-101531-prompt-w2",
+   "repeat": 2,
+   "task": 26,
+   "arm": "prompt",
+   "task_id": "technical-club-flux-sati--alemoraru",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 37646,
+   "seconds": 185.1,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t29|loop",
+   "run_id": "20261109-102340-loop-w2",
+   "repeat": 2,
+   "task": 29,
+   "arm": "loop",
+   "task_id": "rakib-gazi--memoona-tech",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9356,
+   "seconds": 45.2,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t29|prompt",
+   "run_id": "20261109-102255-prompt-w2",
+   "repeat": 2,
+   "task": 29,
+   "arm": "prompt",
+   "task_id": "rakib-gazi--memoona-tech",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9076,
+   "seconds": 43.1,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t2|loop",
+   "run_id": "20261109-093958-loop-w2",
+   "repeat": 2,
+   "task": 2,
+   "arm": "loop",
+   "task_id": "oliver-sampa--igorkowalczyk",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 65753,
+   "seconds": 41.9,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t2|prompt",
+   "run_id": "20261109-093852-prompt-w2",
+   "repeat": 2,
+   "task": 2,
+   "arm": "prompt",
+   "task_id": "oliver-sampa--igorkowalczyk",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 41932,
+   "seconds": 65.2,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t5|loop",
+   "run_id": "20261109-094121-loop-w2",
+   "repeat": 2,
+   "task": 5,
+   "arm": "loop",
+   "task_id": "prerna12github--alemoraru",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9071,
+   "seconds": 39.4,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t5|prompt",
+   "run_id": "20261109-094041-prompt-w2",
+   "repeat": 2,
+   "task": 5,
+   "arm": "prompt",
+   "task_id": "prerna12github--alemoraru",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9191,
+   "seconds": 39.2,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t8|loop",
+   "run_id": "20261109-094201-loop-w2",
+   "repeat": 2,
+   "task": 8,
+   "arm": "loop",
+   "task_id": "darzjohn--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": false,
+   "tokens": 30963,
+   "seconds": 136.9,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "assets",
+     "browser"
+    ],
+    [
+     "assets",
+     "browser"
+    ],
+    [
+     "assets",
+     "browser"
+    ],
+    [
+     "assets",
+     "browser"
+    ],
+    [
+     "assets"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t8|prompt",
+   "run_id": "20261109-094419-prompt-w2",
+   "repeat": 2,
+   "task": 8,
+   "arm": "prompt",
+   "task_id": "darzjohn--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 9329,
+   "seconds": 51.2,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t12|loop",
+   "run_id": "20261109-091148-loop-w3",
+   "repeat": 1,
+   "task": 12,
+   "arm": "loop",
+   "task_id": "nahidhk--akhila-ariyachan",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 77159,
+   "seconds": 139.8,
+   "requests": 7,
+   "rounds_used": 5,
+   "loop_passed": true,
+   "round_failures": [
+    [
+     "no-files"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t12|prompt",
+   "run_id": "20261109-091409-prompt-w3",
+   "repeat": 1,
+   "task": 12,
+   "arm": "prompt",
+   "task_id": "nahidhk--akhila-ariyachan",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 12041,
+   "seconds": 88.9,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t15|loop",
+   "run_id": "20261109-091539-loop-w3",
+   "repeat": 1,
+   "task": 15,
+   "arm": "loop",
+   "task_id": "rajharsh03--shubhamverma1811",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 97761,
+   "seconds": 54.0,
+   "requests": 10,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "no-files"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t15|prompt",
+   "run_id": "20261109-091634-prompt-w3",
+   "repeat": 1,
+   "task": 15,
+   "arm": "prompt",
+   "task_id": "rajharsh03--shubhamverma1811",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 21129,
+   "seconds": 15.2,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t18|loop",
+   "run_id": "20261109-091650-loop-w3",
+   "repeat": 1,
+   "task": 18,
+   "arm": "loop",
+   "task_id": "dineshkumar-mb--ahnafnafee",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 23821,
+   "seconds": 103.1,
+   "requests": 3,
+   "rounds_used": 3,
+   "loop_passed": true,
+   "round_failures": [
+    [
+     "donor_code",
+     "deps",
+     "build"
+    ],
+    [
+     "build"
+    ],
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t18|prompt",
+   "run_id": "20261109-091834-prompt-w3",
+   "repeat": 1,
+   "task": 18,
+   "arm": "prompt",
+   "task_id": "dineshkumar-mb--ahnafnafee",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 7868,
+   "seconds": 65.4,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t21|loop",
+   "run_id": "20261109-092024-loop-w3",
+   "repeat": 1,
+   "task": 21,
+   "arm": "loop",
+   "task_id": "arif596--memoona-tech",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9933,
+   "seconds": 40.0,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t21|prompt",
+   "run_id": "20261109-091941-prompt-w3",
+   "repeat": 1,
+   "task": 21,
+   "arm": "prompt",
+   "task_id": "arif596--memoona-tech",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 9636,
+   "seconds": 42.4,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t24|loop",
+   "run_id": "20261109-092315-loop-w3",
+   "repeat": 1,
+   "task": 24,
+   "arm": "loop",
+   "task_id": "axelfhagen--divijg19",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 47964,
+   "seconds": 131.9,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t24|prompt",
+   "run_id": "20261109-092105-prompt-w3",
+   "repeat": 1,
+   "task": 24,
+   "arm": "prompt",
+   "task_id": "axelfhagen--divijg19",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 44515,
+   "seconds": 128.8,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t27|loop",
+   "run_id": "20261109-092707-loop-w3",
+   "repeat": 1,
+   "task": 27,
+   "arm": "loop",
+   "task_id": "suryaaxc--tejas164321",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 46558,
+   "seconds": 44.2,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "deps",
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t27|prompt",
+   "run_id": "20261109-092528-prompt-w3",
+   "repeat": 1,
+   "task": 27,
+   "arm": "prompt",
+   "task_id": "suryaaxc--tejas164321",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 37306,
+   "seconds": 98.3,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t30|loop",
+   "run_id": "20261109-092752-loop-w3",
+   "repeat": 1,
+   "task": 30,
+   "arm": "loop",
+   "task_id": "rakib-gazi--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": false,
+   "tokens": 30372,
+   "seconds": 128.9,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "assets",
+     "browser"
+    ],
+    [
+     "assets",
+     "browser"
+    ],
+    [
+     "assets"
+    ],
+    [
+     "assets"
+    ],
+    [
+     "assets"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t30|prompt",
+   "run_id": "20261109-093002-prompt-w3",
+   "repeat": 1,
+   "task": 30,
+   "arm": "prompt",
+   "task_id": "rakib-gazi--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 12354,
+   "seconds": 70.8,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t3|loop",
+   "run_id": "20261109-090501-loop-w3",
+   "repeat": 1,
+   "task": 3,
+   "arm": "loop",
+   "task_id": "xshshahab--tiendat2204",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 72979,
+   "seconds": 71.1,
+   "requests": 7,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t3|prompt",
+   "run_id": "20261109-090613-prompt-w3",
+   "repeat": 1,
+   "task": 3,
+   "arm": "prompt",
+   "task_id": "xshshahab--tiendat2204",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 33401,
+   "seconds": 40.7,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t6|loop",
+   "run_id": "20261109-090654-loop-w3",
+   "repeat": 1,
+   "task": 6,
+   "arm": "loop",
+   "task_id": "prerna12github--divijg19",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 53445,
+   "seconds": 121.9,
+   "requests": 5,
+   "rounds_used": 4,
+   "loop_passed": true,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t6|prompt",
+   "run_id": "20261109-090857-prompt-w3",
+   "repeat": 1,
+   "task": 6,
+   "arm": "prompt",
+   "task_id": "prerna12github--divijg19",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 35271,
+   "seconds": 79.2,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t9|loop",
+   "run_id": "20261109-091017-loop-w3",
+   "repeat": 1,
+   "task": 9,
+   "arm": "loop",
+   "task_id": "fabian-gams--akhila-ariyachan",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 6380,
+   "seconds": 45.8,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r1|t9|prompt",
+   "run_id": "20261109-091104-prompt-w3",
+   "repeat": 1,
+   "task": 9,
+   "arm": "prompt",
+   "task_id": "fabian-gams--akhila-ariyachan",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 6242,
+   "seconds": 42.9,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t12|loop",
+   "run_id": "20261109-094001-loop-w3",
+   "repeat": 2,
+   "task": 12,
+   "arm": "loop",
+   "task_id": "nahidhk--akhila-ariyachan",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 139476,
+   "seconds": 178.8,
+   "requests": 11,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "no-files"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t12|prompt",
+   "run_id": "20261109-094301-prompt-w3",
+   "repeat": 2,
+   "task": 12,
+   "arm": "prompt",
+   "task_id": "nahidhk--akhila-ariyachan",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 12861,
+   "seconds": 93.5,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t15|loop",
+   "run_id": "20261109-094523-loop-w3",
+   "repeat": 2,
+   "task": 15,
+   "arm": "loop",
+   "task_id": "rajharsh03--shubhamverma1811",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 36905,
+   "seconds": 23.6,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "deps",
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t15|prompt",
+   "run_id": "20261109-094435-prompt-w3",
+   "repeat": 2,
+   "task": 15,
+   "arm": "prompt",
+   "task_id": "rajharsh03--shubhamverma1811",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 20426,
+   "seconds": 46.2,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t18|loop",
+   "run_id": "20261109-094738-loop-w3",
+   "repeat": 2,
+   "task": 18,
+   "arm": "loop",
+   "task_id": "dineshkumar-mb--ahnafnafee",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 7982,
+   "seconds": 141.6,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t18|prompt",
+   "run_id": "20261109-094547-prompt-w3",
+   "repeat": 2,
+   "task": 18,
+   "arm": "prompt",
+   "task_id": "dineshkumar-mb--ahnafnafee",
+   "strict_success": false,
+   "built": true,
+   "host_regression": false,
+   "tokens": 11799,
+   "seconds": 110.1,
+   "requests": 2,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t21|loop",
+   "run_id": "20261109-095104-loop-w3",
+   "repeat": 2,
+   "task": 21,
+   "arm": "loop",
+   "task_id": "arif596--memoona-tech",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 10014,
+   "seconds": 37.7,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t21|prompt",
+   "run_id": "20261109-095001-prompt-w3",
+   "repeat": 2,
+   "task": 21,
+   "arm": "prompt",
+   "task_id": "arif596--memoona-tech",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 20503,
+   "seconds": 61.8,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t24|loop",
+   "run_id": "20261109-095142-loop-w3",
+   "repeat": 2,
+   "task": 24,
+   "arm": "loop",
+   "task_id": "axelfhagen--divijg19",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 120274,
+   "seconds": 285.1,
+   "requests": 10,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "build"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "build"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t24|prompt",
+   "run_id": "20261109-095628-prompt-w3",
+   "repeat": 2,
+   "task": 24,
+   "arm": "prompt",
+   "task_id": "axelfhagen--divijg19",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 56755,
+   "seconds": 201.4,
+   "requests": 5,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t27|loop",
+   "run_id": "20261109-095951-loop-w3",
+   "repeat": 2,
+   "task": 27,
+   "arm": "loop",
+   "task_id": "suryaaxc--tejas164321",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 53926,
+   "seconds": 221.6,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "build"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t27|prompt",
+   "run_id": "20261109-100333-prompt-w3",
+   "repeat": 2,
+   "task": 27,
+   "arm": "prompt",
+   "task_id": "suryaaxc--tejas164321",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 25110,
+   "seconds": 46.5,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t30|loop",
+   "run_id": "20261109-100953-loop-w3",
+   "repeat": 2,
+   "task": 30,
+   "arm": "loop",
+   "task_id": "rakib-gazi--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": false,
+   "tokens": 25887,
+   "seconds": 454.1,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "assets",
+     "browser"
+    ],
+    [
+     "assets"
+    ],
+    [
+     "assets"
+    ],
+    [
+     "assets"
+    ],
+    [
+     "assets"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t30|prompt",
+   "run_id": "20261109-100421-prompt-w3",
+   "repeat": 2,
+   "task": 30,
+   "arm": "prompt",
+   "task_id": "rakib-gazi--alvin-dennis",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 11164,
+   "seconds": 330.4,
+   "requests": 3,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t3|loop",
+   "run_id": "20261109-093114-loop-w3",
+   "repeat": 2,
+   "task": 3,
+   "arm": "loop",
+   "task_id": "xshshahab--tiendat2204",
+   "strict_success": false,
+   "built": false,
+   "host_regression": false,
+   "tokens": 44988,
+   "seconds": 54.7,
+   "requests": 6,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "deps",
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ],
+    [
+     "no-files"
+    ],
+    [
+     "build"
+    ],
+    [
+     "build"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t3|prompt",
+   "run_id": "20261109-093210-prompt-w3",
+   "repeat": 2,
+   "task": 3,
+   "arm": "prompt",
+   "task_id": "xshshahab--tiendat2204",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 14680,
+   "seconds": 115.9,
+   "requests": 2,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t6|loop",
+   "run_id": "20261109-093530-loop-w3",
+   "repeat": 2,
+   "task": 6,
+   "arm": "loop",
+   "task_id": "prerna12github--divijg19",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 89466,
+   "seconds": 177.5,
+   "requests": 8,
+   "rounds_used": 6,
+   "loop_passed": false,
+   "round_failures": [
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ],
+    [
+     "browser"
+    ]
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t6|prompt",
+   "run_id": "20261109-093407-prompt-w3",
+   "repeat": 2,
+   "task": 6,
+   "arm": "prompt",
+   "task_id": "prerna12github--divijg19",
+   "strict_success": false,
+   "built": true,
+   "host_regression": true,
+   "tokens": 29708,
+   "seconds": 82.3,
+   "requests": 4,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t9|loop",
+   "run_id": "20261109-093916-loop-w3",
+   "repeat": 2,
+   "task": 9,
+   "arm": "loop",
+   "task_id": "fabian-gams--akhila-ariyachan",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 6511,
+   "seconds": 44.1,
+   "requests": 1,
+   "rounds_used": 1,
+   "loop_passed": true,
+   "round_failures": [
+    []
+   ],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  },
+  {
+   "cell": "r2|t9|prompt",
+   "run_id": "20261109-093829-prompt-w3",
+   "repeat": 2,
+   "task": 9,
+   "arm": "prompt",
+   "task_id": "fabian-gams--akhila-ariyachan",
+   "strict_success": true,
+   "built": true,
+   "host_regression": false,
+   "tokens": 6895,
+   "seconds": 46.3,
+   "requests": 1,
+   "rounds_used": null,
+   "loop_passed": null,
+   "round_failures": [],
+   "parallel_winner": null,
+   "parallel_chosen_by": null,
+   "has_metrics": true
+  }
+ ]
+}

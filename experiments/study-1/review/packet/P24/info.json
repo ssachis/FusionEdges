@@ -1,0 +1,23 @@
+{
+ "pair": "P24",
+ "donor_navbar_file": "app/(site)/header.tsx",
+ "host_texts_that_must_survive": [
+  "NAHID HK",
+  "Tech stack"
+ ],
+ "results": {
+  "A": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": [
+    "B-desktop.jpg",
+    "B-mobile.jpg",
+    "B-desktop-component.jpg",
+    "B-mobile-component.jpg"
+   ]
+  }
+ }
+}

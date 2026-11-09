@@ -1,0 +1,21 @@
+{
+ "pair": "P52",
+ "donor_navbar_file": "src/components/NavigationMenu.tsx",
+ "host_texts_that_must_survive": [
+  "FLUXROBOTICS",
+  "Feature Spotlights"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg"
+   ]
+  },
+  "B": {
+   "site_built": false,
+   "screenshots": []
+  }
+ }
+}

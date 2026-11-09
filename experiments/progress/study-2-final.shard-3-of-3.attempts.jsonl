@@ -1,0 +1,80 @@
+{"event": "started", "cell": "r1|t3|loop", "run_id": "20261109-090501-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t3|loop", "run_id": "20261109-090501-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 72979, "seconds": 71.1, "status": "done"}
+{"event": "started", "cell": "r1|t3|prompt", "run_id": "20261109-090613-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t3|prompt", "run_id": "20261109-090613-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 33401, "seconds": 40.7, "status": "done"}
+{"event": "started", "cell": "r1|t6|loop", "run_id": "20261109-090654-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t6|loop", "run_id": "20261109-090654-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 53445, "seconds": 121.9, "status": "done"}
+{"event": "started", "cell": "r1|t6|prompt", "run_id": "20261109-090857-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t6|prompt", "run_id": "20261109-090857-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 35271, "seconds": 79.2, "status": "done"}
+{"event": "started", "cell": "r1|t9|loop", "run_id": "20261109-091017-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t9|loop", "run_id": "20261109-091017-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 6380, "seconds": 45.8, "status": "done"}
+{"event": "started", "cell": "r1|t9|prompt", "run_id": "20261109-091104-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t9|prompt", "run_id": "20261109-091104-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 6242, "seconds": 42.9, "status": "done"}
+{"event": "started", "cell": "r1|t12|loop", "run_id": "20261109-091148-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t12|loop", "run_id": "20261109-091148-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 77159, "seconds": 139.8, "status": "done"}
+{"event": "started", "cell": "r1|t12|prompt", "run_id": "20261109-091409-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t12|prompt", "run_id": "20261109-091409-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 12041, "seconds": 88.9, "status": "done"}
+{"event": "started", "cell": "r1|t15|loop", "run_id": "20261109-091539-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t15|loop", "run_id": "20261109-091539-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 97761, "seconds": 54.0, "status": "done"}
+{"event": "started", "cell": "r1|t15|prompt", "run_id": "20261109-091634-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t15|prompt", "run_id": "20261109-091634-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 21129, "seconds": 15.2, "status": "done"}
+{"event": "started", "cell": "r1|t18|loop", "run_id": "20261109-091650-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t18|loop", "run_id": "20261109-091650-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 23821, "seconds": 103.1, "status": "done"}
+{"event": "started", "cell": "r1|t18|prompt", "run_id": "20261109-091834-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t18|prompt", "run_id": "20261109-091834-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 7868, "seconds": 65.4, "status": "done"}
+{"event": "started", "cell": "r1|t21|prompt", "run_id": "20261109-091941-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t21|prompt", "run_id": "20261109-091941-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 9636, "seconds": 42.4, "status": "done"}
+{"event": "started", "cell": "r1|t21|loop", "run_id": "20261109-092024-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t21|loop", "run_id": "20261109-092024-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 9933, "seconds": 40.0, "status": "done"}
+{"event": "started", "cell": "r1|t24|prompt", "run_id": "20261109-092105-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t24|prompt", "run_id": "20261109-092105-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 44515, "seconds": 128.8, "status": "done"}
+{"event": "started", "cell": "r1|t24|loop", "run_id": "20261109-092315-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t24|loop", "run_id": "20261109-092315-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 47964, "seconds": 131.9, "status": "done"}
+{"event": "started", "cell": "r1|t27|prompt", "run_id": "20261109-092528-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t27|prompt", "run_id": "20261109-092528-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 37306, "seconds": 98.3, "status": "done"}
+{"event": "started", "cell": "r1|t27|loop", "run_id": "20261109-092707-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t27|loop", "run_id": "20261109-092707-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 46558, "seconds": 44.2, "status": "done"}
+{"event": "started", "cell": "r1|t30|loop", "run_id": "20261109-092752-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t30|loop", "run_id": "20261109-092752-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 30372, "seconds": 128.9, "status": "done"}
+{"event": "started", "cell": "r1|t30|prompt", "run_id": "20261109-093002-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t30|prompt", "run_id": "20261109-093002-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 12354, "seconds": 70.8, "status": "done"}
+{"event": "started", "cell": "r2|t3|loop", "run_id": "20261109-093114-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t3|loop", "run_id": "20261109-093114-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 44988, "seconds": 54.7, "status": "done"}
+{"event": "started", "cell": "r2|t3|prompt", "run_id": "20261109-093210-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t3|prompt", "run_id": "20261109-093210-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 14680, "seconds": 115.9, "status": "done"}
+{"event": "started", "cell": "r2|t6|prompt", "run_id": "20261109-093407-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t6|prompt", "run_id": "20261109-093407-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 29708, "seconds": 82.3, "status": "done"}
+{"event": "started", "cell": "r2|t6|loop", "run_id": "20261109-093530-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t6|loop", "run_id": "20261109-093530-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 89466, "seconds": 177.5, "status": "done"}
+{"event": "started", "cell": "r2|t9|prompt", "run_id": "20261109-093829-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t9|prompt", "run_id": "20261109-093829-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 6895, "seconds": 46.3, "status": "done"}
+{"event": "started", "cell": "r2|t9|loop", "run_id": "20261109-093916-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t9|loop", "run_id": "20261109-093916-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 6511, "seconds": 44.1, "status": "done"}
+{"event": "started", "cell": "r2|t12|loop", "run_id": "20261109-094001-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t12|loop", "run_id": "20261109-094001-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 139476, "seconds": 178.8, "status": "done"}
+{"event": "started", "cell": "r2|t12|prompt", "run_id": "20261109-094301-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t12|prompt", "run_id": "20261109-094301-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 12861, "seconds": 93.5, "status": "done"}
+{"event": "started", "cell": "r2|t15|prompt", "run_id": "20261109-094435-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t15|prompt", "run_id": "20261109-094435-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 20426, "seconds": 46.2, "status": "done"}
+{"event": "started", "cell": "r2|t15|loop", "run_id": "20261109-094523-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t15|loop", "run_id": "20261109-094523-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 36905, "seconds": 23.6, "status": "done"}
+{"event": "started", "cell": "r2|t18|prompt", "run_id": "20261109-094547-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t18|prompt", "run_id": "20261109-094547-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 11799, "seconds": 110.1, "status": "done"}
+{"event": "started", "cell": "r2|t18|loop", "run_id": "20261109-094738-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t18|loop", "run_id": "20261109-094738-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 7982, "seconds": 141.6, "status": "done"}
+{"event": "started", "cell": "r2|t21|prompt", "run_id": "20261109-095001-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t21|prompt", "run_id": "20261109-095001-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 20503, "seconds": 61.8, "status": "done"}
+{"event": "started", "cell": "r2|t21|loop", "run_id": "20261109-095104-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t21|loop", "run_id": "20261109-095104-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 10014, "seconds": 37.7, "status": "done"}
+{"event": "started", "cell": "r2|t24|loop", "run_id": "20261109-095142-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t24|loop", "run_id": "20261109-095142-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 120274, "seconds": 285.1, "status": "done"}
+{"event": "started", "cell": "r2|t24|prompt", "run_id": "20261109-095628-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t24|prompt", "run_id": "20261109-095628-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 56755, "seconds": 201.4, "status": "done"}
+{"event": "started", "cell": "r2|t27|loop", "run_id": "20261109-095951-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t27|loop", "run_id": "20261109-095951-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 53926, "seconds": 221.6, "status": "done"}
+{"event": "started", "cell": "r2|t27|prompt", "run_id": "20261109-100333-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t27|prompt", "run_id": "20261109-100333-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 25110, "seconds": 46.5, "status": "done"}
+{"event": "started", "cell": "r2|t30|prompt", "run_id": "20261109-100421-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t30|prompt", "run_id": "20261109-100421-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 11164, "seconds": 330.4, "status": "done"}
+{"event": "started", "cell": "r2|t30|loop", "run_id": "20261109-100953-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t30|loop", "run_id": "20261109-100953-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 25887, "seconds": 454.1, "status": "done"}

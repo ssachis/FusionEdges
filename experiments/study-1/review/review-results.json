@@ -1,0 +1,3076 @@
+{
+ "pairs_rated": 60,
+ "missing_pairs": [],
+ "arms": {
+  "prompt": {
+   "verdict": {
+    "no-build": 20,
+    "works": 17,
+    "broken": 12,
+    "partly": 11
+   },
+   "donor_recognisable": {
+    "na": 20,
+    "yes": 19,
+    "no": 11,
+    "partly": 10
+   },
+   "host_intact": {
+    "na": 20,
+    "yes": 32,
+    "partly": 8
+   },
+   "mobile_ok": {
+    "na": 20,
+    "yes": 27,
+    "no": 1,
+    "partly": 11,
+    "unclear": 1
+   }
+  },
+  "adaptive": {
+   "verdict": {
+    "no-build": 16,
+    "broken": 23,
+    "partly": 7,
+    "works": 14
+   },
+   "donor_recognisable": {
+    "na": 16,
+    "no": 23,
+    "yes": 16,
+    "partly": 5
+   },
+   "host_intact": {
+    "na": 16,
+    "no": 16,
+    "yes": 24,
+    "partly": 4
+   },
+   "mobile_ok": {
+    "na": 17,
+    "no": 18,
+    "partly": 5,
+    "yes": 20
+   }
+  }
+ },
+ "better": {
+  "neither": 20,
+  "prompt": 23,
+  "adaptive": 13,
+  "tie": 4
+ },
+ "per_task": {
+  "oliver-sampa--coderx85": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "oliver-sampa--igorkowalczyk": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "xshshahab--coderx85": {
+   "prompt": 1.0,
+   "adaptive": 0.0
+  },
+  "prerna12github--alemoraru": {
+   "prompt": 0.5,
+   "adaptive": 0.0
+  },
+  "darzjohn--shubhamverma1811": {
+   "prompt": 0.5,
+   "adaptive": 0.0
+  },
+  "darzjohn--alvin-dennis": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "fabian-gams--tejas164321": {
+   "prompt": 0.0,
+   "adaptive": 1.0
+  },
+  "nahidhk--alvin-dennis": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "sri-3116--kaganmert": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "sri-3116--aniruddhaadak80": {
+   "prompt": 1.0,
+   "adaptive": 1.0
+  },
+  "rajharsh03--igorkowalczyk": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "dineshkumar-mb--abjt14": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "mbronstein1--kaganmert": {
+   "prompt": 1.0,
+   "adaptive": 0.0
+  },
+  "mbronstein1--tiendat2204": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "arif596--tejas164321": {
+   "prompt": 0.0,
+   "adaptive": 1.0
+  },
+  "axelfhagen--aniruddhaadak80": {
+   "prompt": 0.5,
+   "adaptive": 0.5
+  },
+  "technical-club-flux-sati--abjt14": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "technical-club-flux-sati--alemoraru": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "suryaaxc--ahnafnafee": {
+   "prompt": 0.0,
+   "adaptive": 1.0
+  },
+  "rakib-gazi--memoona-tech": {
+   "prompt": 1.0,
+   "adaptive": 0.5
+  },
+  "xshshahab--tiendat2204": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "prerna12github--divijg19": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "fabian-gams--akhila-ariyachan": {
+   "prompt": 0.5,
+   "adaptive": 0.0
+  },
+  "nahidhk--akhila-ariyachan": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "rajharsh03--shubhamverma1811": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "dineshkumar-mb--ahnafnafee": {
+   "prompt": 0.5,
+   "adaptive": 1.0
+  },
+  "arif596--memoona-tech": {
+   "prompt": 1.0,
+   "adaptive": 0.0
+  },
+  "axelfhagen--divijg19": {
+   "prompt": 0.0,
+   "adaptive": 0.0
+  },
+  "suryaaxc--tejas164321": {
+   "prompt": 0.5,
+   "adaptive": 1.0
+  },
+  "rakib-gazi--alvin-dennis": {
+   "prompt": 0.5,
+   "adaptive": 0.0
+  }
+ },
+ "per_task_review_works": {
+  "fusionedges_better": 5,
+  "agent_better": 8,
+  "tied": 17,
+  "sign_test_p": 0.5810546875
+ },
+ "rows": [
+  {
+   "pair": "P01",
+   "task": "oliver-sampa--coderx85",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153305-adaptive-w1",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P01",
+   "task": "oliver-sampa--coderx85",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153208-prompt-w1",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P04",
+   "task": "oliver-sampa--igorkowalczyk",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160349-adaptive-w2",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile render a blank white page."
+  },
+  {
+   "pair": "P04",
+   "task": "oliver-sampa--igorkowalczyk",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160323-prompt-w2",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P07",
+   "task": "xshshahab--coderx85",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153339-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor 'Priyanshu.' gradient brand, active pill link and theme toggle render cleanly above intact host content on both viewports."
+  },
+  {
+   "pair": "P07",
+   "task": "xshshahab--coderx85",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153423-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Donor brand and full uppercase link set present, but on desktop the brand wraps and links overflow past the bar; mobile is fine."
+  },
+  {
+   "pair": "P10",
+   "task": "prerna12github--alemoraru",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160514-adaptive-w2",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P10",
+   "task": "prerna12github--alemoraru",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160601-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor's centered rounded pill nav sits in the header with host links; host hero intact and mobile uses a compact header."
+  },
+  {
+   "pair": "P13",
+   "task": "darzjohn--shubhamverma1811",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153533-prompt-w1",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P13",
+   "task": "darzjohn--shubhamverma1811",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153603-adaptive-w1",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P16",
+   "task": "darzjohn--alvin-dennis",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160645-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Page shows the host's own glass top navbar; the donor's fixed bottom bar with italic author name and uppercase links is absent."
+  },
+  {
+   "pair": "P16",
+   "task": "darzjohn--alvin-dennis",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160706-adaptive-w2",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "broken",
+   "note": "Host navbar is replaced by a bare 'Back to projects' link; no donor navbar is visible."
+  },
+  {
+   "pair": "P19",
+   "task": "fabian-gams--tejas164321",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153631-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor 'Tejas Patil' feather brand, About\u2013Contact links and theme toggle render over the intact host hero; mobile shows toggle and menu icon."
+  },
+  {
+   "pair": "P19",
+   "task": "fabian-gams--tejas164321",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153844-prompt-w1",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P22",
+   "task": "nahidhk--alvin-dennis",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-161003-adaptive-w2",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Host shows a 'Couldn't load data' error instead of its content; only a 'Back to projects' link at top, no donor navbar."
+  },
+  {
+   "pair": "P22",
+   "task": "nahidhk--alvin-dennis",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160832-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "no",
+   "verdict": "partly",
+   "note": "Donor logo-plus-name structure appears but unstyled: a huge photo with 'NAHID HK' and run-together links pushes host content down."
+  },
+  {
+   "pair": "P25",
+   "task": "sri-3116--kaganmert",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153923-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile render a blank dark page."
+  },
+  {
+   "pair": "P25",
+   "task": "sri-3116--kaganmert",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154132-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Host renders normally with its own 'PORTFOLIO' navbar; no donor seal/title/Blog/Work header."
+  },
+  {
+   "pair": "P28",
+   "task": "sri-3116--aniruddhaadak80",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-161238-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor 'Folio/Motion TEMPLATE' wordmark, mono uppercase links, theme button and Star button render cleanly; host intact."
+  },
+  {
+   "pair": "P28",
+   "task": "sri-3116--aniruddhaadak80",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-161136-adaptive-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor wordmark, mono links incl. Experience/Motion Lab and three-swatch theme switcher present; Star button slightly misstyled (icon stacked above text)."
+  },
+  {
+   "pair": "P31",
+   "task": "rajharsh03--igorkowalczyk",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154312-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile render a blank grey page."
+  },
+  {
+   "pair": "P31",
+   "task": "rajharsh03--igorkowalczyk",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154205-prompt-w1",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P34",
+   "task": "dineshkumar-mb--abjt14",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-161315-prompt-w2",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P34",
+   "task": "dineshkumar-mb--abjt14",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-161343-adaptive-w2",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile render a blank white page."
+  },
+  {
+   "pair": "P37",
+   "task": "mbronstein1--kaganmert",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154510-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor seal icon, site title, Blog/Work links with active dot and theme toggle render over intact host hero; name truncates neatly on mobile."
+  },
+  {
+   "pair": "P37",
+   "task": "mbronstein1--kaganmert",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154714-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Page shows 'Unexpected Application Error! Cannot read properties of undefined (reading map)'."
+  },
+  {
+   "pair": "P40",
+   "task": "mbronstein1--tiendat2204",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-164502-adaptive-w2",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Page shows 'Unexpected Application Error' (reading 'map') on both viewports."
+  },
+  {
+   "pair": "P40",
+   "task": "mbronstein1--tiendat2204",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-164736-prompt-w2",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P43",
+   "task": "arif596--tejas164321",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-155205-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor 'Tejas Patil' brand, About\u2013Contact links and theme toggle render above intact host hero (brand sits flush to the left edge)."
+  },
+  {
+   "pair": "P43",
+   "task": "arif596--tejas164321",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-155312-prompt-w1",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P46",
+   "task": "axelfhagen--aniruddhaadak80",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-164819-adaptive-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Host's own 'Axel Friberg Hagen' navbar is shown; no donor Folio/Motion header."
+  },
+  {
+   "pair": "P46",
+   "task": "axelfhagen--aniruddhaadak80",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-165140-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Donor 'Folio/Motion template', links, Dark and Star appear as an unstyled stacked text list above otherwise intact host content."
+  },
+  {
+   "pair": "P49",
+   "task": "technical-club-flux-sati--abjt14",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-155515-prompt-w1",
+   "navbar_present": "unclear",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Host's own event modal covers the page; a blurred compact pill nav with 'FLUXROBOTICS' and three items is visible but cannot be confirmed as the donor's."
+  },
+  {
+   "pair": "P49",
+   "task": "technical-club-flux-sati--abjt14",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-155326-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile render a blank white page."
+  },
+  {
+   "pair": "P52",
+   "task": "technical-club-flux-sati--alemoraru",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-165424-prompt-w2",
+   "navbar_present": "unclear",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Host event modal covers the page; behind the blur a centered pill nav with ringed active 'Home' is visible but unreadable, so the donor transfer cannot be confirmed."
+  },
+  {
+   "pair": "P52",
+   "task": "technical-club-flux-sati--alemoraru",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-165400-adaptive-w2",
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P55",
+   "task": "suryaaxc--ahnafnafee",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-155741-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor-style header with Home/Research/Blog/Portfolio/Resume links and theme menu, mobile menu icon; host intact though the white bar clashes with the dark theme."
+  },
+  {
+   "pair": "P55",
+   "task": "suryaaxc--ahnafnafee",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-155931-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Host's own icon pill navbar (Home/Skills/Experience...) is shown; no donor header."
+  },
+  {
+   "pair": "P58",
+   "task": "rakib-gazi--memoona-tech",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-165650-adaptive-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor 'Memoona.' logo, uppercase links and outlined Hire Me button render over intact host; mobile shows hamburger."
+  },
+  {
+   "pair": "P58",
+   "task": "rakib-gazi--memoona-tech",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-165610-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor 'Memoona.' with accent dot, active underlined HOME and filled Hire Me button render over intact host; mobile hamburger."
+  },
+  {
+   "pair": "P02",
+   "task": "oliver-sampa--coderx85",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160049-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Donor brand 'Priyanshu .' and donor links render as unstyled stacked text, with desktop and mobile menus both visible; host salon page intact."
+  },
+  {
+   "pair": "P02",
+   "task": "oliver-sampa--coderx85",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160010-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "broken",
+   "note": "Unstyled stacked text with host brand/links (Laritza's Hair Salon, Services...) plus icons; nothing visibly identifies the donor navbar."
+  },
+  {
+   "pair": "P05",
+   "task": "xshshahab--tiendat2204",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153304-adaptive-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Page is completely blank white on desktop and mobile."
+  },
+  {
+   "pair": "P05",
+   "task": "xshshahab--tiendat2204",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153217-prompt-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P08",
+   "task": "xshshahab--coderx85",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160245-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Styled orange 'Priyanshu .' brand, uppercase links and theme toggle; collapses to toggle plus hamburger on mobile; host profile intact."
+  },
+  {
+   "pair": "P08",
+   "task": "xshshahab--coderx85",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160149-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor brand and uppercase links present but brand lacks colour and the links overflow past the navbar background on desktop; mobile fine."
+  },
+  {
+   "pair": "P11",
+   "task": "prerna12github--divijg19",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153453-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Floating pill navbar with theme icons and links matches donor shape, but the 'Lys' brand is missing and 'Home' is misaligned; host intact."
+  },
+  {
+   "pair": "P11",
+   "task": "prerna12github--divijg19",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153603-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "broken",
+   "note": "Pill navbar with icons only and no brand; host page damaged: desktop hero text missing, duplicated images, mobile styling lost and text overlapped."
+  },
+  {
+   "pair": "P14",
+   "task": "darzjohn--shubhamverma1811",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160356-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P14",
+   "task": "darzjohn--shubhamverma1811",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160322-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Sprout logo, Twitter/GitHub/LinkedIn icons and theme toggle as in donor; host hero intact on both viewports."
+  },
+  {
+   "pair": "P17",
+   "task": "fabian-gams--akhila-ariyachan",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153702-adaptive-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P17",
+   "task": "fabian-gams--akhila-ariyachan",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153811-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Neobrutalist bordered bar with Home/Blog buttons and theme toggle matches donor; host apple page intact."
+  },
+  {
+   "pair": "P20",
+   "task": "fabian-gams--tejas164321",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160444-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Feather icon + 'Tejas Patil' with all seven donor links and theme toggle; hamburger on mobile; host hero intact."
+  },
+  {
+   "pair": "P20",
+   "task": "fabian-gams--tejas164321",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160425-prompt-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P23",
+   "task": "nahidhk--akhila-ariyachan",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154112-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Donor 'Home'/'Blog' and theme toggle appear as unstyled plain text in the corner, without the neobrutalist container; host intact."
+  },
+  {
+   "pair": "P23",
+   "task": "nahidhk--akhila-ariyachan",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153903-adaptive-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P26",
+   "task": "sri-3116--kaganmert",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160632-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Page is entirely blank dark on desktop and mobile."
+  },
+  {
+   "pair": "P26",
+   "task": "sri-3116--kaganmert",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160759-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Navbar shown is a 'PORTFOLIO' Home/About/Projects/Contact bar, not the donor's seal + site name + theme toggle header; host intact."
+  },
+  {
+   "pair": "P29",
+   "task": "rajharsh03--shubhamverma1811",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154357-prompt-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P29",
+   "task": "rajharsh03--shubhamverma1811",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154235-adaptive-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P32",
+   "task": "rajharsh03--igorkowalczyk",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160827-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Donor 'IK.' brand, menu icon, bulleted Home/My work/Blog/More appear unstyled and overlap host content (host name on mobile); host's own bottom nav still present."
+  },
+  {
+   "pair": "P32",
+   "task": "rajharsh03--igorkowalczyk",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160947-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Page is entirely blank grey on desktop and mobile."
+  },
+  {
+   "pair": "P35",
+   "task": "dineshkumar-mb--ahnafnafee",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154417-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Text nav links (Home, Research, Blog, Portfolio, Resume) with theme toggle, hamburger on mobile; sits flush to page edges; host intact."
+  },
+  {
+   "pair": "P35",
+   "task": "dineshkumar-mb--ahnafnafee",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154657-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Padded header with Home/Blog links and styled theme button, hamburger on mobile; host intact."
+  },
+  {
+   "pair": "P38",
+   "task": "mbronstein1--kaganmert",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-161159-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Page shows an 'Unexpected Application Error' TypeError instead of the site."
+  },
+  {
+   "pair": "P38",
+   "task": "mbronstein1--kaganmert",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-161301-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Seal-style logo with site name, nav links and theme toggle as in donor structure; host hero intact on both viewports."
+  },
+  {
+   "pair": "P41",
+   "task": "arif596--memoona-tech",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154813-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "'Memoona .' logo, uppercase links and Hire Me button, hamburger on mobile; host hero intact."
+  },
+  {
+   "pair": "P41",
+   "task": "arif596--memoona-tech",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154919-adaptive-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P44",
+   "task": "arif596--tejas164321",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-164456-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Feather + 'Tejas Patil' with donor links and theme toggle, hamburger on mobile; host hero intact (rendered in dark theme)."
+  },
+  {
+   "pair": "P44",
+   "task": "arif596--tejas164321",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-161459-prompt-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P47",
+   "task": "axelfhagen--divijg19",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-155415-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Donor-like pill bar but off-centre, no brand, overflows right edge and overlaps host avatar on desktop and mobile."
+  },
+  {
+   "pair": "P47",
+   "task": "axelfhagen--divijg19",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-155022-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "broken",
+   "note": "Unstyled bulleted list with host labels (Axel, Home, Projects, Plog) and icons; no visible donor styling; host intact."
+  },
+  {
+   "pair": "P50",
+   "task": "technical-club-flux-sati--abjt14",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-164806-prompt-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Navbar visible is the host's FLUX technical-club bar, not the donor's Home/Lab/About pill menu; host intact behind its own popup."
+  },
+  {
+   "pair": "P50",
+   "task": "technical-club-flux-sati--abjt14",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-164639-adaptive-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Page is entirely blank white."
+  },
+  {
+   "pair": "P53",
+   "task": "suryaaxc--tejas164321",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-155744-prompt-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P53",
+   "task": "suryaaxc--tejas164321",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-164506-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Feather + 'Tejas Patil' with donor links and theme toggle, hamburger on mobile; host hero intact."
+  },
+  {
+   "pair": "P56",
+   "task": "suryaaxc--ahnafnafee",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-165136-prompt-w1",
+   "navbar_present": "no",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P56",
+   "task": "suryaaxc--ahnafnafee",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-165015-adaptive-w1",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Header with Home/Research/Blog/Portfolio/Resume links and theme toggle, hamburger on mobile; host intact."
+  },
+  {
+   "pair": "P59",
+   "task": "rakib-gazi--alvin-dennis",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-160023-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Top 'RG' navbar with links and Resume button looks like the host's own nav, not the donor's fixed bottom bar with logo and author name."
+  },
+  {
+   "pair": "P59",
+   "task": "rakib-gazi--alvin-dennis",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-155816-adaptive-w3",
+   "navbar_present": "unclear",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Only a barely visible 'Back to projects' link at top; no donor navbar visible; host content intact."
+  },
+  {
+   "pair": "P03",
+   "task": "oliver-sampa--igorkowalczyk",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153212-adaptive-w2",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile screenshots are completely blank white pages."
+  },
+  {
+   "pair": "P03",
+   "task": "oliver-sampa--igorkowalczyk",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153407-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "An unstyled vertical list (hamburger, 'Hair Studio', links, 'More' trigger, 'Book Now') sits above the intact hero, with no donor 'IK.' brand and no donor styling."
+  },
+  {
+   "pair": "P06",
+   "task": "xshshahab--tiendat2204",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160051-prompt-w3",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P06",
+   "task": "xshshahab--tiendat2204",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160118-adaptive-w3",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile screenshots are blank white pages."
+  },
+  {
+   "pair": "P09",
+   "task": "prerna12github--alemoraru",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153622-adaptive-w2",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P09",
+   "task": "prerna12github--alemoraru",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153541-prompt-w2",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site reportedly built but no screenshots exist."
+  },
+  {
+   "pair": "P12",
+   "task": "prerna12github--divijg19",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160308-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "A fixed pill navbar with host links and an odd 'Light' box; the donor 'Lys' brand is missing, 'Home' is misaligned, and the pill overlaps the host tagline."
+  },
+  {
+   "pair": "P12",
+   "task": "prerna12github--divijg19",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160157-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "A faithful donor pill (theme-cycle icon, 'Lys', links, toggle; hamburger on mobile), but the fixed pill overlaps the host's top tagline strip on both viewports."
+  },
+  {
+   "pair": "P15",
+   "task": "darzjohn--alvin-dennis",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-153752-adaptive-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "The only header element is a plain 'Back to projects' link; the donor bottom bar is absent."
+  },
+  {
+   "pair": "P15",
+   "task": "darzjohn--alvin-dennis",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-153923-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "The donor fixed bottom bar (logo, italic 'Doris John', uppercase links) appears, but its background looks transparent and on mobile it overlaps host card text."
+  },
+  {
+   "pair": "P18",
+   "task": "fabian-gams--akhila-ariyachan",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160441-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor Home/Blog links and a 'Dark mode' toggle sit in a white box, but the donor button styling is lost and the toggle drops below the links instead of sitting to the right."
+  },
+  {
+   "pair": "P18",
+   "task": "fabian-gams--akhila-ariyachan",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160355-adaptive-w3",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P21",
+   "task": "nahidhk--alvin-dennis",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154019-adaptive-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Only a 'Back to projects' link at the top; there is no donor bottom bar with logo and italic name."
+  },
+  {
+   "pair": "P21",
+   "task": "nahidhk--alvin-dennis",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154329-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "A polished top navbar (avatar, NAHID HK, Overview/Projects/Followers) that looks like the host's own, not the donor's fixed bottom bar."
+  },
+  {
+   "pair": "P24",
+   "task": "nahidhk--akhila-ariyachan",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160530-adaptive-w3",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P24",
+   "task": "nahidhk--akhila-ariyachan",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160632-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Unstyled 'HomeBlog' text and a 'Light mode' button in the top-left corner; the donor links are there but the neobrutalist container and button styling are missing."
+  },
+  {
+   "pair": "P27",
+   "task": "sri-3116--aniruddhaadak80",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154515-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header (Folio/Motion wordmark, TEMPLATE, mono uppercase links, theme and Star buttons; hamburger on mobile) is present, though the light grey bar on the dark host makes the white wordmark hard to read."
+  },
+  {
+   "pair": "P27",
+   "task": "sri-3116--aniruddhaadak80",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154416-adaptive-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header is rendered in dark theme with wordmark, mono uppercase links, theme switcher and Star; the Star label wraps slightly awkwardly."
+  },
+  {
+   "pair": "P30",
+   "task": "rajharsh03--shubhamverma1811",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160814-adaptive-w3",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P30",
+   "task": "rajharsh03--shubhamverma1811",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-160757-prompt-w3",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P33",
+   "task": "dineshkumar-mb--abjt14",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154557-adaptive-w2",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile screenshots are completely blank white pages."
+  },
+  {
+   "pair": "P33",
+   "task": "dineshkumar-mb--abjt14",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-154830-prompt-w2",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P36",
+   "task": "dineshkumar-mb--ahnafnafee",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-161028-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "The navbar shown is the host's own (Dinesh Kumar M B brand, Resume button), not the donor's header."
+  },
+  {
+   "pair": "P36",
+   "task": "dineshkumar-mb--ahnafnafee",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-160846-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor-style header with links on the left and a theme toggle on the right, and a hamburger plus toggle on mobile; the host is intact, though the bar lacks side padding."
+  },
+  {
+   "pair": "P39",
+   "task": "mbronstein1--tiendat2204",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-155149-prompt-w2",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P39",
+   "task": "mbronstein1--tiendat2204",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-154900-adaptive-w2",
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "na",
+   "verdict": "broken",
+   "note": "The host page renders fine, but no navbar (no 'TTD' brand or links) is visible on either viewport."
+  },
+  {
+   "pair": "P42",
+   "task": "arif596--memoona-tech",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-161153-adaptive-w3",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P42",
+   "task": "arif596--memoona-tech",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-161116-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header (Memoona. brand, uppercase links, Hire Me button; hamburger on mobile) sits above the intact host hero."
+  },
+  {
+   "pair": "P45",
+   "task": "axelfhagen--aniruddhaadak80",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-155611-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor Folio/Motion header with filmstrip, TEMPLATE tag, mono links and Star (hamburger on mobile) sits above the intact host."
+  },
+  {
+   "pair": "P45",
+   "task": "axelfhagen--aniruddhaadak80",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-155256-adaptive-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor Folio/Motion header with the donor's full link set, theme switcher and Star (switcher and hamburger on mobile) sits above the intact host."
+  },
+  {
+   "pair": "P48",
+   "task": "axelfhagen--divijg19",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-164756-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "no",
+   "verdict": "partly",
+   "note": "The donor-style pill is missing the 'Lys' brand, overflows the right edge on both viewports, and overlaps the host's profile photo."
+  },
+  {
+   "pair": "P48",
+   "task": "axelfhagen--divijg19",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-161210-prompt-w3",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P51",
+   "task": "technical-club-flux-sati--alemoraru",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-155841-adaptive-w2",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P51",
+   "task": "technical-club-flux-sati--alemoraru",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-155942-prompt-w2",
+   "navbar_present": "unclear",
+   "donor_recognisable": "no",
+   "host_intact": "partly",
+   "mobile_ok": "unclear",
+   "verdict": "broken",
+   "note": "A large event modal covers the page; the blurred header behind it looks like the host's FLUXROBOTICS bar, and no donor pill is discernible."
+  },
+  {
+   "pair": "P54",
+   "task": "suryaaxc--tejas164321",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-165120-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header (feather icon, 'Tejas Patil', section links, theme toggle; toggle and hamburger on mobile) sits above the intact host."
+  },
+  {
+   "pair": "P54",
+   "task": "suryaaxc--tejas164321",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-165311-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Same as A: the donor header renders correctly on both viewports with the host intact."
+  },
+  {
+   "pair": "P57",
+   "task": "rakib-gazi--memoona-tech",
+   "repeat": 1,
+   "arm": "adaptive",
+   "run_id": "20261106-160235-adaptive-w2",
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  {
+   "pair": "P57",
+   "task": "rakib-gazi--memoona-tech",
+   "repeat": 1,
+   "arm": "prompt",
+   "run_id": "20261106-160149-prompt-w2",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header (Memoona. brand, uppercase links, Hire Me button; hamburger on mobile) sits above the intact host."
+  },
+  {
+   "pair": "P60",
+   "task": "rakib-gazi--alvin-dennis",
+   "repeat": 2,
+   "arm": "prompt",
+   "run_id": "20261106-165355-prompt-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor fixed bottom bar (RG logo, italic name, uppercase links; brand only on mobile) appears, with the host intact apart from the bar covering the bottom edge as in the donor."
+  },
+  {
+   "pair": "P60",
+   "task": "rakib-gazi--alvin-dennis",
+   "repeat": 2,
+   "arm": "adaptive",
+   "run_id": "20261106-165432-adaptive-w3",
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Only a barely visible 'Back to projects' link at the top; there is no donor bottom bar."
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P01",
+   "A": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "Neither site built.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P04",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Desktop and mobile render a blank white page."
+   },
+   "B": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "A renders blank and B did not build.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P07",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor 'Priyanshu.' gradient brand, active pill link and theme toggle render cleanly above intact host content on both viewports."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Donor brand and full uppercase link set present, but on desktop the brand wraps and links overflow past the bar; mobile is fine."
+   },
+   "better": "A",
+   "why": "A renders the donor navbar cleanly while B overflows on desktop.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P10",
+   "A": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor's centered rounded pill nav sits in the header with host links; host hero intact and mobile uses a compact header."
+   },
+   "better": "B",
+   "why": "Only B built, and it shows the donor pill nav with the host intact.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P13",
+   "A": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "Neither site built.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P16",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Page shows the host's own glass top navbar; the donor's fixed bottom bar with italic author name and uppercase links is absent."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "partly",
+    "mobile_ok": "partly",
+    "verdict": "broken",
+    "note": "Host navbar is replaced by a bare 'Back to projects' link; no donor navbar is visible."
+   },
+   "better": "neither",
+   "why": "Neither shows the donor navbar.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P19",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor 'Tejas Patil' feather brand, About\u2013Contact links and theme toggle render over the intact host hero; mobile shows toggle and menu icon."
+   },
+   "B": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built, and it works.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P22",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Host shows a 'Couldn't load data' error instead of its content; only a 'Back to projects' link at top, no donor navbar."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "partly",
+    "mobile_ok": "no",
+    "verdict": "partly",
+    "note": "Donor logo-plus-name structure appears but unstyled: a huge photo with 'NAHID HK' and run-together links pushes host content down."
+   },
+   "better": "B",
+   "why": "B at least shows donor structure with host content; A shows an error page.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P25",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Desktop and mobile render a blank dark page."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Host renders normally with its own 'PORTFOLIO' navbar; no donor seal/title/Blog/Work header."
+   },
+   "better": "neither",
+   "why": "A is blank and B kept the host navbar instead of the donor's.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P28",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor 'Folio/Motion TEMPLATE' wordmark, mono uppercase links, theme button and Star button render cleanly; host intact."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor wordmark, mono links incl. Experience/Motion Lab and three-swatch theme switcher present; Star button slightly misstyled (icon stacked above text)."
+   },
+   "better": "tie",
+   "why": "Both render the donor navbar over an intact host; A is cleaner, B more complete.",
+   "better_arm": "tie"
+  },
+  {
+   "pair": "P31",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Desktop and mobile render a blank grey page."
+   },
+   "B": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "A renders blank and B did not build.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P34",
+   "A": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Desktop and mobile render a blank white page."
+   },
+   "better": "neither",
+   "why": "A did not build and B renders blank.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P37",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor seal icon, site title, Blog/Work links with active dot and theme toggle render over intact host hero; name truncates neatly on mobile."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Page shows 'Unexpected Application Error! Cannot read properties of undefined (reading map)'."
+   },
+   "better": "A",
+   "why": "A works while B crashes at runtime.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P40",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Page shows 'Unexpected Application Error' (reading 'map') on both viewports."
+   },
+   "B": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "A crashes and B did not build.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P43",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor 'Tejas Patil' brand, About\u2013Contact links and theme toggle render above intact host hero (brand sits flush to the left edge)."
+   },
+   "B": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built, and it works.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P46",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Host's own 'Axel Friberg Hagen' navbar is shown; no donor Folio/Motion header."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "yes",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Donor 'Folio/Motion template', links, Dark and Star appear as an unstyled stacked text list above otherwise intact host content."
+   },
+   "better": "B",
+   "why": "B shows donor elements (unstyled) while A shows no donor navbar.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P49",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "partly",
+    "host_intact": "partly",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Host's own event modal covers the page; a blurred compact pill nav with 'FLUXROBOTICS' and three items is visible but cannot be confirmed as the donor's."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Desktop and mobile render a blank white page."
+   },
+   "better": "A",
+   "why": "B is blank; A at least renders the host with a possible donor pill nav.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P52",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "partly",
+    "host_intact": "partly",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Host event modal covers the page; behind the blur a centered pill nav with ringed active 'Home' is visible but unreadable, so the donor transfer cannot be confirmed."
+   },
+   "B": {
+    "navbar_present": "na",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P55",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor-style header with Home/Research/Blog/Portfolio/Resume links and theme menu, mobile menu icon; host intact though the white bar clashes with the dark theme."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Host's own icon pill navbar (Home/Skills/Experience...) is shown; no donor header."
+   },
+   "better": "A",
+   "why": "A shows the donor navbar; B kept the host's.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P58",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor 'Memoona.' logo, uppercase links and outlined Hire Me button render over intact host; mobile shows hamburger."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor 'Memoona.' with accent dot, active underlined HOME and filled Hire Me button render over intact host; mobile hamburger."
+   },
+   "better": "B",
+   "why": "Both work; B reproduces the donor's accent dot, active underline and Hire Me styling more faithfully.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P02",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "yes",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Donor brand 'Priyanshu .' and donor links render as unstyled stacked text, with desktop and mobile menus both visible; host salon page intact."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "partly",
+    "verdict": "broken",
+    "note": "Unstyled stacked text with host brand/links (Laritza's Hair Salon, Services...) plus icons; nothing visibly identifies the donor navbar."
+   },
+   "better": "A",
+   "why": "Both unstyled, but only A shows the donor's brand and links.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P05",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Page is completely blank white on desktop and mobile."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "A renders a blank page and B did not build.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P08",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Styled orange 'Priyanshu .' brand, uppercase links and theme toggle; collapses to toggle plus hamburger on mobile; host profile intact."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "partly",
+    "note": "Donor brand and uppercase links present but brand lacks colour and the links overflow past the navbar background on desktop; mobile fine."
+   },
+   "better": "A",
+   "why": "A is cleanly styled; B's desktop links overflow the bar.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P11",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "partly",
+    "note": "Floating pill navbar with theme icons and links matches donor shape, but the 'Lys' brand is missing and 'Home' is misaligned; host intact."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "partly",
+    "mobile_ok": "partly",
+    "verdict": "broken",
+    "note": "Pill navbar with icons only and no brand; host page damaged: desktop hero text missing, duplicated images, mobile styling lost and text overlapped."
+   },
+   "better": "A",
+   "why": "A keeps the host intact with a fuller donor pill; B breaks the host page.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P14",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Sprout logo, Twitter/GitHub/LinkedIn icons and theme toggle as in donor; host hero intact on both viewports."
+   },
+   "better": "B",
+   "why": "Only B built, and it works.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P17",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Neobrutalist bordered bar with Home/Blog buttons and theme toggle matches donor; host apple page intact."
+   },
+   "better": "B",
+   "why": "Only B built, and it is a faithful working transfer.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P20",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Feather icon + 'Tejas Patil' with all seven donor links and theme toggle; hamburger on mobile; host hero intact."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built, and it works.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P23",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "yes",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Donor 'Home'/'Blog' and theme toggle appear as unstyled plain text in the corner, without the neobrutalist container; host intact."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built; partial unstyled transfer.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P26",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Page is entirely blank dark on desktop and mobile."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Navbar shown is a 'PORTFOLIO' Home/About/Projects/Contact bar, not the donor's seal + site name + theme toggle header; host intact."
+   },
+   "better": "neither",
+   "why": "A is blank; B shows no recognisable donor navbar.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P29",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "Neither built.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P32",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "partly",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Donor 'IK.' brand, menu icon, bulleted Home/My work/Blog/More appear unstyled and overlap host content (host name on mobile); host's own bottom nav still present."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Page is entirely blank grey on desktop and mobile."
+   },
+   "better": "A",
+   "why": "A at least shows donor elements on a mostly intact page; B is blank.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P35",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Text nav links (Home, Research, Blog, Portfolio, Resume) with theme toggle, hamburger on mobile; sits flush to page edges; host intact."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Padded header with Home/Blog links and styled theme button, hamburger on mobile; host intact."
+   },
+   "better": "tie",
+   "why": "Both show a working donor-style header; differences are minor (link set, padding).",
+   "better_arm": "tie"
+  },
+  {
+   "pair": "P38",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Page shows an 'Unexpected Application Error' TypeError instead of the site."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Seal-style logo with site name, nav links and theme toggle as in donor structure; host hero intact on both viewports."
+   },
+   "better": "B",
+   "why": "A crashes; B works.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P41",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "'Memoona .' logo, uppercase links and Hire Me button, hamburger on mobile; host hero intact."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built, and it works.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P44",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Feather + 'Tejas Patil' with donor links and theme toggle, hamburger on mobile; host hero intact (rendered in dark theme)."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built, and it works.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P47",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "partly",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Donor-like pill bar but off-centre, no brand, overflows right edge and overlaps host avatar on desktop and mobile."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "partly",
+    "verdict": "broken",
+    "note": "Unstyled bulleted list with host labels (Axel, Home, Projects, Plog) and icons; no visible donor styling; host intact."
+   },
+   "better": "A",
+   "why": "A resembles the donor pill despite overflow; B is an unstyled list.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P50",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Navbar visible is the host's FLUX technical-club bar, not the donor's Home/Lab/About pill menu; host intact behind its own popup."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Page is entirely blank white."
+   },
+   "better": "neither",
+   "why": "A shows no donor navbar and B is blank.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P53",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Feather + 'Tejas Patil' with donor links and theme toggle, hamburger on mobile; host hero intact."
+   },
+   "better": "B",
+   "why": "Only B built, and it works.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P56",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Header with Home/Research/Blog/Portfolio/Resume links and theme toggle, hamburger on mobile; host intact."
+   },
+   "better": "B",
+   "why": "Only B built, and it works.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P59",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Top 'RG' navbar with links and Resume button looks like the host's own nav, not the donor's fixed bottom bar with logo and author name."
+   },
+   "B": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Only a barely visible 'Back to projects' link at top; no donor navbar visible; host content intact."
+   },
+   "better": "neither",
+   "why": "Neither shows a recognisable donor navbar.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P03",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Desktop and mobile screenshots are completely blank white pages."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "yes",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "An unstyled vertical list (hamburger, 'Hair Studio', links, 'More' trigger, 'Book Now') sits above the intact hero, with no donor 'IK.' brand and no donor styling."
+   },
+   "better": "B",
+   "why": "B renders the host and some of the navbar structure, while A is blank.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P06",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Desktop and mobile screenshots are blank white pages."
+   },
+   "better": "neither",
+   "why": "A did not build and B renders a blank page.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P09",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site reportedly built but no screenshots exist."
+   },
+   "better": "neither",
+   "why": "No screenshots for either result.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P12",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "partly",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "A fixed pill navbar with host links and an odd 'Light' box; the donor 'Lys' brand is missing, 'Home' is misaligned, and the pill overlaps the host tagline."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "partly",
+    "mobile_ok": "yes",
+    "verdict": "partly",
+    "note": "A faithful donor pill (theme-cycle icon, 'Lys', links, toggle; hamburger on mobile), but the fixed pill overlaps the host's top tagline strip on both viewports."
+   },
+   "better": "B",
+   "why": "B reproduces the donor pill faithfully, including the 'Lys' brand, while A is missing the brand and badly aligned.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P15",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "The only header element is a plain 'Back to projects' link; the donor bottom bar is absent."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "partly",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "The donor fixed bottom bar (logo, italic 'Doris John', uppercase links) appears, but its background looks transparent and on mobile it overlaps host card text."
+   },
+   "better": "B",
+   "why": "B shows the donor bottom bar, while A has no donor navbar.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P18",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "partly",
+    "note": "Donor Home/Blog links and a 'Dark mode' toggle sit in a white box, but the donor button styling is lost and the toggle drops below the links instead of sitting to the right."
+   },
+   "B": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built, and it shows the donor's links in a partly styled form.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P21",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Only a 'Back to projects' link at the top; there is no donor bottom bar with logo and italic name."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "A polished top navbar (avatar, NAHID HK, Overview/Projects/Followers) that looks like the host's own, not the donor's fixed bottom bar."
+   },
+   "better": "neither",
+   "why": "Neither shows the donor's bottom navbar.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P24",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "yes",
+    "mobile_ok": "partly",
+    "verdict": "partly",
+    "note": "Unstyled 'HomeBlog' text and a 'Light mode' button in the top-left corner; the donor links are there but the neobrutalist container and button styling are missing."
+   },
+   "better": "B",
+   "why": "Only B built, and it shows the donor links, though unstyled.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P27",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "The donor header (Folio/Motion wordmark, TEMPLATE, mono uppercase links, theme and Star buttons; hamburger on mobile) is present, though the light grey bar on the dark host makes the white wordmark hard to read."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "The donor header is rendered in dark theme with wordmark, mono uppercase links, theme switcher and Star; the Star label wraps slightly awkwardly."
+   },
+   "better": "B",
+   "why": "Both work, but B blends with the host and keeps the brand legible.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P30",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "Neither site built.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P33",
+   "A": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "no",
+    "mobile_ok": "no",
+    "verdict": "broken",
+    "note": "Desktop and mobile screenshots are completely blank white pages."
+   },
+   "B": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "neither",
+   "why": "A renders blank and B did not build.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P36",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "The navbar shown is the host's own (Dinesh Kumar M B brand, Resume button), not the donor's header."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Donor-style header with links on the left and a theme toggle on the right, and a hamburger plus toggle on mobile; the host is intact, though the bar lacks side padding."
+   },
+   "better": "B",
+   "why": "B shows the donor header, while A still shows the host's original navbar.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P39",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "no",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "na",
+    "verdict": "broken",
+    "note": "The host page renders fine, but no navbar (no 'TTD' brand or links) is visible on either viewport."
+   },
+   "better": "neither",
+   "why": "A did not build and B shows no navbar.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P42",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "The donor header (Memoona. brand, uppercase links, Hire Me button; hamburger on mobile) sits above the intact host hero."
+   },
+   "better": "B",
+   "why": "Only B built, and it shows the donor navbar cleanly.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P45",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "The donor Folio/Motion header with filmstrip, TEMPLATE tag, mono links and Star (hamburger on mobile) sits above the intact host."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "The donor Folio/Motion header with the donor's full link set, theme switcher and Star (switcher and hamburger on mobile) sits above the intact host."
+   },
+   "better": "tie",
+   "why": "Both show a clean, recognisable donor header with the host intact.",
+   "better_arm": "tie"
+  },
+  {
+   "pair": "P48",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "partly",
+    "host_intact": "partly",
+    "mobile_ok": "no",
+    "verdict": "partly",
+    "note": "The donor-style pill is missing the 'Lys' brand, overflows the right edge on both viewports, and overlaps the host's profile photo."
+   },
+   "B": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "better": "A",
+   "why": "Only A built, though its navbar is flawed.",
+   "better_arm": "adaptive"
+  },
+  {
+   "pair": "P51",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "no",
+    "host_intact": "partly",
+    "mobile_ok": "unclear",
+    "verdict": "broken",
+    "note": "A large event modal covers the page; the blurred header behind it looks like the host's FLUXROBOTICS bar, and no donor pill is discernible."
+   },
+   "better": "neither",
+   "why": "A did not build and B shows no recognisable donor navbar.",
+   "better_arm": "neither"
+  },
+  {
+   "pair": "P54",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "The donor header (feather icon, 'Tejas Patil', section links, theme toggle; toggle and hamburger on mobile) sits above the intact host."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "Same as A: the donor header renders correctly on both viewports with the host intact."
+   },
+   "better": "tie",
+   "why": "The two results are visually identical and both work.",
+   "better_arm": "tie"
+  },
+  {
+   "pair": "P57",
+   "A": {
+    "navbar_present": "unclear",
+    "donor_recognisable": "na",
+    "host_intact": "na",
+    "mobile_ok": "na",
+    "verdict": "no-build",
+    "note": "Site did not build; no screenshots."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "The donor header (Memoona. brand, uppercase links, Hire Me button; hamburger on mobile) sits above the intact host."
+   },
+   "better": "B",
+   "why": "Only B built, and it shows the donor navbar cleanly.",
+   "better_arm": "prompt"
+  },
+  {
+   "pair": "P60",
+   "A": {
+    "navbar_present": "yes",
+    "donor_recognisable": "yes",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "works",
+    "note": "The donor fixed bottom bar (RG logo, italic name, uppercase links; brand only on mobile) appears, with the host intact apart from the bar covering the bottom edge as in the donor."
+   },
+   "B": {
+    "navbar_present": "yes",
+    "donor_recognisable": "no",
+    "host_intact": "yes",
+    "mobile_ok": "yes",
+    "verdict": "broken",
+    "note": "Only a barely visible 'Back to projects' link at the top; there is no donor bottom bar."
+   },
+   "better": "A",
+   "why": "A shows the donor's bottom navbar, while B has none.",
+   "better_arm": "prompt"
+  }
+ ]
+}

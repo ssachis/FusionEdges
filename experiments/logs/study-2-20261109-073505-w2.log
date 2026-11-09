@@ -1,0 +1,106 @@
+study-2-feedback: 180 runs planned, 0 already done; worker 2 of 3 runs tasks 2, 5, ...
+
+=== study-2-feedback · task 2/30 · repeat 1/2 · P parallel agents + checker feedback · 1/180 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/IgorKowalczyk/igorkowalczyk.dev/tree/fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating IgorKowalczyk/igorkowalczyk.dev@fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517 in examples/
+    [parallel] 3 agents at once, up to 2 rounds each; the first to pass every check wins
+    [try 1] [oneshot] context: 10 files (5 donor, 5 source), 18,409 chars (~5,260 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/Icons.tsx, components/Settings.tsx, components/ui/Drawer.tsx, lib/utils.ts, lib/types.ts
+    [try 1] [oneshot] first message: 22,669 chars (~6,477 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 1] [try1] sending 23,535 chars (~10,233 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 2] [oneshot] context: 10 files (5 donor, 5 source), 18,409 chars (~5,260 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/Icons.tsx, components/Settings.tsx, components/ui/Drawer.tsx, lib/utils.ts, lib/types.ts
+    [try 2] [oneshot] first message: 22,669 chars (~6,477 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 2] [try2] sending 23,535 chars (~10,233 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 3] [oneshot] context: 10 files (5 donor, 5 source), 18,409 chars (~5,260 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/Icons.tsx, components/Settings.tsx, components/ui/Drawer.tsx, lib/utils.ts, lib/types.ts
+    [try 3] [oneshot] first message: 22,669 chars (~6,477 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 3] [try3] sending 23,535 chars (~10,233 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 1] [loop] answer was cut off; asking it to continue
+    [try 1] [try1] sending 36,709 chars (~15,960 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 2] [loop] answer was cut off; asking it to continue
+    [try 2] [try2] sending 36,383 chars (~15,819 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 3] [loop] answer was cut off; asking it to continue
+    [try 3] [try3] sending 35,269 chars (~15,334 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 1] [loop] answer was cut off; asking it to continue
+    [try 1] [try1] sending 43,630 chars (~18,970 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 2] [try2] round 1/2: failing: build
+    [try 2] [try2] sending 20,495 chars (~8,911 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 2] [try2] round 2: no <<<FILE>>> blocks in the answer
+    [try 1] [try1] round 1/2: failing: mounted, browser
+    [try 1] [try1] sending the failures and 2 screenshot(s) back
+    [try 1] [try1] sending 27,764 chars (~12,071 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 1] [try1] round 2: no <<<FILE>>> blocks in the answer
+    [try 3] [try3] round 1/2: failing: browser
+    [try 3] [try3] sending the failures and 2 screenshot(s) back
+    [try 3] [try3] sending 18,311 chars (~7,961 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 3] [try3] round 2: no <<<FILE>>> blocks in the answer
+    [parallel] keeping attempt 3 (fewest failing checks (none passed))
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px) the navbar is 218px tall: it is probably unstyled.; On phone (390px) the navbar is 218px tall: it is probably unstyled.
+    [lessons] proposed (agent alone): Port the component's look to the site's own styling system (its CSS files or its Bootstrap classes). Class nam
+    Code changes: 11 files (+511 -75 lines), see changes.diff
+    -> partial 6/7
+
+=== study-2-feedback · task 2/30 · repeat 1/2 · A agent alone · 2/180 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/IgorKowalczyk/igorkowalczyk.dev/tree/fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating IgorKowalczyk/igorkowalczyk.dev@fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517 in examples/
+    [oneshot] context: 10 files (5 donor, 5 source), 18,409 chars (~5,260 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/Icons.tsx, components/Settings.tsx, components/ui/Drawer.tsx, lib/utils.ts, lib/types.ts
+    [oneshot] first message: 22,669 chars (~6,477 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 23,535 chars (~10,233 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 36,230 chars (~15,752 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 11, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 1/2)
+    [oneshot] sending 18,701 chars (~8,131 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: no <<<FILE>>> block found in an answer of 5,376 chars. Starts: '<<<FILE src/components/ui/NavigationMenu.jsx>>>\nimport * as React from "react";\nimport * as NavigationMenuPrimitive from "@radix-ui/react-navigation-menu";\nimport { cva } from "class-variance-authorit' ... ends: 'vigationMenu.jsx` where the file abruptly ended mid-function for `NavigationMenuItem`, fixing the build error and allowing Vite to build successfully.'
+    [oneshot] attempt 2: wrote 0, deleted 0, copied 0
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 12 files (+498 -76 lines), see changes.diff
+    -> failed 5/6
+
+=== study-2-feedback · task 2/30 · repeat 1/2 · L agent + checker feedback loop · 3/180 ===
+    https://github.com/Oliver-Sampa/hair-salon-website/tree/e5980243c1a8c7e19f10e31c666030299ded935a  <-  https://github.com/IgorKowalczyk/igorkowalczyk.dev/tree/fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517  (navbar)
+    Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+    Updating IgorKowalczyk/igorkowalczyk.dev@fc924bdd7ee29f2ef78ed73b315b9a6de3d2b517 in examples/
+    [loop] one agent, up to 6 rounds; it stops at the first round that passes every check
+    [oneshot] context: 10 files (5 donor, 5 source), 18,409 chars (~5,260 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: components/ui/Icons.tsx, components/Settings.tsx, components/ui/Drawer.tsx, lib/utils.ts, lib/types.ts
+    [oneshot] first message: 22,669 chars (~6,477 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [loop] sending 23,535 chars (~10,233 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] answer was cut off; asking it to continue
+    [loop] sending 36,794 chars (~15,997 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 1/6: failing: mounted, browser
+    [loop] sending the failures and 2 screenshot(s) back
+    [loop] sending 30,849 chars (~13,413 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 2/6: failing: browser
+    [loop] sending the failures and 2 screenshot(s) back
+    [loop] sending 18,488 chars (~8,038 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 3: no <<<FILE>>> blocks in the answer
+    [loop] sending 2,709 chars (~1,178 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 4/6: failing: browser
+    [loop] sending the failures and 2 screenshot(s) back
+    [loop] sending 18,419 chars (~8,008 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 5/6: failing: browser
+    [loop] sending the failures and 2 screenshot(s) back
+    [loop] sending 18,519 chars (~8,052 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 6: no <<<FILE>>> blocks in the answer
+    Installing dependencies and building the output (first time can take a few minutes)...
+    [browser] final check: On desktop (1280px) the navbar is 180px tall: it is probably unstyled.; On phone (390px) the navbar is 205px tall: it is probably unstyled.
+    [lessons] proposed (agent alone): Port the component's look to the site's own styling system (its CSS files or its Bootstrap classes). Class nam
+    Code changes: 12 files (+749 -74 lines), see changes.diff
+    -> partial 6/7
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/__main__.py", line 165, in <module>
+    sys.exit(main())
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/__main__.py", line 134, in main
+    rows = experiment.run_experiment(spec, conditions=a.conditions.split(",") if a.conditions else None,
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/experiment.py", line 49, in run_experiment
+    return _run(spec, log, conditions, repeats, seed, build)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/experiment.py", line 186, in _run
+    c = _c.get(cid) or _c.record(recs[base]["id"], recs[treated]["id"], experiment=name + tag)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/compare.py", line 191, in record
+    raise ValueError("compare an agent-alone run with a report run")
+ValueError: compare an agent-alone run with a report run

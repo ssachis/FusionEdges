@@ -1,0 +1,17 @@
+Updating Oliver-Sampa/hair-salon-website@e5980243c1a8c7e19f10e31c666030299ded935a in examples/
+Updating Coderx85/Portfolio@bcfdb60c17e66b945f4bc5abdbaef5c91047ed80 in examples/
+[loop] one agent, up to 3 rounds; it stops at the first round that passes every check
+[oneshot] context: 12 files (7 donor, 5 source), 13,185 chars (~3,767 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS)
+[oneshot] first message: 17,542 chars (~5,012 tokens). If a provider answers 413, its limit is below this plus the answer size.
+[loop] sending 18,408 chars (~8,003 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+[loop] round 1/3: PASSES every check
+Installing dependencies and building the output (first time can take a few minutes)...
+[browser] final check: works at desktop and phone width
+Code changes: 8 files (+292 -72 lines), see changes.diff
+
+================ SMOKE RESULT ================
+rounds: [(1, 'PASS')]
+final checks: passed 7/7 | AI requests: 1 | tokens: 8691
+AI error: none
+SMOKE OK: the loop ran end to end.
+run folder: /Users/sachisingh/Desktop/fusionedges-5/output/20261109-073257-prompt

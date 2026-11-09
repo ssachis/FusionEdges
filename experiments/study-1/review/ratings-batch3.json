@@ -1,0 +1,422 @@
+[
+ {
+  "pair": "P03",
+  "A": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile screenshots are completely blank white pages."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "An unstyled vertical list (hamburger, 'Hair Studio', links, 'More' trigger, 'Book Now') sits above the intact hero, with no donor 'IK.' brand and no donor styling."
+  },
+  "better": "B",
+  "why": "B renders the host and some of the navbar structure, while A is blank."
+ },
+ {
+  "pair": "P06",
+  "A": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile screenshots are blank white pages."
+  },
+  "better": "neither",
+  "why": "A did not build and B renders a blank page."
+ },
+ {
+  "pair": "P09",
+  "A": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site reportedly built but no screenshots exist."
+  },
+  "better": "neither",
+  "why": "No screenshots for either result."
+ },
+ {
+  "pair": "P12",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "A fixed pill navbar with host links and an odd 'Light' box; the donor 'Lys' brand is missing, 'Home' is misaligned, and the pill overlaps the host tagline."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "A faithful donor pill (theme-cycle icon, 'Lys', links, toggle; hamburger on mobile), but the fixed pill overlaps the host's top tagline strip on both viewports."
+  },
+  "better": "B",
+  "why": "B reproduces the donor pill faithfully, including the 'Lys' brand, while A is missing the brand and badly aligned."
+ },
+ {
+  "pair": "P15",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "The only header element is a plain 'Back to projects' link; the donor bottom bar is absent."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "The donor fixed bottom bar (logo, italic 'Doris John', uppercase links) appears, but its background looks transparent and on mobile it overlaps host card text."
+  },
+  "better": "B",
+  "why": "B shows the donor bottom bar, while A has no donor navbar."
+ },
+ {
+  "pair": "P18",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor Home/Blog links and a 'Dark mode' toggle sit in a white box, but the donor button styling is lost and the toggle drops below the links instead of sitting to the right."
+  },
+  "B": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "better": "A",
+  "why": "Only A built, and it shows the donor's links in a partly styled form."
+ },
+ {
+  "pair": "P21",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Only a 'Back to projects' link at the top; there is no donor bottom bar with logo and italic name."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "A polished top navbar (avatar, NAHID HK, Overview/Projects/Followers) that looks like the host's own, not the donor's fixed bottom bar."
+  },
+  "better": "neither",
+  "why": "Neither shows the donor's bottom navbar."
+ },
+ {
+  "pair": "P24",
+  "A": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Unstyled 'HomeBlog' text and a 'Light mode' button in the top-left corner; the donor links are there but the neobrutalist container and button styling are missing."
+  },
+  "better": "B",
+  "why": "Only B built, and it shows the donor links, though unstyled."
+ },
+ {
+  "pair": "P27",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header (Folio/Motion wordmark, TEMPLATE, mono uppercase links, theme and Star buttons; hamburger on mobile) is present, though the light grey bar on the dark host makes the white wordmark hard to read."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header is rendered in dark theme with wordmark, mono uppercase links, theme switcher and Star; the Star label wraps slightly awkwardly."
+  },
+  "better": "B",
+  "why": "Both work, but B blends with the host and keeps the brand legible."
+ },
+ {
+  "pair": "P30",
+  "A": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "better": "neither",
+  "why": "Neither site built."
+ },
+ {
+  "pair": "P33",
+  "A": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Desktop and mobile screenshots are completely blank white pages."
+  },
+  "B": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "better": "neither",
+  "why": "A renders blank and B did not build."
+ },
+ {
+  "pair": "P36",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "The navbar shown is the host's own (Dinesh Kumar M B brand, Resume button), not the donor's header."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor-style header with links on the left and a theme toggle on the right, and a hamburger plus toggle on mobile; the host is intact, though the bar lacks side padding."
+  },
+  "better": "B",
+  "why": "B shows the donor header, while A still shows the host's original navbar."
+ },
+ {
+  "pair": "P39",
+  "A": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "na",
+   "verdict": "broken",
+   "note": "The host page renders fine, but no navbar (no 'TTD' brand or links) is visible on either viewport."
+  },
+  "better": "neither",
+  "why": "A did not build and B shows no navbar."
+ },
+ {
+  "pair": "P42",
+  "A": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header (Memoona. brand, uppercase links, Hire Me button; hamburger on mobile) sits above the intact host hero."
+  },
+  "better": "B",
+  "why": "Only B built, and it shows the donor navbar cleanly."
+ },
+ {
+  "pair": "P45",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor Folio/Motion header with filmstrip, TEMPLATE tag, mono links and Star (hamburger on mobile) sits above the intact host."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor Folio/Motion header with the donor's full link set, theme switcher and Star (switcher and hamburger on mobile) sits above the intact host."
+  },
+  "better": "tie",
+  "why": "Both show a clean, recognisable donor header with the host intact."
+ },
+ {
+  "pair": "P48",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "no",
+   "verdict": "partly",
+   "note": "The donor-style pill is missing the 'Lys' brand, overflows the right edge on both viewports, and overlaps the host's profile photo."
+  },
+  "B": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "better": "A",
+  "why": "Only A built, though its navbar is flawed."
+ },
+ {
+  "pair": "P51",
+  "A": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "no",
+   "host_intact": "partly",
+   "mobile_ok": "unclear",
+   "verdict": "broken",
+   "note": "A large event modal covers the page; the blurred header behind it looks like the host's FLUXROBOTICS bar, and no donor pill is discernible."
+  },
+  "better": "neither",
+  "why": "A did not build and B shows no recognisable donor navbar."
+ },
+ {
+  "pair": "P54",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header (feather icon, 'Tejas Patil', section links, theme toggle; toggle and hamburger on mobile) sits above the intact host."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Same as A: the donor header renders correctly on both viewports with the host intact."
+  },
+  "better": "tie",
+  "why": "The two results are visually identical and both work."
+ },
+ {
+  "pair": "P57",
+  "A": {
+   "navbar_present": "unclear",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor header (Memoona. brand, uppercase links, Hire Me button; hamburger on mobile) sits above the intact host."
+  },
+  "better": "B",
+  "why": "Only B built, and it shows the donor navbar cleanly."
+ },
+ {
+  "pair": "P60",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "The donor fixed bottom bar (RG logo, italic name, uppercase links; brand only on mobile) appears, with the host intact apart from the bar covering the bottom edge as in the donor."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Only a barely visible 'Back to projects' link at the top; there is no donor bottom bar."
+  },
+  "better": "A",
+  "why": "A shows the donor's bottom navbar, while B has none."
+ }
+]

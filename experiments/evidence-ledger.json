@@ -82,6 +82,33 @@
    "status": "study",
    "title": "Study 1: navbar, Next.js donor into a React site",
    "what": "Frozen pipeline (port v4 + adaptive), ~30 fresh tasks, agent alone vs FusionEdges, 2 runs each, gemini-3.5-flash-lite, blind review of a sample. See experiments/STUDY-1-PLAN.md."
+  },
+  {
+   "id": "study-2-aborted",
+   "match": {
+    "experiment_prefix": "study-2-feedback"
+   },
+   "status": "development",
+   "title": "Study 2 first launch (9 Nov), crashed after 9 runs",
+   "what": "Runner bug (comparison table rejected the new arms) stopped all 3 workers after their first task. Not evidence; Study 2 was re-frozen as study-2-loop."
+  },
+  {
+   "id": "study-2-three-arm",
+   "match": {
+    "experiment_prefix": "study-2-loop"
+   },
+   "status": "development",
+   "title": "Study 2 three-arm launch (9 Nov), stopped after 62 runs",
+   "what": "Included a same-pair 'parallel agents' arm that was not the intended design; stopped and re-frozen as study-2-one-agent. Not evidence."
+  },
+  {
+   "id": "study-2",
+   "match": {
+    "experiment_prefix": "study-2-final"
+   },
+   "status": "study",
+   "title": "Study 2: one agent per pair with the checker feedback loop, same 30 navbar tasks",
+   "what": "Frozen pipeline, Study 1's 30 pinned tasks, agent alone vs one agent + checker feedback loop (up to 6 rounds), 2 runs each, gemini-3.5-flash-lite. See experiments/STUDY-2-PLAN.md."
   }
  ]
 }

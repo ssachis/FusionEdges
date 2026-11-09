@@ -283,3 +283,30 @@ python3 -m fusionedges.pilot experiments/adaptive-pilot-v1.json --review-packet 
 
 Share only its `reviewer` directory with reviewers; keep `PRIVATE-arm-key.json` separate. Naming hides arm
 labels, but implementation style may still reveal a guess. Record reviewer guesses and disagreements.
+
+## The FusionEdges checker for any coding agent (MCP)
+
+FusionEdges' checker is also an MCP server, so Claude Code, Cursor, Copilot or any MCP client can grade its own
+component integration: no AI call and no network, the same deterministic verdict the studies use.
+
+1. `snapshot_host(project_path, component)`: call **before** editing. It copies the host's source and records how its
+   built site renders at 1280px and 390px.
+2. `check_integration(project_path, component, donor_path?, contract?)`: call **after each change**. It builds, opens the
+   site in a real browser, compares with the snapshot and returns PASS or every failing check with how to fix it,
+   plus screenshots.
+
+Claude Code: `claude mcp add fusionedges -e PYTHONPATH=/path/to/fusionedges-5 -- python3 -m fusionedges mcp`.
+Cursor / others (`.cursor/mcp.json` or the client's equivalent):
+
+```json
+{ "mcpServers": { "fusionedges": { "command": "python3", "args": ["-m", "fusionedges", "mcp"],
+                                   "env": { "PYTHONPATH": "/path/to/fusionedges-5" } } } }
+```
+
+Needs Node/npm for builds and `pip install playwright && python -m playwright install chromium` for the browser checks.
+
+### Feedback loop and parallel agents
+
+`python3 -m fusionedges run --source HOST --donor DONOR --component navbar --loop` repairs until every check passes
+(`FUSIONEDGES_LOOP_ROUNDS`, default 6). `--parallel` runs `FUSIONEDGES_PARALLEL` agents at once (default 3, each up to
+`FUSIONEDGES_PARALLEL_ROUNDS`, default 2); the first to pass wins. See `experiments/STUDY-2-PLAN.md`.

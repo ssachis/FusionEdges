@@ -1,0 +1,23 @@
+{
+ "pair": "P42",
+ "donor_navbar_file": "components/Header.tsx",
+ "host_texts_that_must_survive": [
+  "About me",
+  "Hello, I'm Arif!"
+ ],
+ "results": {
+  "A": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": [
+    "B-desktop.jpg",
+    "B-mobile.jpg",
+    "B-desktop-component.jpg",
+    "B-mobile-component.jpg"
+   ]
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{"event": "started", "cell": "r1|t3|loop", "run_id": "20261109-084210-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t3|loop", "run_id": "20261109-084210-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 73831, "seconds": 52.9, "status": "done"}
+{"event": "started", "cell": "r1|t3|prompt", "run_id": "20261109-084304-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t3|prompt", "run_id": "20261109-084304-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 14680, "seconds": 111.6, "status": "done"}
+{"event": "started", "cell": "r1|t6|loop", "run_id": "20261109-084457-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t6|loop", "run_id": "20261109-084457-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 41694, "seconds": 70.0, "status": "done"}
+{"event": "started", "cell": "r1|t6|prompt", "run_id": "20261109-084608-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t6|prompt", "run_id": "20261109-084608-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 16067, "seconds": 51.6, "status": "done"}
+{"event": "started", "cell": "r1|t9|loop", "run_id": "20261109-084700-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t9|loop", "run_id": "20261109-084700-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 11364, "seconds": 48.3, "status": "done"}
+{"event": "started", "cell": "r1|t9|prompt", "run_id": "20261109-084750-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t9|prompt", "run_id": "20261109-084750-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 6689, "seconds": 44.5, "status": "done"}
+{"event": "started", "cell": "r1|t12|loop", "run_id": "20261109-084835-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t12|loop", "run_id": "20261109-084835-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 74036, "seconds": 138.5, "status": "done"}
+{"event": "started", "cell": "r1|t12|prompt", "run_id": "20261109-085054-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t12|prompt", "run_id": "20261109-085054-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 68117, "seconds": 99.5, "status": "done"}
+{"event": "started", "cell": "r1|t15|loop", "run_id": "20261109-085235-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t15|loop", "run_id": "20261109-085235-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 31416, "seconds": 72.1, "status": "done"}
+{"event": "started", "cell": "r1|t15|prompt", "run_id": "20261109-085348-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t15|prompt", "run_id": "20261109-085348-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 21416, "seconds": 48.7, "status": "done"}
+{"event": "started", "cell": "r1|t18|loop", "run_id": "20261109-085438-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t18|loop", "run_id": "20261109-085438-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 15884, "seconds": 63.8, "status": "done"}
+{"event": "started", "cell": "r1|t18|prompt", "run_id": "20261109-085543-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t18|prompt", "run_id": "20261109-085543-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 8262, "seconds": 58.0, "status": "done"}
+{"event": "started", "cell": "r1|t21|prompt", "run_id": "20261109-085642-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t21|prompt", "run_id": "20261109-085642-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 10101, "seconds": 41.7, "status": "done"}
+{"event": "started", "cell": "r1|t21|loop", "run_id": "20261109-085724-loop-w3", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t21|loop", "run_id": "20261109-085724-loop-w3", "condition": "loop", "quota_retry": false, "tokens": 40943, "seconds": 90.6, "status": "done"}
+{"event": "started", "cell": "r1|t24|prompt", "run_id": "20261109-085856-prompt-w3", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t24|prompt", "run_id": "20261109-085856-prompt-w3", "condition": "prompt", "quota_retry": false, "tokens": 12757, "seconds": 148.8, "status": "done"}
+{"event": "started", "cell": "r1|t24|loop", "run_id": "20261109-090126-loop-w3", "condition": "loop"}

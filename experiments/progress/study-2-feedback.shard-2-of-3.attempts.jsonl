@@ -1,0 +1,6 @@
+{"event": "started", "cell": "r1|t2|parallel", "run_id": "20261109-073511-parallel-w2", "condition": "parallel"}
+{"event": "recorded", "cell": "r1|t2|parallel", "run_id": "20261109-073511-parallel-w2", "condition": "parallel", "quota_retry": false, "tokens": 116028, "seconds": 61.6, "status": "done"}
+{"event": "started", "cell": "r1|t2|prompt", "run_id": "20261109-073613-prompt-w2", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t2|prompt", "run_id": "20261109-073613-prompt-w2", "condition": "prompt", "quota_retry": false, "tokens": 32008, "seconds": 24.7, "status": "done"}
+{"event": "started", "cell": "r1|t2|loop", "run_id": "20261109-073639-loop-w2", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t2|loop", "run_id": "20261109-073639-loop-w2", "condition": "loop", "quota_retry": false, "tokens": 69779, "seconds": 109.6, "status": "done"}

@@ -1,0 +1,24 @@
+{
+ "pair": "P25",
+ "donor_navbar_file": "components/site-header.tsx",
+ "host_texts_that_must_survive": [
+  "Professional Experience",
+  "Skills"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg"
+   ]
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": [
+    "B-desktop.jpg",
+    "B-mobile.jpg"
+   ]
+  }
+ }
+}

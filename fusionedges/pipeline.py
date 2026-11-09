@@ -366,6 +366,18 @@ def run(params: dict, log=print, stage=lambda *a: None, run_id: str | None = Non
                 agent = port.no_ai(port_rec)
             elif port_rec is not None:
                 agent = port.finish_with_ai(prompt, port_rec, project, component, can_build, log, after_build=after_build, report=report)
+            elif opts["edit"] in ("loop", "parallel") and component:
+                from . import checker, loop as feedback_loop
+
+                def loop_verify(out, shots):
+                    return checker.verify(out, source.path, component, sc["source"]["framework"], donor=donor.path,
+                                          facts=sc["facts"], base=base, contract=params.get("acceptance"),
+                                          constraints=params.get("constraints"), shots=shots,
+                                          use_browser=use_browser, can_build=can_build)
+                agent = feedback_loop.run_for_pipeline(opts["edit"], prompt, source.path, donor.path, project, sc, log,
+                                                       loop_verify, component, rec["started_from"],
+                                                       rag.context_budget_chars())
+                rec["feedback_loop"] = {k: agent.get(k) for k in ("loop", "parallel") if agent.get(k)}
             elif opts["edit"] == "agent":
                 agent = run_edit_agent(prompt, source.path, donor.path, project, sc, can_build, log, report=report)
             else:

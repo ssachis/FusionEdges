@@ -1,0 +1,99 @@
+study-2-feedback: 180 runs planned, 0 already done; worker 3 of 3 runs tasks 3, 6, ...
+
+=== study-2-feedback · task 3/30 · repeat 1/2 · L agent + checker feedback loop · 1/180 ===
+    https://github.com/xshshahab/portfolio/tree/89298c18dd2fd44920c8e28102d835f61bc7a0f0  <-  https://github.com/tiendat2204/tien-dat-portfolio/tree/c2d5c0f83c31795d9723c34a9a1714d08beaac4d  (navbar)
+    Updating xshshahab/portfolio@89298c18dd2fd44920c8e28102d835f61bc7a0f0 in examples/
+    Updating tiendat2204/tien-dat-portfolio@c2d5c0f83c31795d9723c34a9a1714d08beaac4d in examples/
+    [loop] one agent, up to 6 rounds; it stops at the first round that passes every check
+    [oneshot] context: 3 files (3 donor, 0 source), 6,591 chars (~1,883 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/index.css, src/components/ui/sheet.tsx, src/components/ui/button.tsx, src/lib/utils.ts, src/components/ui/collapsible.tsx, src/components/SectionHeader.jsx, src/App.jsx, src/main.jsx, vite.config.js, package.json
+    [oneshot] first message: 25,841 chars (~7,383 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [loop] sending 26,707 chars (~11,612 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] answer was cut off; asking it to continue
+    [loop] sending 41,785 chars (~18,167 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 1/6: failing: build
+    [loop] sending 18,809 chars (~8,178 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] answer was cut off; asking it to continue
+    [loop] sending 34,516 chars (~15,007 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 2/6: failing: build
+    [loop] sending 18,870 chars (~8,204 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 3/6: failing: build
+    [loop] sending 13,800 chars (~6,000 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 4: no <<<FILE>>> blocks in the answer
+    [loop] sending 3,749 chars (~1,630 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 5/6: failing: deps, build
+    [loop] sending 9,372 chars (~4,075 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [loop] round 6/6: failing: build
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 5 files (+145 -40 lines), see changes.diff
+    -> failed 7/8
+
+=== study-2-feedback · task 3/30 · repeat 1/2 · P parallel agents + checker feedback · 2/180 ===
+    https://github.com/xshshahab/portfolio/tree/89298c18dd2fd44920c8e28102d835f61bc7a0f0  <-  https://github.com/tiendat2204/tien-dat-portfolio/tree/c2d5c0f83c31795d9723c34a9a1714d08beaac4d  (navbar)
+    Updating xshshahab/portfolio@89298c18dd2fd44920c8e28102d835f61bc7a0f0 in examples/
+    Updating tiendat2204/tien-dat-portfolio@c2d5c0f83c31795d9723c34a9a1714d08beaac4d in examples/
+    [parallel] 3 agents at once, up to 2 rounds each; the first to pass every check wins
+    [try 1] [oneshot] context: 3 files (3 donor, 0 source), 6,591 chars (~1,883 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/index.css, src/components/ui/sheet.tsx, src/components/ui/button.tsx, src/lib/utils.ts, src/components/ui/collapsible.tsx, src/components/SectionHeader.jsx, src/App.jsx, src/main.jsx, vite.config.js, package.json
+    [try 1] [oneshot] first message: 25,841 chars (~7,383 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 1] [try1] sending 26,707 chars (~11,612 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 2] [oneshot] context: 3 files (3 donor, 0 source), 6,591 chars (~1,883 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/index.css, src/components/ui/sheet.tsx, src/components/ui/button.tsx, src/lib/utils.ts, src/components/ui/collapsible.tsx, src/components/SectionHeader.jsx, src/App.jsx, src/main.jsx, vite.config.js, package.json
+    [try 2] [oneshot] first message: 25,841 chars (~7,383 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 2] [try2] sending 26,707 chars (~11,612 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 3] [oneshot] context: 3 files (3 donor, 0 source), 6,591 chars (~1,883 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/index.css, src/components/ui/sheet.tsx, src/components/ui/button.tsx, src/lib/utils.ts, src/components/ui/collapsible.tsx, src/components/SectionHeader.jsx, src/App.jsx, src/main.jsx, vite.config.js, package.json
+    [try 3] [oneshot] first message: 25,841 chars (~7,383 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [try 3] [try3] sending 26,707 chars (~11,612 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 1] [loop] answer was cut off; asking it to continue
+    [try 1] [try1] sending 41,322 chars (~17,966 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 2] [try2] round 1: no <<<FILE>>> blocks in the answer
+    [try 2] [try2] sending 26,816 chars (~11,659 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 3] [try3] round 1/2: failing: deps, build
+    [try 3] [try3] sending 15,430 chars (~6,709 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 1] [try1] round 1/2: failing: build
+    [try 1] [try1] sending 18,799 chars (~8,173 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 3] [try3] round 2/2: failing: build
+    [try 1] [loop] answer was cut off; asking it to continue
+    [try 1] [try1] sending 33,762 chars (~14,679 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [try 2] [try2] round 2: no <<<FILE>>> blocks in the answer
+    [try 1] [try1] round 2/2: failing: build
+    [parallel] keeping attempt 1 (fewest failing checks (none passed))
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 5 files (+573 -31 lines), see changes.diff
+    -> failed 6/7
+
+=== study-2-feedback · task 3/30 · repeat 1/2 · A agent alone · 3/180 ===
+    https://github.com/xshshahab/portfolio/tree/89298c18dd2fd44920c8e28102d835f61bc7a0f0  <-  https://github.com/tiendat2204/tien-dat-portfolio/tree/c2d5c0f83c31795d9723c34a9a1714d08beaac4d  (navbar)
+    Updating xshshahab/portfolio@89298c18dd2fd44920c8e28102d835f61bc7a0f0 in examples/
+    Updating tiendat2204/tien-dat-portfolio@c2d5c0f83c31795d9723c34a9a1714d08beaac4d in examples/
+    [oneshot] context: 3 files (3 donor, 0 source), 6,591 chars (~1,883 tokens) from the navbar and what it imports; budget 20,000 chars (from FUSIONEDGES_CONTEXT_CHARS); left out for size: src/index.css, src/components/ui/sheet.tsx, src/components/ui/button.tsx, src/lib/utils.ts, src/components/ui/collapsible.tsx, src/components/SectionHeader.jsx, src/App.jsx, src/main.jsx, vite.config.js, package.json
+    [oneshot] first message: 25,841 chars (~7,383 tokens). If a provider answers 413, its limit is below this plus the answer size.
+    [oneshot] sending 26,707 chars (~11,612 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 41,202 chars (~17,914 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] answer was cut off; asking it to continue
+    [oneshot] sending 56,567 chars (~24,594 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 1: wrote 5, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 1/2)
+    [oneshot] sending 12,317 chars (~5,355 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 2: wrote 4, deleted 0, copied 0
+    [oneshot] build failed; sending the errors back (repair 2/2)
+    [oneshot] sending 13,006 chars (~5,655 tokens, estimated at 2.3 chars per token) to gemini, answer cap 4,096 tokens
+    [oneshot] attempt 3: wrote 2, deleted 0, copied 0
+    [oneshot] build still failing; out of repair attempts
+    Installing dependencies and building the output (first time can take a few minutes)...
+    Code changes: 7 files (+201 -99 lines), see changes.diff
+    -> failed 6/7
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/__main__.py", line 165, in <module>
+    sys.exit(main())
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/__main__.py", line 134, in main
+    rows = experiment.run_experiment(spec, conditions=a.conditions.split(",") if a.conditions else None,
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/experiment.py", line 49, in run_experiment
+    return _run(spec, log, conditions, repeats, seed, build)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/experiment.py", line 186, in _run
+    c = _c.get(cid) or _c.record(recs[base]["id"], recs[treated]["id"], experiment=name + tag)
+  File "/Users/sachisingh/Desktop/fusionedges-5/fusionedges/compare.py", line 191, in record
+    raise ValueError("compare an agent-alone run with a report run")
+ValueError: compare an agent-alone run with a report run

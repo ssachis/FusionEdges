@@ -1,0 +1,21 @@
+{
+ "pair": "P48",
+ "donor_navbar_file": "src/components/layout/Navbar.tsx",
+ "host_texts_that_must_survive": [
+  "Hey, I\u2019m Axel!",
+  "Projects"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg"
+   ]
+  },
+  "B": {
+   "site_built": false,
+   "screenshots": []
+  }
+ }
+}
