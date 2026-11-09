@@ -1,0 +1,1034 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Study 2 human spot-check</title>
+<style>
+body{font-family:-apple-system,Helvetica,Arial,sans-serif;max-width:1180px;margin:24px auto;padding:0 16px;color:#1f2937}
+h1{font-size:22px} h2{font-size:17px;margin:0 0 8px} h3{font-size:15px;margin:4px 0 8px}
+.lead{color:#6b7280;line-height:1.5} .pair{border:1px solid #e5e7eb;border-radius:10px;padding:16px;margin:20px 0}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:16px} .side{background:#f9fafb;border-radius:8px;padding:12px}
+.shots{display:flex;flex-wrap:wrap;gap:8px} figure{margin:0} figure img{max-width:100%;max-height:340px;border:1px solid #d1d5db;cursor:zoom-in}
+figcaption{font-size:11px;color:#6b7280} .field{margin:6px 0;font-size:13px} .field span{display:inline-block;min-width:200px;font-weight:600}
+.field label{margin-right:10px} .note{width:100%;margin-top:6px;padding:6px;font-size:13px;box-sizing:border-box}
+pre{max-height:260px;overflow:auto;background:#111827;color:#e5e7eb;padding:10px;font-size:11px;border-radius:6px}
+.donor{background:#eff6ff;border-radius:8px;padding:12px;margin:8px 0}
+.err{color:#b91c1c;font-size:13px;min-height:1em} .muted{color:#6b7280}
+button{font-size:15px;padding:10px 18px;border-radius:8px;border:0;background:#1d4ed8;color:#fff;cursor:pointer}
+img.big{max-height:none;position:relative;z-index:2}
+</style></head><body>
+<h1>Study 2 human spot-check</h1>
+<p class="lead">10 blinded pairs. For each, the same navbar transfer was attempted twice; A and B are randomly labelled. Read the donor source,
+compare both results with the donor's rendered navbar (blue box) at desktop and phone width, and rate each. Click a screenshot to enlarge it. Your answers are kept in this browser while
+you work; when done, press <b>Save ratings</b> and move the downloaded <code>human-ratings.json</code> into this folder
+(<code>experiments/study-2/review/human/</code>). Don't open <code>selection-key.json</code> or the AI ratings before you finish.</p>
+<section class="pair" id="P15"><h2>1 of 10 &middot; P15</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Creative solutions.Reliable support.&rdquo;, &ldquo;About Me&rdquo;</p>
+<p class="muted"><b>Donor navbar:</b> not rendered (run render_donors.py, then make_page.py again); judge from the source below.</p>
+<details><summary>Donor navbar source (src/components/navbar.tsx)</summary><pre>import Image from &quot;next/image&quot;;
+import Link from &quot;next/link&quot;;
+import { SlideInBottom } from &quot;@/components/animations&quot;;
+import { getSiteSettings } from &quot;@/sanity/lib/queries&quot;;
+
+export default async function Navbar() {
+  const siteSettings = await getSiteSettings();
+  return (
+    &lt;nav className=&quot;fixed bottom-0 left-0 right-0 z-50 bg-background border-t border-primary&quot;&gt;
+      &lt;SlideInBottom duration={0.5}&gt;
+        &lt;div className=&quot;mx-auto px-6 py-4 flex items-center justify-center md:justify-between&quot;&gt;
+          &lt;Link href=&quot;/&quot; className=&quot;flex items-center gap-2 shrink-0&quot;&gt;
+            &lt;Image
+              className=&quot;rounded-sm&quot;
+              src={siteSettings.siteLogo}
+              width={35}
+              height={35}
+              alt={siteSettings.author}
+            /&gt;
+            &lt;span className=&quot;font-nougat text-2xl md:text-3xl italic tracking-wide text-primary md:text-muted-foreground hover:text-primary transition-colors duration-200&quot;&gt;
+              {siteSettings.author}
+            &lt;/span&gt;
+          &lt;/Link&gt;
+          &lt;div className=&quot;hidden md:flex items-center gap-8&quot;&gt;
+            {siteSettings.menuItems.map((link) =&gt; (
+              &lt;Link
+                key={link.label}
+                href={link.href}
+                className=&quot;text-muted-foreground hover:text-primary uppercase text-md tracking-[0.2em] transition-colors duration-200&quot;
+              &gt;
+                {link.label}
+              &lt;/Link&gt;
+            ))}
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/SlideInBottom&gt;
+    &lt;/nav&gt;
+  );
+}
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P15/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P15/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P15-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P15-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P15-A-navbar_present" value="no"> no</label><label><input type="radio" name="P15-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P15-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P15-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P15-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P15-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P15-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P15-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P15-A-host_intact" value="no"> no</label><label><input type="radio" name="P15-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P15-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P15-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P15-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P15-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P15-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P15-A-verdict" value="works"> works</label><label><input type="radio" name="P15-A-verdict" value="partly"> partly</label><label><input type="radio" name="P15-A-verdict" value="broken"> broken</label><label><input type="radio" name="P15-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P15-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P15/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P15/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P15-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P15-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P15-B-navbar_present" value="no"> no</label><label><input type="radio" name="P15-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P15-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P15-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P15-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P15-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P15-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P15-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P15-B-host_intact" value="no"> no</label><label><input type="radio" name="P15-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P15-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P15-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P15-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P15-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P15-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P15-B-verdict" value="works"> works</label><label><input type="radio" name="P15-B-verdict" value="partly"> partly</label><label><input type="radio" name="P15-B-verdict" value="broken"> broken</label><label><input type="radio" name="P15-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P15-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P15-better" value="A"> A</label><label><input type="radio" name="P15-better" value="B"> B</label><label><input type="radio" name="P15-better" value="tie"> tie</label><label><input type="radio" name="P15-better" value="neither"> neither</label></div>
+<input class="note" name="P15-why" placeholder="Why (one line)">
+<p class="err" id="err-P15"></p></section><section class="pair" id="P18"><h2>2 of 10 &middot; P18</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Wer ist ApfelFreude?&rdquo;, &ldquo;Unsere Versprechen&rdquo;</p>
+<p class="muted"><b>Donor navbar:</b> not rendered (run render_donors.py, then make_page.py again); judge from the source below.</p>
+<details><summary>Donor navbar source (app/(site)/header.tsx)</summary><pre>&quot;use client&quot;;
+
+import { Button, buttonVariants } from &quot;@/_components/button&quot;;
+import { useTheme } from &quot;next-themes&quot;;
+import Link from &quot;next/link&quot;;
+import { Suspense, use } from &quot;react&quot;;
+import { browser } from &quot;react-dom&quot;;
+import { FaCircle, FaMoon, FaSun } from &quot;react-icons/fa6&quot;;
+
+const Header = () =&gt; {
+  return (
+    &lt;header className=&quot;mx-auto w-full max-w-4xl p-3 sm:p-4&quot;&gt;
+      &lt;div className=&quot;flex flex-row items-center justify-between neobrutalism-container p-3 sm:p-4&quot;&gt;
+        &lt;nav className=&quot;flex flex-row items-center gap-4 text-base font-semibold sm:text-lg&quot;&gt;
+          &lt;Link href=&quot;/&quot; className={buttonVariants()}&gt;
+            Home
+          &lt;/Link&gt;
+
+          &lt;Link href=&quot;/blog&quot; className={buttonVariants()}&gt;
+            Blog
+          &lt;/Link&gt;
+        &lt;/nav&gt;
+
+        &lt;Suspense
+          fallback={
+            &lt;Button size=&quot;icon&quot; className=&quot;invisible&quot; disabled&gt;
+              &lt;FaCircle /&gt;
+
+              &lt;span className=&quot;sr-only&quot;&gt;Theme toggle&lt;/span&gt;
+            &lt;/Button&gt;
+          }
+        &gt;
+          &lt;ThemeToggle /&gt;
+        &lt;/Suspense&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+  );
+};
+
+export default Header;
+
+const ThemeToggle = () =&gt; {
+  use(browser());
+
+  const { resolvedTheme, setTheme } = useTheme();
+
+  const themeToggle = () =&gt; {
+    setTheme(resolvedTheme === &quot;dark&quot; ? &quot;light&quot; : &quot;dark&quot;);
+  };
+
+  return (
+    &lt;Button size=&quot;icon&quot; onClick={themeToggle}&gt;
+      {resolvedTheme === &quot;light&quot; ? &lt;FaMoon /&gt; : &lt;FaSun /&gt;}
+
+      &lt;span className=&quot;sr-only&quot;&gt;
+        {resolvedTheme === &quot;light&quot; ? &quot;Dark mode&quot; : &quot;Light mode&quot;}
+      &lt;/span&gt;
+    &lt;/Button&gt;
+  );
+};
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P18/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P18/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P18/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P18/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P18-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P18-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P18-A-navbar_present" value="no"> no</label><label><input type="radio" name="P18-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P18-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P18-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P18-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P18-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P18-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P18-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P18-A-host_intact" value="no"> no</label><label><input type="radio" name="P18-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P18-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P18-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P18-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P18-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P18-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P18-A-verdict" value="works"> works</label><label><input type="radio" name="P18-A-verdict" value="partly"> partly</label><label><input type="radio" name="P18-A-verdict" value="broken"> broken</label><label><input type="radio" name="P18-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P18-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P18/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P18/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P18/B-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P18/B-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P18-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P18-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P18-B-navbar_present" value="no"> no</label><label><input type="radio" name="P18-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P18-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P18-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P18-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P18-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P18-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P18-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P18-B-host_intact" value="no"> no</label><label><input type="radio" name="P18-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P18-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P18-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P18-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P18-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P18-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P18-B-verdict" value="works"> works</label><label><input type="radio" name="P18-B-verdict" value="partly"> partly</label><label><input type="radio" name="P18-B-verdict" value="broken"> broken</label><label><input type="radio" name="P18-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P18-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P18-better" value="A"> A</label><label><input type="radio" name="P18-better" value="B"> B</label><label><input type="radio" name="P18-better" value="tie"> tie</label><label><input type="radio" name="P18-better" value="neither"> neither</label></div>
+<input class="note" name="P18-why" placeholder="Why (one line)">
+<p class="err" id="err-P18"></p></section><section class="pair" id="P38"><h2>3 of 10 &middot; P38</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Full stack engineer, technical lead&rdquo;, &ldquo;Let&#x27;s talk&rdquo;</p>
+<p class="muted"><b>Donor navbar:</b> not rendered (run render_donors.py, then make_page.py again); judge from the source below.</p>
+<details><summary>Donor navbar source (components/site-header.tsx)</summary><pre>import Link from &quot;next/link&quot;;
+import { NavLinks } from &quot;@/components/nav-links&quot;;
+import { Seal } from &quot;@/components/seal&quot;;
+import { ThemeToggle } from &quot;@/components/theme-toggle&quot;;
+import { routes } from &quot;@/lib/routes&quot;;
+import { strings } from &quot;@/lib/strings&quot;;
+import { type FetchOptions, fetchSanity } from &quot;@/sanity/lib/live&quot;;
+import { settingsQuery } from &quot;@/sanity/lib/queries&quot;;
+
+/** Used until the editor fills in navigation in Settings. */
+const defaultNavigation = [
+  { label: strings.nav.blog, href: routes.blog },
+  { label: strings.nav.work, href: routes.work },
+];
+
+export async function SiteHeader({
+  fetchOptions,
+}: {
+  fetchOptions: FetchOptions;
+}) {
+  const { data: settings } = await fetchSanity({
+    query: settingsQuery,
+    ...fetchOptions,
+  });
+  const navigation = settings?.navigation?.length
+    ? settings.navigation
+    : defaultNavigation;
+
+  return (
+    &lt;header className=&quot;page-column flex items-center justify-between gap-6 pt-8 pb-6 sm:pt-12&quot;&gt;
+      &lt;Link
+        href={routes.home}
+        className=&quot;group flex min-w-0 items-center gap-3 rounded-sm&quot;
+      &gt;
+        &lt;Seal className=&quot;seal-press&quot; /&gt;
+        &lt;span className=&quot;truncate font-display font-semibold text-[0.95rem] tracking-[0.02em] transition-colors duration-150 group-hover:text-primary&quot;&gt;
+          {settings?.title ?? strings.siteName}
+        &lt;/span&gt;
+      &lt;/Link&gt;
+      &lt;nav
+        aria-label={strings.nav.label}
+        className=&quot;flex shrink-0 items-center gap-1&quot;
+      &gt;
+        &lt;NavLinks items={navigation} /&gt;
+        &lt;ThemeToggle /&gt;
+      &lt;/nav&gt;
+    &lt;/header&gt;
+  );
+}
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P38/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P38/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P38/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P38/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P38-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P38-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P38-A-navbar_present" value="no"> no</label><label><input type="radio" name="P38-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P38-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P38-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P38-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P38-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P38-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P38-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P38-A-host_intact" value="no"> no</label><label><input type="radio" name="P38-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P38-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P38-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P38-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P38-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P38-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P38-A-verdict" value="works"> works</label><label><input type="radio" name="P38-A-verdict" value="partly"> partly</label><label><input type="radio" name="P38-A-verdict" value="broken"> broken</label><label><input type="radio" name="P38-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P38-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P38/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P38/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P38/B-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P38/B-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P38-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P38-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P38-B-navbar_present" value="no"> no</label><label><input type="radio" name="P38-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P38-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P38-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P38-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P38-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P38-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P38-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P38-B-host_intact" value="no"> no</label><label><input type="radio" name="P38-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P38-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P38-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P38-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P38-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P38-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P38-B-verdict" value="works"> works</label><label><input type="radio" name="P38-B-verdict" value="partly"> partly</label><label><input type="radio" name="P38-B-verdict" value="broken"> broken</label><label><input type="radio" name="P38-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P38-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P38-better" value="A"> A</label><label><input type="radio" name="P38-better" value="B"> B</label><label><input type="radio" name="P38-better" value="tie"> tie</label><label><input type="radio" name="P38-better" value="neither"> neither</label></div>
+<input class="note" name="P38-why" placeholder="Why (one line)">
+<p class="err" id="err-P38"></p></section><section class="pair" id="P27"><h2>4 of 10 &middot; P27</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Professional Experience&rdquo;, &ldquo;Skills&rdquo;</p>
+<div class="donor"><h3>Donor navbar, rendered from the donor repo</h3><div class="shots"><figure><img src="../donors/aniruddhaadak80__Folio-Motion/desktop-nav.png" loading="lazy"><figcaption>donor desktop-nav</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/mobile-nav.png" loading="lazy"><figcaption>donor mobile-nav</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/desktop.png" loading="lazy"><figcaption>donor desktop</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/mobile.png" loading="lazy"><figcaption>donor mobile</figcaption></figure></div></div>
+<details><summary>Donor navbar source (src/components/site-header.tsx)</summary><pre>&quot;use client&quot;;
+
+import Link from &quot;next/link&quot;;
+import { usePathname } from &quot;next/navigation&quot;;
+import { useEffect, useRef, useState } from &quot;react&quot;;
+import { Menu, X } from &quot;lucide-react&quot;;
+import { navigation, seo, personal } from &quot;@/config/portfolio&quot;;
+import { GitHubMark, Wordmark } from &quot;@/components/github-mark&quot;;
+import { ThemeSwitcher } from &quot;@/components/theme-switcher&quot;;
+
+/** Everything a keyboard can reach inside the mobile header. */
+const FOCUSABLE = &#x27;a[href], button:not([disabled])&#x27;;
+
+export function SiteHeader() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const mobileBarRef = useRef&lt;HTMLDivElement&gt;(null);
+  const mobileNavRef = useRef&lt;HTMLDivElement&gt;(null);
+  const menuButtonRef = useRef&lt;HTMLButtonElement&gt;(null);
+
+  // Close the menu on navigation, adjusted during render rather than in an
+  // effect so there is no extra commit.
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    if (open) setOpen(false);
+  }
+
+  useEffect(() =&gt; {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) =&gt; {
+      if (event.key !== &quot;Escape&quot;) return;
+      setOpen(false);
+      // Give the focus back to the button that opened the menu, so a
+      // keyboard user never loses their place on the page.
+      menuButtonRef.current?.focus();
+    };
+    window.addEventListener(&quot;keydown&quot;, onKey);
+    return () =&gt; window.removeEventListener(&quot;keydown&quot;, onKey);
+  }, [open]);
+
+  // Move focus into the menu when it opens, so the next Tab lands on the
+  // first link rather than somewhere further down the page.
+  useEffect(() =&gt; {
+    if (!open) return;
+    const first = mobileNavRef.current?.querySelector&lt;HTMLElement&gt;(FOCUSABLE);
+    first?.focus();
+  }, [open]);
+
+  /**
+   * Keep Tab inside the open menu.
+   *
+   * The mobile menu drops over the page, so tabbing out of it leaves the
+   * keyboard user on content they cannot see. The tab stop is the menu
+   * button plus everything inside the menu itself.
+   */
+  const onHeaderKeyDown = (event: React.KeyboardEvent&lt;HTMLElement&gt;) =&gt; {
+    if (!open || event.key !== &quot;Tab&quot;) return;
+    const targets = [
+      ...Array.from(mobileBarRef.current?.querySelectorAll&lt;HTMLElement&gt;(FOCUSABLE) ?? []),
+      ...Array.from(mobileNavRef.current?.querySelectorAll&lt;HTMLElement&gt;(FOCUSABLE) ?? []),
+    ].filter((node) =&gt; node.tabIndex &gt;= 0);
+    if (targets.length === 0) return;
+    const first = targets[0]!;
+    const last = targets[targets.length - 1]!;
+    if (event.shiftKey) {
+      if (document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  };
+
+  const isActive = (href: string) =&gt;
+    href === &quot;/&quot; ? pathname === &quot;/&quot; : pathname === href || pathname.startsWith(`${href}/`);
+
+  return (
+    &lt;header
+      onKeyDown={onHeaderKeyDown}
+      className=&quot;sticky top-0 z-40 border-b border-[var(--color-line)] bg-[color-mix(in_oklab,var(--color-paper)_86%,transparent)] backdrop-blur-md&quot;
+    &gt;
+      &lt;div aria-hidden className=&quot;filmstrip h-[5px] w-full opacity-40&quot; /&gt;
+
+      &lt;div className=&quot;mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6&quot;&gt;
+        &lt;Link href=&quot;/&quot; className=&quot;flex items-baseline gap-2&quot; aria-label={`${personal.name} — home`}&gt;
+          &lt;Wordmark /&gt;
+          &lt;span className=&quot;mono hidden text-[10px] uppercase tracking-widest text-[var(--color-ink-3)] sm:inline&quot;&gt;
+            template
+          &lt;/span&gt;
+        &lt;/Link&gt;
+
+        &lt;nav className=&quot;hidden items-center gap-0.5 md:flex&quot; aria-label=&quot;Main&quot;&gt;
+          {navigation.map((item) =&gt; (
+            &lt;Link
+              key={item.href}
+              href={item.href}
+              aria-current={isActive(item.href) ? &quot;page&quot; : undefined}
+              className={`relative px-3 py-1.5 font-mono text-[11px] uppercase tracking-widest transition-colors ${
+                isActive(item.href)
+                  ? &quot;text-[var(--color-ink)]&quot;
+                  : &quot;text-[var(--color-ink-3)] hover:text-[var(--color-ink)]&quot;
+              }`}
+            &gt;
+              {item.label}
+              {isActive(item.href) &amp;&amp; (
+                &lt;span
+                  aria-hidden
+                  className=&quot;absolute inset-x-2 -bottom-px h-[2px] bg-[var(--color-signal-2)]&quot;
+                /&gt;
+              )}
+            &lt;/Link&gt;
+          ))}
+
+          &lt;div className=&quot;ml-2 flex items-center gap-2&quot;&gt;
+            &lt;ThemeSwitcher /&gt;
+            &lt;a
+              href={seo.repository}
+              target=&quot;_blank&quot;
+              rel=&quot;noopener noreferrer&quot;
+              className=&quot;btn-ghost btn-sm&quot;
+              aria-label=&quot;Star this template on GitHub (opens in a new tab)&quot;
+            &gt;
+              &lt;GitHubMark size={14} /&gt;
+              &lt;span className=&quot;hidden lg:inline&quot;&gt;Star&lt;/span&gt;
+            &lt;/a&gt;
+          &lt;/div&gt;
+        &lt;/nav&gt;
+
+        &lt;div ref={mobileBarRef} className=&quot;flex items-center gap-2 md:hidden&quot;&gt;
+          &lt;ThemeSwitcher /&gt;
+          &lt;button
+            ref={menuButtonRef}
+            type=&quot;button&quot;
+            onClick={() =&gt; setOpen((v) =&gt; !v)}
+            className=&quot;flex h-9 w-9 items-center justify-center border border-[var(--color-line)]&quot;
+            aria-expanded={open}
+            aria-controls=&quot;mobile-nav&quot;
+            aria-label={open ? &quot;Close menu&quot; : &quot;Open menu&quot;}
+          &gt;
+            {open ? &lt;X size={16} /&gt; : &lt;Menu size={16} /&gt;}
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      {open &amp;&amp; (
+        &lt;div id=&quot;mobile-nav&quot; ref={mobileNavRef} className=&quot;border-t border-[var(--color-line)] md:hidden&quot;&gt;
+          &lt;nav className=&quot;mx-auto flex max-w-6xl flex-col px-4 py-1 sm:px-6&quot; aria-label=&quot;Mobile&quot;&gt;
+            {navigation.map((item) =&gt; (
+              &lt;Link
+                key={item.href}
+                href={item.href}
+                aria-current={isActive(item.href) ? &quot;page&quot; : undefined}
+                className=&quot;flex items-center justify-between border-b border-[var(--color-line-soft)] py-3 font-mono text-[11px] uppercase tracking-widest last:border-0&quot;
+              &gt;
+                &lt;span className={isActive(item.href) ? &quot;text-[var(--color-ink)]&quot; : &quot;text-[var(--color-ink-2)]&quot;}&gt;
+                  {item.label}
+                &lt;/span&gt;
+                &lt;span aria-hidden className=&quot;text-[var(--color-ink-3)]&quot;&gt;
+                  →
+                &lt;/span&gt;
+              &lt;/Link&gt;
+            ))}
+            &lt;a
+              href={seo.repository}
+              target=&quot;_blank&quot;
+              rel=&quot;noopener noreferrer&quot;
+              className=&quot;flex items-center gap-2 py-3 font-mono text-[11px] uppercase tracking-widest text-[var(--color-ink-2)]&quot;
+            &gt;
+              &lt;GitHubMark size={14} /&gt; Star on GitHub
+            &lt;/a&gt;
+          &lt;/nav&gt;
+        &lt;/div&gt;
+      )}
+    &lt;/header&gt;
+  );
+}
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P27/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P27/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P27/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P27/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P27-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P27-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P27-A-navbar_present" value="no"> no</label><label><input type="radio" name="P27-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P27-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P27-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P27-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P27-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P27-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P27-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P27-A-host_intact" value="no"> no</label><label><input type="radio" name="P27-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P27-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P27-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P27-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P27-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P27-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P27-A-verdict" value="works"> works</label><label><input type="radio" name="P27-A-verdict" value="partly"> partly</label><label><input type="radio" name="P27-A-verdict" value="broken"> broken</label><label><input type="radio" name="P27-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P27-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P27/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P27/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P27/B-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P27/B-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P27-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P27-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P27-B-navbar_present" value="no"> no</label><label><input type="radio" name="P27-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P27-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P27-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P27-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P27-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P27-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P27-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P27-B-host_intact" value="no"> no</label><label><input type="radio" name="P27-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P27-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P27-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P27-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P27-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P27-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P27-B-verdict" value="works"> works</label><label><input type="radio" name="P27-B-verdict" value="partly"> partly</label><label><input type="radio" name="P27-B-verdict" value="broken"> broken</label><label><input type="radio" name="P27-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P27-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P27-better" value="A"> A</label><label><input type="radio" name="P27-better" value="B"> B</label><label><input type="radio" name="P27-better" value="tie"> tie</label><label><input type="radio" name="P27-better" value="neither"> neither</label></div>
+<input class="note" name="P27-why" placeholder="Why (one line)">
+<p class="err" id="err-P27"></p></section><section class="pair" id="P45"><h2>5 of 10 &middot; P45</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Hey, I’m Axel!&rdquo;, &ldquo;Projects&rdquo;</p>
+<div class="donor"><h3>Donor navbar, rendered from the donor repo</h3><div class="shots"><figure><img src="../donors/aniruddhaadak80__Folio-Motion/desktop-nav.png" loading="lazy"><figcaption>donor desktop-nav</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/mobile-nav.png" loading="lazy"><figcaption>donor mobile-nav</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/desktop.png" loading="lazy"><figcaption>donor desktop</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/mobile.png" loading="lazy"><figcaption>donor mobile</figcaption></figure></div></div>
+<details><summary>Donor navbar source (src/components/site-header.tsx)</summary><pre>&quot;use client&quot;;
+
+import Link from &quot;next/link&quot;;
+import { usePathname } from &quot;next/navigation&quot;;
+import { useEffect, useRef, useState } from &quot;react&quot;;
+import { Menu, X } from &quot;lucide-react&quot;;
+import { navigation, seo, personal } from &quot;@/config/portfolio&quot;;
+import { GitHubMark, Wordmark } from &quot;@/components/github-mark&quot;;
+import { ThemeSwitcher } from &quot;@/components/theme-switcher&quot;;
+
+/** Everything a keyboard can reach inside the mobile header. */
+const FOCUSABLE = &#x27;a[href], button:not([disabled])&#x27;;
+
+export function SiteHeader() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const mobileBarRef = useRef&lt;HTMLDivElement&gt;(null);
+  const mobileNavRef = useRef&lt;HTMLDivElement&gt;(null);
+  const menuButtonRef = useRef&lt;HTMLButtonElement&gt;(null);
+
+  // Close the menu on navigation, adjusted during render rather than in an
+  // effect so there is no extra commit.
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    if (open) setOpen(false);
+  }
+
+  useEffect(() =&gt; {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) =&gt; {
+      if (event.key !== &quot;Escape&quot;) return;
+      setOpen(false);
+      // Give the focus back to the button that opened the menu, so a
+      // keyboard user never loses their place on the page.
+      menuButtonRef.current?.focus();
+    };
+    window.addEventListener(&quot;keydown&quot;, onKey);
+    return () =&gt; window.removeEventListener(&quot;keydown&quot;, onKey);
+  }, [open]);
+
+  // Move focus into the menu when it opens, so the next Tab lands on the
+  // first link rather than somewhere further down the page.
+  useEffect(() =&gt; {
+    if (!open) return;
+    const first = mobileNavRef.current?.querySelector&lt;HTMLElement&gt;(FOCUSABLE);
+    first?.focus();
+  }, [open]);
+
+  /**
+   * Keep Tab inside the open menu.
+   *
+   * The mobile menu drops over the page, so tabbing out of it leaves the
+   * keyboard user on content they cannot see. The tab stop is the menu
+   * button plus everything inside the menu itself.
+   */
+  const onHeaderKeyDown = (event: React.KeyboardEvent&lt;HTMLElement&gt;) =&gt; {
+    if (!open || event.key !== &quot;Tab&quot;) return;
+    const targets = [
+      ...Array.from(mobileBarRef.current?.querySelectorAll&lt;HTMLElement&gt;(FOCUSABLE) ?? []),
+      ...Array.from(mobileNavRef.current?.querySelectorAll&lt;HTMLElement&gt;(FOCUSABLE) ?? []),
+    ].filter((node) =&gt; node.tabIndex &gt;= 0);
+    if (targets.length === 0) return;
+    const first = targets[0]!;
+    const last = targets[targets.length - 1]!;
+    if (event.shiftKey) {
+      if (document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  };
+
+  const isActive = (href: string) =&gt;
+    href === &quot;/&quot; ? pathname === &quot;/&quot; : pathname === href || pathname.startsWith(`${href}/`);
+
+  return (
+    &lt;header
+      onKeyDown={onHeaderKeyDown}
+      className=&quot;sticky top-0 z-40 border-b border-[var(--color-line)] bg-[color-mix(in_oklab,var(--color-paper)_86%,transparent)] backdrop-blur-md&quot;
+    &gt;
+      &lt;div aria-hidden className=&quot;filmstrip h-[5px] w-full opacity-40&quot; /&gt;
+
+      &lt;div className=&quot;mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6&quot;&gt;
+        &lt;Link href=&quot;/&quot; className=&quot;flex items-baseline gap-2&quot; aria-label={`${personal.name} — home`}&gt;
+          &lt;Wordmark /&gt;
+          &lt;span className=&quot;mono hidden text-[10px] uppercase tracking-widest text-[var(--color-ink-3)] sm:inline&quot;&gt;
+            template
+          &lt;/span&gt;
+        &lt;/Link&gt;
+
+        &lt;nav className=&quot;hidden items-center gap-0.5 md:flex&quot; aria-label=&quot;Main&quot;&gt;
+          {navigation.map((item) =&gt; (
+            &lt;Link
+              key={item.href}
+              href={item.href}
+              aria-current={isActive(item.href) ? &quot;page&quot; : undefined}
+              className={`relative px-3 py-1.5 font-mono text-[11px] uppercase tracking-widest transition-colors ${
+                isActive(item.href)
+                  ? &quot;text-[var(--color-ink)]&quot;
+                  : &quot;text-[var(--color-ink-3)] hover:text-[var(--color-ink)]&quot;
+              }`}
+            &gt;
+              {item.label}
+              {isActive(item.href) &amp;&amp; (
+                &lt;span
+                  aria-hidden
+                  className=&quot;absolute inset-x-2 -bottom-px h-[2px] bg-[var(--color-signal-2)]&quot;
+                /&gt;
+              )}
+            &lt;/Link&gt;
+          ))}
+
+          &lt;div className=&quot;ml-2 flex items-center gap-2&quot;&gt;
+            &lt;ThemeSwitcher /&gt;
+            &lt;a
+              href={seo.repository}
+              target=&quot;_blank&quot;
+              rel=&quot;noopener noreferrer&quot;
+              className=&quot;btn-ghost btn-sm&quot;
+              aria-label=&quot;Star this template on GitHub (opens in a new tab)&quot;
+            &gt;
+              &lt;GitHubMark size={14} /&gt;
+              &lt;span className=&quot;hidden lg:inline&quot;&gt;Star&lt;/span&gt;
+            &lt;/a&gt;
+          &lt;/div&gt;
+        &lt;/nav&gt;
+
+        &lt;div ref={mobileBarRef} className=&quot;flex items-center gap-2 md:hidden&quot;&gt;
+          &lt;ThemeSwitcher /&gt;
+          &lt;button
+            ref={menuButtonRef}
+            type=&quot;button&quot;
+            onClick={() =&gt; setOpen((v) =&gt; !v)}
+            className=&quot;flex h-9 w-9 items-center justify-center border border-[var(--color-line)]&quot;
+            aria-expanded={open}
+            aria-controls=&quot;mobile-nav&quot;
+            aria-label={open ? &quot;Close menu&quot; : &quot;Open menu&quot;}
+          &gt;
+            {open ? &lt;X size={16} /&gt; : &lt;Menu size={16} /&gt;}
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      {open &amp;&amp; (
+        &lt;div id=&quot;mobile-nav&quot; ref={mobileNavRef} className=&quot;border-t border-[var(--color-line)] md:hidden&quot;&gt;
+          &lt;nav className=&quot;mx-auto flex max-w-6xl flex-col px-4 py-1 sm:px-6&quot; aria-label=&quot;Mobile&quot;&gt;
+            {navigation.map((item) =&gt; (
+              &lt;Link
+                key={item.href}
+                href={item.href}
+                aria-current={isActive(item.href) ? &quot;page&quot; : undefined}
+                className=&quot;flex items-center justify-between border-b border-[var(--color-line-soft)] py-3 font-mono text-[11px] uppercase tracking-widest last:border-0&quot;
+              &gt;
+                &lt;span className={isActive(item.href) ? &quot;text-[var(--color-ink)]&quot; : &quot;text-[var(--color-ink-2)]&quot;}&gt;
+                  {item.label}
+                &lt;/span&gt;
+                &lt;span aria-hidden className=&quot;text-[var(--color-ink-3)]&quot;&gt;
+                  →
+                &lt;/span&gt;
+              &lt;/Link&gt;
+            ))}
+            &lt;a
+              href={seo.repository}
+              target=&quot;_blank&quot;
+              rel=&quot;noopener noreferrer&quot;
+              className=&quot;flex items-center gap-2 py-3 font-mono text-[11px] uppercase tracking-widest text-[var(--color-ink-2)]&quot;
+            &gt;
+              &lt;GitHubMark size={14} /&gt; Star on GitHub
+            &lt;/a&gt;
+          &lt;/nav&gt;
+        &lt;/div&gt;
+      )}
+    &lt;/header&gt;
+  );
+}
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P45/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P45/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P45/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P45/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P45-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P45-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P45-A-navbar_present" value="no"> no</label><label><input type="radio" name="P45-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P45-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P45-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P45-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P45-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P45-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P45-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P45-A-host_intact" value="no"> no</label><label><input type="radio" name="P45-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P45-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P45-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P45-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P45-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P45-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P45-A-verdict" value="works"> works</label><label><input type="radio" name="P45-A-verdict" value="partly"> partly</label><label><input type="radio" name="P45-A-verdict" value="broken"> broken</label><label><input type="radio" name="P45-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P45-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P45/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P45/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P45/B-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P45/B-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P45-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P45-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P45-B-navbar_present" value="no"> no</label><label><input type="radio" name="P45-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P45-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P45-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P45-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P45-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P45-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P45-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P45-B-host_intact" value="no"> no</label><label><input type="radio" name="P45-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P45-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P45-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P45-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P45-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P45-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P45-B-verdict" value="works"> works</label><label><input type="radio" name="P45-B-verdict" value="partly"> partly</label><label><input type="radio" name="P45-B-verdict" value="broken"> broken</label><label><input type="radio" name="P45-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P45-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P45-better" value="A"> A</label><label><input type="radio" name="P45-better" value="B"> B</label><label><input type="radio" name="P45-better" value="tie"> tie</label><label><input type="radio" name="P45-better" value="neither"> neither</label></div>
+<input class="note" name="P45-why" placeholder="Why (one line)">
+<p class="err" id="err-P45"></p></section><section class="pair" id="P46"><h2>6 of 10 &middot; P46</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Hey, I’m Axel!&rdquo;, &ldquo;Projects&rdquo;</p>
+<div class="donor"><h3>Donor navbar, rendered from the donor repo</h3><div class="shots"><figure><img src="../donors/aniruddhaadak80__Folio-Motion/desktop-nav.png" loading="lazy"><figcaption>donor desktop-nav</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/mobile-nav.png" loading="lazy"><figcaption>donor mobile-nav</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/desktop.png" loading="lazy"><figcaption>donor desktop</figcaption></figure><figure><img src="../donors/aniruddhaadak80__Folio-Motion/mobile.png" loading="lazy"><figcaption>donor mobile</figcaption></figure></div></div>
+<details><summary>Donor navbar source (src/components/site-header.tsx)</summary><pre>&quot;use client&quot;;
+
+import Link from &quot;next/link&quot;;
+import { usePathname } from &quot;next/navigation&quot;;
+import { useEffect, useRef, useState } from &quot;react&quot;;
+import { Menu, X } from &quot;lucide-react&quot;;
+import { navigation, seo, personal } from &quot;@/config/portfolio&quot;;
+import { GitHubMark, Wordmark } from &quot;@/components/github-mark&quot;;
+import { ThemeSwitcher } from &quot;@/components/theme-switcher&quot;;
+
+/** Everything a keyboard can reach inside the mobile header. */
+const FOCUSABLE = &#x27;a[href], button:not([disabled])&#x27;;
+
+export function SiteHeader() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const mobileBarRef = useRef&lt;HTMLDivElement&gt;(null);
+  const mobileNavRef = useRef&lt;HTMLDivElement&gt;(null);
+  const menuButtonRef = useRef&lt;HTMLButtonElement&gt;(null);
+
+  // Close the menu on navigation, adjusted during render rather than in an
+  // effect so there is no extra commit.
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    if (open) setOpen(false);
+  }
+
+  useEffect(() =&gt; {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) =&gt; {
+      if (event.key !== &quot;Escape&quot;) return;
+      setOpen(false);
+      // Give the focus back to the button that opened the menu, so a
+      // keyboard user never loses their place on the page.
+      menuButtonRef.current?.focus();
+    };
+    window.addEventListener(&quot;keydown&quot;, onKey);
+    return () =&gt; window.removeEventListener(&quot;keydown&quot;, onKey);
+  }, [open]);
+
+  // Move focus into the menu when it opens, so the next Tab lands on the
+  // first link rather than somewhere further down the page.
+  useEffect(() =&gt; {
+    if (!open) return;
+    const first = mobileNavRef.current?.querySelector&lt;HTMLElement&gt;(FOCUSABLE);
+    first?.focus();
+  }, [open]);
+
+  /**
+   * Keep Tab inside the open menu.
+   *
+   * The mobile menu drops over the page, so tabbing out of it leaves the
+   * keyboard user on content they cannot see. The tab stop is the menu
+   * button plus everything inside the menu itself.
+   */
+  const onHeaderKeyDown = (event: React.KeyboardEvent&lt;HTMLElement&gt;) =&gt; {
+    if (!open || event.key !== &quot;Tab&quot;) return;
+    const targets = [
+      ...Array.from(mobileBarRef.current?.querySelectorAll&lt;HTMLElement&gt;(FOCUSABLE) ?? []),
+      ...Array.from(mobileNavRef.current?.querySelectorAll&lt;HTMLElement&gt;(FOCUSABLE) ?? []),
+    ].filter((node) =&gt; node.tabIndex &gt;= 0);
+    if (targets.length === 0) return;
+    const first = targets[0]!;
+    const last = targets[targets.length - 1]!;
+    if (event.shiftKey) {
+      if (document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  };
+
+  const isActive = (href: string) =&gt;
+    href === &quot;/&quot; ? pathname === &quot;/&quot; : pathname === href || pathname.startsWith(`${href}/`);
+
+  return (
+    &lt;header
+      onKeyDown={onHeaderKeyDown}
+      className=&quot;sticky top-0 z-40 border-b border-[var(--color-line)] bg-[color-mix(in_oklab,var(--color-paper)_86%,transparent)] backdrop-blur-md&quot;
+    &gt;
+      &lt;div aria-hidden className=&quot;filmstrip h-[5px] w-full opacity-40&quot; /&gt;
+
+      &lt;div className=&quot;mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6&quot;&gt;
+        &lt;Link href=&quot;/&quot; className=&quot;flex items-baseline gap-2&quot; aria-label={`${personal.name} — home`}&gt;
+          &lt;Wordmark /&gt;
+          &lt;span className=&quot;mono hidden text-[10px] uppercase tracking-widest text-[var(--color-ink-3)] sm:inline&quot;&gt;
+            template
+          &lt;/span&gt;
+        &lt;/Link&gt;
+
+        &lt;nav className=&quot;hidden items-center gap-0.5 md:flex&quot; aria-label=&quot;Main&quot;&gt;
+          {navigation.map((item) =&gt; (
+            &lt;Link
+              key={item.href}
+              href={item.href}
+              aria-current={isActive(item.href) ? &quot;page&quot; : undefined}
+              className={`relative px-3 py-1.5 font-mono text-[11px] uppercase tracking-widest transition-colors ${
+                isActive(item.href)
+                  ? &quot;text-[var(--color-ink)]&quot;
+                  : &quot;text-[var(--color-ink-3)] hover:text-[var(--color-ink)]&quot;
+              }`}
+            &gt;
+              {item.label}
+              {isActive(item.href) &amp;&amp; (
+                &lt;span
+                  aria-hidden
+                  className=&quot;absolute inset-x-2 -bottom-px h-[2px] bg-[var(--color-signal-2)]&quot;
+                /&gt;
+              )}
+            &lt;/Link&gt;
+          ))}
+
+          &lt;div className=&quot;ml-2 flex items-center gap-2&quot;&gt;
+            &lt;ThemeSwitcher /&gt;
+            &lt;a
+              href={seo.repository}
+              target=&quot;_blank&quot;
+              rel=&quot;noopener noreferrer&quot;
+              className=&quot;btn-ghost btn-sm&quot;
+              aria-label=&quot;Star this template on GitHub (opens in a new tab)&quot;
+            &gt;
+              &lt;GitHubMark size={14} /&gt;
+              &lt;span className=&quot;hidden lg:inline&quot;&gt;Star&lt;/span&gt;
+            &lt;/a&gt;
+          &lt;/div&gt;
+        &lt;/nav&gt;
+
+        &lt;div ref={mobileBarRef} className=&quot;flex items-center gap-2 md:hidden&quot;&gt;
+          &lt;ThemeSwitcher /&gt;
+          &lt;button
+            ref={menuButtonRef}
+            type=&quot;button&quot;
+            onClick={() =&gt; setOpen((v) =&gt; !v)}
+            className=&quot;flex h-9 w-9 items-center justify-center border border-[var(--color-line)]&quot;
+            aria-expanded={open}
+            aria-controls=&quot;mobile-nav&quot;
+            aria-label={open ? &quot;Close menu&quot; : &quot;Open menu&quot;}
+          &gt;
+            {open ? &lt;X size={16} /&gt; : &lt;Menu size={16} /&gt;}
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      {open &amp;&amp; (
+        &lt;div id=&quot;mobile-nav&quot; ref={mobileNavRef} className=&quot;border-t border-[var(--color-line)] md:hidden&quot;&gt;
+          &lt;nav className=&quot;mx-auto flex max-w-6xl flex-col px-4 py-1 sm:px-6&quot; aria-label=&quot;Mobile&quot;&gt;
+            {navigation.map((item) =&gt; (
+              &lt;Link
+                key={item.href}
+                href={item.href}
+                aria-current={isActive(item.href) ? &quot;page&quot; : undefined}
+                className=&quot;flex items-center justify-between border-b border-[var(--color-line-soft)] py-3 font-mono text-[11px] uppercase tracking-widest last:border-0&quot;
+              &gt;
+                &lt;span className={isActive(item.href) ? &quot;text-[var(--color-ink)]&quot; : &quot;text-[var(--color-ink-2)]&quot;}&gt;
+                  {item.label}
+                &lt;/span&gt;
+                &lt;span aria-hidden className=&quot;text-[var(--color-ink-3)]&quot;&gt;
+                  →
+                &lt;/span&gt;
+              &lt;/Link&gt;
+            ))}
+            &lt;a
+              href={seo.repository}
+              target=&quot;_blank&quot;
+              rel=&quot;noopener noreferrer&quot;
+              className=&quot;flex items-center gap-2 py-3 font-mono text-[11px] uppercase tracking-widest text-[var(--color-ink-2)]&quot;
+            &gt;
+              &lt;GitHubMark size={14} /&gt; Star on GitHub
+            &lt;/a&gt;
+          &lt;/nav&gt;
+        &lt;/div&gt;
+      )}
+    &lt;/header&gt;
+  );
+}
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P46/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P46/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P46/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P46/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P46-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P46-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P46-A-navbar_present" value="no"> no</label><label><input type="radio" name="P46-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P46-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P46-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P46-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P46-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P46-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P46-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P46-A-host_intact" value="no"> no</label><label><input type="radio" name="P46-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P46-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P46-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P46-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P46-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P46-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P46-A-verdict" value="works"> works</label><label><input type="radio" name="P46-A-verdict" value="partly"> partly</label><label><input type="radio" name="P46-A-verdict" value="broken"> broken</label><label><input type="radio" name="P46-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P46-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P46/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P46/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P46/B-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P46/B-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P46-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P46-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P46-B-navbar_present" value="no"> no</label><label><input type="radio" name="P46-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P46-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P46-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P46-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P46-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P46-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P46-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P46-B-host_intact" value="no"> no</label><label><input type="radio" name="P46-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P46-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P46-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P46-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P46-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P46-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P46-B-verdict" value="works"> works</label><label><input type="radio" name="P46-B-verdict" value="partly"> partly</label><label><input type="radio" name="P46-B-verdict" value="broken"> broken</label><label><input type="radio" name="P46-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P46-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P46-better" value="A"> A</label><label><input type="radio" name="P46-better" value="B"> B</label><label><input type="radio" name="P46-better" value="tie"> tie</label><label><input type="radio" name="P46-better" value="neither"> neither</label></div>
+<input class="note" name="P46-why" placeholder="Why (one line)">
+<p class="err" id="err-P46"></p></section><section class="pair" id="P41"><h2>7 of 10 &middot; P41</h2>
+<p><b>Host texts that must survive:</b> &ldquo;About me&rdquo;, &ldquo;Hello, I&#x27;m Arif!&rdquo;</p>
+<div class="donor"><h3>Donor navbar, rendered from the donor repo</h3><div class="shots"><figure><img src="../donors/Memoona-tech__nextjs-portfolio/desktop-nav.png" loading="lazy"><figcaption>donor desktop-nav</figcaption></figure><figure><img src="../donors/Memoona-tech__nextjs-portfolio/mobile-nav.png" loading="lazy"><figcaption>donor mobile-nav</figcaption></figure><figure><img src="../donors/Memoona-tech__nextjs-portfolio/desktop.png" loading="lazy"><figcaption>donor desktop</figcaption></figure><figure><img src="../donors/Memoona-tech__nextjs-portfolio/mobile.png" loading="lazy"><figcaption>donor mobile</figcaption></figure></div></div>
+<details><summary>Donor navbar source (components/Header.tsx)</summary><pre>&quot;use client&quot;;
+import { usePathname } from &quot;next/navigation&quot;;
+import Container from &quot;./container&quot;;
+import Logo from &quot;./Logo&quot;;
+import { navbarData } from &quot;@/Constants&quot;;
+import Link from &quot;next/link&quot;;
+import { TbMenu2 } from &quot;react-icons/tb&quot;;
+import Sidebar from &quot;./sidebar&quot;;
+import { useState } from &quot;react&quot;;
+
+const Header = () =&gt; {
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+  const pathname = usePathname();
+  return (
+    &lt;header
+      className=&quot;border-b
+     border-b-hoverColor/50
+      bg-bodyColor
+       text-white
+       sticky top-0 z-50&quot;
+    &gt;
+      &lt;Container
+        className=&quot;py-5 flex
+       items-center
+        justify-between&quot;
+      &gt;
+        &lt;Logo title=&quot;Memoona&quot; subtitle=&quot;.&quot; /&gt;
+
+        &lt;div className=&quot;hidden md:inline-flex items-center gap-7 text-sm uppercase tracking-wide font-medium&quot;&gt;
+          {navbarData?.map((item) =&gt; (
+            &lt;Link
+              key={item?.title}
+              href={item?.href}
+              className={`hover:text-hoverColor hoverEffect relative group
+                overflow-x-hidden
+            ${pathname === item?.href &amp;&amp; &quot;text-hoverColor&quot;}`}
+            &gt;
+              {item?.title}
+              &lt;span
+                className={`w-full h-px bg-hoverColor inline-block absolute left-0 bottom-0 group-hover:translate-x-0 hoverEffect ${
+                  pathname === item?.href
+                    ? &quot;translate-x-0&quot;
+                    : &quot;-translate-x-[105%]&quot;
+                }`}
+              /&gt;
+            &lt;/Link&gt;
+          ))}
+
+          &lt;Link
+            href=&quot;Memoona-Saleem.pdf&quot;
+            target=&quot;_blank&quot;
+            rel=&quot;noopener noreferrer&quot;
+            className=&quot;text-sm bg-lightPurple/10 px-4 py-2 rounded-md border border-hoverColor/10 hover:border-hoverColor hover:bg-hoverColor hover:text-black hoverEffect&quot;
+          &gt;
+            Hire Me
+          &lt;/Link&gt;
+        &lt;/div&gt;
+        &lt;button
+          aria-label=&quot;Toggle menu&quot;
+          onClick={() =&gt; setIsSidebarOpen(!isSidebarOpen)}
+          className=&quot;inline-flex md:hidden relative hover:text-hoverColor hoverEffect&quot;
+        &gt;
+          &lt;TbMenu2 className=&quot;text-3xl&quot; /&gt;
+        &lt;/button&gt;
+      &lt;/Container&gt;
+      {isSidebarOpen &amp;&amp; (
+        &lt;div className=&quot;md:hidden&quot;&gt;
+          &lt;Sidebar
+            isOpen={isSidebarOpen}
+            onClose={() =&gt; setIsSidebarOpen(false)}
+            pathName={pathname}
+          /&gt;
+
+        &lt;/div&gt;
+      )}
+    &lt;/header&gt;
+  );
+};
+export default Header;
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P41/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P41/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P41/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P41/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P41-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P41-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P41-A-navbar_present" value="no"> no</label><label><input type="radio" name="P41-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P41-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P41-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P41-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P41-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P41-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P41-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P41-A-host_intact" value="no"> no</label><label><input type="radio" name="P41-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P41-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P41-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P41-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P41-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P41-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P41-A-verdict" value="works"> works</label><label><input type="radio" name="P41-A-verdict" value="partly"> partly</label><label><input type="radio" name="P41-A-verdict" value="broken"> broken</label><label><input type="radio" name="P41-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P41-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P41/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P41/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P41/B-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P41/B-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P41-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P41-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P41-B-navbar_present" value="no"> no</label><label><input type="radio" name="P41-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P41-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P41-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P41-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P41-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P41-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P41-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P41-B-host_intact" value="no"> no</label><label><input type="radio" name="P41-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P41-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P41-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P41-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P41-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P41-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P41-B-verdict" value="works"> works</label><label><input type="radio" name="P41-B-verdict" value="partly"> partly</label><label><input type="radio" name="P41-B-verdict" value="broken"> broken</label><label><input type="radio" name="P41-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P41-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P41-better" value="A"> A</label><label><input type="radio" name="P41-better" value="B"> B</label><label><input type="radio" name="P41-better" value="tie"> tie</label><label><input type="radio" name="P41-better" value="neither"> neither</label></div>
+<input class="note" name="P41-why" placeholder="Why (one line)">
+<p class="err" id="err-P41"></p></section><section class="pair" id="P59"><h2>8 of 10 &middot; P59</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Front-End Developer&rdquo;, &ldquo;Mohammed Rakib Gazi&rdquo;</p>
+<p class="muted"><b>Donor navbar:</b> not rendered (run render_donors.py, then make_page.py again); judge from the source below.</p>
+<details><summary>Donor navbar source (src/components/navbar.tsx)</summary><pre>import Image from &quot;next/image&quot;;
+import Link from &quot;next/link&quot;;
+import { SlideInBottom } from &quot;@/components/animations&quot;;
+import { getSiteSettings } from &quot;@/sanity/lib/queries&quot;;
+
+export default async function Navbar() {
+  const siteSettings = await getSiteSettings();
+  return (
+    &lt;nav className=&quot;fixed bottom-0 left-0 right-0 z-50 bg-background border-t border-primary&quot;&gt;
+      &lt;SlideInBottom duration={0.5}&gt;
+        &lt;div className=&quot;mx-auto px-6 py-4 flex items-center justify-center md:justify-between&quot;&gt;
+          &lt;Link href=&quot;/&quot; className=&quot;flex items-center gap-2 shrink-0&quot;&gt;
+            &lt;Image
+              className=&quot;rounded-sm&quot;
+              src={siteSettings.siteLogo}
+              width={35}
+              height={35}
+              alt={siteSettings.author}
+            /&gt;
+            &lt;span className=&quot;font-nougat text-2xl md:text-3xl italic tracking-wide text-primary md:text-muted-foreground hover:text-primary transition-colors duration-200&quot;&gt;
+              {siteSettings.author}
+            &lt;/span&gt;
+          &lt;/Link&gt;
+          &lt;div className=&quot;hidden md:flex items-center gap-8&quot;&gt;
+            {siteSettings.menuItems.map((link) =&gt; (
+              &lt;Link
+                key={link.label}
+                href={link.href}
+                className=&quot;text-muted-foreground hover:text-primary uppercase text-md tracking-[0.2em] transition-colors duration-200&quot;
+              &gt;
+                {link.label}
+              &lt;/Link&gt;
+            ))}
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/SlideInBottom&gt;
+    &lt;/nav&gt;
+  );
+}
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P59/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P59/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P59/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P59/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P59-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P59-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P59-A-navbar_present" value="no"> no</label><label><input type="radio" name="P59-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P59-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P59-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P59-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P59-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P59-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P59-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P59-A-host_intact" value="no"> no</label><label><input type="radio" name="P59-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P59-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P59-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P59-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P59-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P59-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P59-A-verdict" value="works"> works</label><label><input type="radio" name="P59-A-verdict" value="partly"> partly</label><label><input type="radio" name="P59-A-verdict" value="broken"> broken</label><label><input type="radio" name="P59-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P59-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P59/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P59/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P59-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P59-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P59-B-navbar_present" value="no"> no</label><label><input type="radio" name="P59-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P59-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P59-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P59-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P59-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P59-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P59-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P59-B-host_intact" value="no"> no</label><label><input type="radio" name="P59-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P59-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P59-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P59-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P59-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P59-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P59-B-verdict" value="works"> works</label><label><input type="radio" name="P59-B-verdict" value="partly"> partly</label><label><input type="radio" name="P59-B-verdict" value="broken"> broken</label><label><input type="radio" name="P59-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P59-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P59-better" value="A"> A</label><label><input type="radio" name="P59-better" value="B"> B</label><label><input type="radio" name="P59-better" value="tie"> tie</label><label><input type="radio" name="P59-better" value="neither"> neither</label></div>
+<input class="note" name="P59-why" placeholder="Why (one line)">
+<p class="err" id="err-P59"></p></section><section class="pair" id="P26"><h2>9 of 10 &middot; P26</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Professional Experience&rdquo;, &ldquo;Skills&rdquo;</p>
+<p class="muted"><b>Donor navbar:</b> not rendered (run render_donors.py, then make_page.py again); judge from the source below.</p>
+<details><summary>Donor navbar source (components/site-header.tsx)</summary><pre>import Link from &quot;next/link&quot;;
+import { NavLinks } from &quot;@/components/nav-links&quot;;
+import { Seal } from &quot;@/components/seal&quot;;
+import { ThemeToggle } from &quot;@/components/theme-toggle&quot;;
+import { routes } from &quot;@/lib/routes&quot;;
+import { strings } from &quot;@/lib/strings&quot;;
+import { type FetchOptions, fetchSanity } from &quot;@/sanity/lib/live&quot;;
+import { settingsQuery } from &quot;@/sanity/lib/queries&quot;;
+
+/** Used until the editor fills in navigation in Settings. */
+const defaultNavigation = [
+  { label: strings.nav.blog, href: routes.blog },
+  { label: strings.nav.work, href: routes.work },
+];
+
+export async function SiteHeader({
+  fetchOptions,
+}: {
+  fetchOptions: FetchOptions;
+}) {
+  const { data: settings } = await fetchSanity({
+    query: settingsQuery,
+    ...fetchOptions,
+  });
+  const navigation = settings?.navigation?.length
+    ? settings.navigation
+    : defaultNavigation;
+
+  return (
+    &lt;header className=&quot;page-column flex items-center justify-between gap-6 pt-8 pb-6 sm:pt-12&quot;&gt;
+      &lt;Link
+        href={routes.home}
+        className=&quot;group flex min-w-0 items-center gap-3 rounded-sm&quot;
+      &gt;
+        &lt;Seal className=&quot;seal-press&quot; /&gt;
+        &lt;span className=&quot;truncate font-display font-semibold text-[0.95rem] tracking-[0.02em] transition-colors duration-150 group-hover:text-primary&quot;&gt;
+          {settings?.title ?? strings.siteName}
+        &lt;/span&gt;
+      &lt;/Link&gt;
+      &lt;nav
+        aria-label={strings.nav.label}
+        className=&quot;flex shrink-0 items-center gap-1&quot;
+      &gt;
+        &lt;NavLinks items={navigation} /&gt;
+        &lt;ThemeToggle /&gt;
+      &lt;/nav&gt;
+    &lt;/header&gt;
+  );
+}
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P26/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P26/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P26/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P26/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P26-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P26-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P26-A-navbar_present" value="no"> no</label><label><input type="radio" name="P26-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P26-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P26-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P26-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P26-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P26-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P26-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P26-A-host_intact" value="no"> no</label><label><input type="radio" name="P26-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P26-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P26-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P26-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P26-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P26-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P26-A-verdict" value="works"> works</label><label><input type="radio" name="P26-A-verdict" value="partly"> partly</label><label><input type="radio" name="P26-A-verdict" value="broken"> broken</label><label><input type="radio" name="P26-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P26-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P26/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P26/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P26/B-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P26/B-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P26-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P26-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P26-B-navbar_present" value="no"> no</label><label><input type="radio" name="P26-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P26-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P26-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P26-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P26-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P26-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P26-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P26-B-host_intact" value="no"> no</label><label><input type="radio" name="P26-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P26-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P26-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P26-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P26-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P26-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P26-B-verdict" value="works"> works</label><label><input type="radio" name="P26-B-verdict" value="partly"> partly</label><label><input type="radio" name="P26-B-verdict" value="broken"> broken</label><label><input type="radio" name="P26-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P26-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P26-better" value="A"> A</label><label><input type="radio" name="P26-better" value="B"> B</label><label><input type="radio" name="P26-better" value="tie"> tie</label><label><input type="radio" name="P26-better" value="neither"> neither</label></div>
+<input class="note" name="P26-why" placeholder="Why (one line)">
+<p class="err" id="err-P26"></p></section><section class="pair" id="P17"><h2>10 of 10 &middot; P17</h2>
+<p><b>Host texts that must survive:</b> &ldquo;Wer ist ApfelFreude?&rdquo;, &ldquo;Unsere Versprechen&rdquo;</p>
+<p class="muted"><b>Donor navbar:</b> not rendered (run render_donors.py, then make_page.py again); judge from the source below.</p>
+<details><summary>Donor navbar source (app/(site)/header.tsx)</summary><pre>&quot;use client&quot;;
+
+import { Button, buttonVariants } from &quot;@/_components/button&quot;;
+import { useTheme } from &quot;next-themes&quot;;
+import Link from &quot;next/link&quot;;
+import { Suspense, use } from &quot;react&quot;;
+import { browser } from &quot;react-dom&quot;;
+import { FaCircle, FaMoon, FaSun } from &quot;react-icons/fa6&quot;;
+
+const Header = () =&gt; {
+  return (
+    &lt;header className=&quot;mx-auto w-full max-w-4xl p-3 sm:p-4&quot;&gt;
+      &lt;div className=&quot;flex flex-row items-center justify-between neobrutalism-container p-3 sm:p-4&quot;&gt;
+        &lt;nav className=&quot;flex flex-row items-center gap-4 text-base font-semibold sm:text-lg&quot;&gt;
+          &lt;Link href=&quot;/&quot; className={buttonVariants()}&gt;
+            Home
+          &lt;/Link&gt;
+
+          &lt;Link href=&quot;/blog&quot; className={buttonVariants()}&gt;
+            Blog
+          &lt;/Link&gt;
+        &lt;/nav&gt;
+
+        &lt;Suspense
+          fallback={
+            &lt;Button size=&quot;icon&quot; className=&quot;invisible&quot; disabled&gt;
+              &lt;FaCircle /&gt;
+
+              &lt;span className=&quot;sr-only&quot;&gt;Theme toggle&lt;/span&gt;
+            &lt;/Button&gt;
+          }
+        &gt;
+          &lt;ThemeToggle /&gt;
+        &lt;/Suspense&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+  );
+};
+
+export default Header;
+
+const ThemeToggle = () =&gt; {
+  use(browser());
+
+  const { resolvedTheme, setTheme } = useTheme();
+
+  const themeToggle = () =&gt; {
+    setTheme(resolvedTheme === &quot;dark&quot; ? &quot;light&quot; : &quot;dark&quot;);
+  };
+
+  return (
+    &lt;Button size=&quot;icon&quot; onClick={themeToggle}&gt;
+      {resolvedTheme === &quot;light&quot; ? &lt;FaMoon /&gt; : &lt;FaSun /&gt;}
+
+      &lt;span className=&quot;sr-only&quot;&gt;
+        {resolvedTheme === &quot;light&quot; ? &quot;Dark mode&quot; : &quot;Light mode&quot;}
+      &lt;/span&gt;
+    &lt;/Button&gt;
+  );
+};
+</pre></details>
+<div class="sides"><div class="side"><h3>Result A</h3><div class="shots"><figure><img src="../packet/P17/A-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P17/A-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P17/A-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P17/A-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P17-A-navbar_present" value="yes"> yes</label><label><input type="radio" name="P17-A-navbar_present" value="partly"> partly</label><label><input type="radio" name="P17-A-navbar_present" value="no"> no</label><label><input type="radio" name="P17-A-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P17-A-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P17-A-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P17-A-donor_recognisable" value="no"> no</label><label><input type="radio" name="P17-A-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P17-A-host_intact" value="yes"> yes</label><label><input type="radio" name="P17-A-host_intact" value="partly"> partly</label><label><input type="radio" name="P17-A-host_intact" value="no"> no</label><label><input type="radio" name="P17-A-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P17-A-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P17-A-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P17-A-mobile_ok" value="no"> no</label><label><input type="radio" name="P17-A-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P17-A-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P17-A-verdict" value="works"> works</label><label><input type="radio" name="P17-A-verdict" value="partly"> partly</label><label><input type="radio" name="P17-A-verdict" value="broken"> broken</label><label><input type="radio" name="P17-A-verdict" value="no-build"> no-build</label></div><input class="note" name="P17-A-note" placeholder="One-line note (optional)"></div><div class="side"><h3>Result B</h3><div class="shots"><figure><img src="../packet/P17/B-desktop.jpg" loading="lazy"><figcaption>desktop</figcaption></figure><figure><img src="../packet/P17/B-mobile.jpg" loading="lazy"><figcaption>mobile</figcaption></figure><figure><img src="../packet/P17/B-desktop-component.jpg" loading="lazy"><figcaption>desktop-component</figcaption></figure><figure><img src="../packet/P17/B-mobile-component.jpg" loading="lazy"><figcaption>mobile-component</figcaption></figure></div><div class="field"><span>Navbar present</span><label><input type="radio" name="P17-B-navbar_present" value="yes"> yes</label><label><input type="radio" name="P17-B-navbar_present" value="partly"> partly</label><label><input type="radio" name="P17-B-navbar_present" value="no"> no</label><label><input type="radio" name="P17-B-navbar_present" value="na"> na</label></div><div class="field"><span>Looks like the donor's navbar</span><label><input type="radio" name="P17-B-donor_recognisable" value="yes"> yes</label><label><input type="radio" name="P17-B-donor_recognisable" value="partly"> partly</label><label><input type="radio" name="P17-B-donor_recognisable" value="no"> no</label><label><input type="radio" name="P17-B-donor_recognisable" value="na"> na</label></div><div class="field"><span>Host page intact</span><label><input type="radio" name="P17-B-host_intact" value="yes"> yes</label><label><input type="radio" name="P17-B-host_intact" value="partly"> partly</label><label><input type="radio" name="P17-B-host_intact" value="no"> no</label><label><input type="radio" name="P17-B-host_intact" value="na"> na</label></div><div class="field"><span>Phone (390px) OK</span><label><input type="radio" name="P17-B-mobile_ok" value="yes"> yes</label><label><input type="radio" name="P17-B-mobile_ok" value="partly"> partly</label><label><input type="radio" name="P17-B-mobile_ok" value="no"> no</label><label><input type="radio" name="P17-B-mobile_ok" value="unclear"> unclear</label><label><input type="radio" name="P17-B-mobile_ok" value="na"> na</label></div><div class="field"><span>Overall verdict</span><label><input type="radio" name="P17-B-verdict" value="works"> works</label><label><input type="radio" name="P17-B-verdict" value="partly"> partly</label><label><input type="radio" name="P17-B-verdict" value="broken"> broken</label><label><input type="radio" name="P17-B-verdict" value="no-build"> no-build</label></div><input class="note" name="P17-B-note" placeholder="One-line note (optional)"></div></div>
+<div class="field better"><span>Which result is better?</span><label><input type="radio" name="P17-better" value="A"> A</label><label><input type="radio" name="P17-better" value="B"> B</label><label><input type="radio" name="P17-better" value="tie"> tie</label><label><input type="radio" name="P17-better" value="neither"> neither</label></div>
+<input class="note" name="P17-why" placeholder="Why (one line)">
+<p class="err" id="err-P17"></p></section>
+<p><button id="save">Save ratings</button> <span class="err" id="err-all"></span></p>
+<script>
+const PAIRS = ["P15", "P18", "P38", "P27", "P45", "P46", "P41", "P59", "P26", "P17"]; const F = ["navbar_present", "donor_recognisable", "host_intact", "mobile_ok", "verdict"];
+const store = {get(){try{return JSON.parse(localStorage.getItem('fe-human')||'{}')}catch(e){return {}}},
+  set(v){try{localStorage.setItem('fe-human',JSON.stringify(v))}catch(e){}}};
+const saved = store.get();
+document.querySelectorAll('input').forEach(el => {
+  const k = el.name; if (el.type === 'radio') { if (saved[k] === el.value) el.checked = true; } else if (saved[k]) el.value = saved[k];
+  el.addEventListener('change', () => { const s = store.get(); s[k] = el.value; store.set(s);
+    const pid = k.split('-')[0]; document.getElementById('err-' + pid).textContent = ''; });
+});
+document.querySelectorAll('figure img').forEach(im => im.addEventListener('click', () => im.classList.toggle('big')));
+const val = n => { const c = document.querySelector(`input[name="${n}"]:checked`); return c ? c.value : null; };
+document.getElementById('save').addEventListener('click', () => {
+  const out = []; let bad = 0;
+  for (const p of PAIRS) {
+    const rec = {pair: p, A: {}, B: {}}; const miss = [];
+    for (const lab of ['A','B']) for (const f of F) { const v = val(`${p}-${lab}-${f}`); if (!v) miss.push(`${lab} ${f}`); rec[lab][f] = v; }
+    for (const lab of ['A','B']) rec[lab].note = document.querySelector(`input[name="${p}-${lab}-note"]`).value;
+    rec.better = val(`${p}-better`); if (!rec.better) miss.push('which is better');
+    rec.why = document.querySelector(`input[name="${p}-why"]`).value;
+    const e = document.getElementById('err-' + p); e.textContent = miss.length ? 'Still to rate: ' + miss.join(', ') : '';
+    if (miss.length) bad++; out.push(rec);
+  }
+  const all = document.getElementById('err-all');
+  if (bad) { all.textContent = bad + ' pair(s) still have unrated items (marked in red).'; document.getElementById('err-' + PAIRS.find(p => document.getElementById('err-' + p).textContent)).scrollIntoView({behavior:'smooth'}); return; }
+  all.textContent = '';
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], {type:'application/json'}));
+  a.download = 'human-ratings.json'; a.click();
+});
+</script></body></html>

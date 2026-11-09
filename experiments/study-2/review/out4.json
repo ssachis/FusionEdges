@@ -1,0 +1,317 @@
+[
+ {
+  "pair": "P46",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Donor items (wordmark, Projects/Plog, theme toggle, GitHub Star, menu icon) render as an unstyled stacked list at top-left; host hero intact."
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Same unstyled stacked list of donor items, theme toggle icons missing; host content intact."
+  },
+  "better": "neither",
+  "why": "Both lost all donor header styling and render as raw stacked links."
+ },
+ {
+  "pair": "P47",
+  "A": {
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "better": "neither",
+  "why": "Neither result built."
+ },
+ {
+  "pair": "P48",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Floating dark pill with theme-cycle icon, gradient 'Lys', divided Home/Projects/Plog and toggle matches donor; on mobile the menu toggle is invisible dark-on-dark."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Floating dark pill with Lys, divided links and sun toggle, plus visible mobile hamburger; lost gradient logo/cycle icon and the Projects link."
+  },
+  "better": "B",
+  "why": "B is usable on mobile with a visible menu toggle, while A's toggle is invisible; A is slightly more faithful on desktop."
+ },
+ {
+  "pair": "P49",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "unclear",
+   "verdict": "partly",
+   "note": "Rounded pill with icon links and social/sound/theme buttons sits behind the host modal; it does not match the donor's 3-link text pill, and the mobile nav is hard to make out."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Visible pill nav above the modal with active highlight and star particles like the donor, but it has icon links, 5 items and social buttons instead of the donor's Home/Lab/About; it fits on mobile as icons."
+  },
+  "better": "B",
+  "why": "B's nav is clearly visible, keeps the donor's glow/star effect and fits on mobile."
+ },
+ {
+  "pair": "P50",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "unclear",
+   "verdict": "partly",
+   "note": "Small dark pill at top, blurred behind the host modal; it may be close to the donor's compact pill but can't be read; not visible on mobile."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "unclear",
+   "verdict": "partly",
+   "note": "Wide pill with brand, 7 icon links and social/toggle buttons, blurred behind the modal; much busier than the donor's 3-link pill; nav not visible on mobile."
+  },
+  "better": "tie",
+  "why": "Both are obscured by the modal and only loosely resemble the donor pill."
+ },
+ {
+  "pair": "P51",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Host header with a centred rounded pill of links and a ringed active item, like the donor NavigationMenu; it shows behind the host modal, and mobile shows brand plus hamburger."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Same donor-style centred pill nav with ringed active Home inside the dark header; mobile shows brand plus hamburger."
+  },
+  "better": "tie",
+  "why": "Both carry over the donor's centred pill with active ring equally well."
+ },
+ {
+  "pair": "P52",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Centred pill nav with ringed active Home between the host brand and the right side, like the donor; mobile shows brand plus hamburger (seen behind the modal)."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor-style centred pill with active ring in the dark header, Sign-in button at right; mobile shows brand plus menu."
+  },
+  "better": "tie",
+  "why": "Both results look essentially the same and match the donor pill."
+ },
+ {
+  "pair": "P53",
+  "A": {
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Exact donor header (feather + 'Tejas Patil', About...Contact, theme button) in light style above the dark hero; mobile shows brand, theme toggle and hamburger."
+  },
+  "better": "B",
+  "why": "A did not build."
+ },
+ {
+  "pair": "P54",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Exact donor header (feather 'Tejas Patil', centred section links, theme button) above the intact hero; mobile shows brand, toggle and hamburger."
+  },
+  "B": {
+   "navbar_present": "na",
+   "donor_recognisable": "na",
+   "host_intact": "na",
+   "mobile_ok": "na",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "better": "A",
+  "why": "B did not build."
+ },
+ {
+  "pair": "P55",
+  "A": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "na",
+   "verdict": "broken",
+   "note": "Completely blank white page on desktop and mobile."
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "The rounded icon-pill nav (Home/Skills/Experience...) and mobile 'Portfolio' bar don't resemble the donor's plain sticky header with theme menu; it looks like the host nav, unchanged."
+  },
+  "better": "B",
+  "why": "B at least renders the host intact, while A is blank; neither shows the donor."
+ },
+ {
+  "pair": "P56",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Shows the same rounded icon-pill nav and mobile 'Portfolio' bar as the host; none of the donor's plain sticky header or theme menu is visible."
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "no",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Same as A: the host-style icon pill, with no sign of the donor header."
+  },
+  "better": "neither",
+  "why": "Both look like the untouched host nav; the donor header was not transferred."
+ },
+ {
+  "pair": "P57",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful donor header: 'Memoona.' logo with purple dot, uppercase links with underlined active HOME, HIRE ME button, and mobile hamburger."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Same donor header, recoloured to the host's teal/navy palette, with mobile hamburger."
+  },
+  "better": "tie",
+  "why": "Both match the donor well; they differ only in accent colour."
+ },
+ {
+  "pair": "P58",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor 'Memoona.' header with uppercase links, HIRE ME button and teal accent; mobile hamburger; host hero intact."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Identical to A: faithful donor header adapted to the host colours, with mobile hamburger."
+  },
+  "better": "tie",
+  "why": "The two results look identical."
+ },
+ {
+  "pair": "P59",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "works",
+   "note": "Donor-style bar with logo, italic name and wide-tracked uppercase links, moved to the top; mobile adds a hamburger, but the bar slightly overlaps the hero's first line."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Faithful fixed bottom bar like the donor, but the logo image is broken (alt text shows) and the name is dark, low-contrast text; mobile shows only the broken logo and name."
+  },
+  "better": "A",
+  "why": "A renders cleanly with a working logo and mobile menu, while B has a broken image and poor contrast."
+ },
+ {
+  "pair": "P60",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "works",
+   "note": "Faithful fixed bottom bar with RG logo, italic name and tracked uppercase links; mobile shows only the logo and name, as the donor does, so it has no links."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "works",
+   "note": "Donor bar styling (RG logo, italic name, tracked uppercase links) placed at the top; mobile shows only logo and name, with no links or menu."
+  },
+  "better": "tie",
+  "why": "Both reproduce the donor cleanly; only the placement differs (bottom vs top)."
+ }
+]

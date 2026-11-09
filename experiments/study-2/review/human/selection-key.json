@@ -1,0 +1,12 @@
+{
+ "P15": "checker fail, AI works",
+ "P18": "checker pass, AI not works",
+ "P38": "checker fail, AI works",
+ "P27": "checker pass, AI not works",
+ "P45": "checker and AI agree",
+ "P46": "checker and AI agree",
+ "P41": "checker and AI agree",
+ "P59": "checker fail, AI works",
+ "P26": "checker pass, AI not works",
+ "P17": "checker pass, AI not works"
+}

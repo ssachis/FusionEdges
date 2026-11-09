@@ -19,8 +19,9 @@ for r in res["runs_detail"]:
     by.setdefault((r["task"], r["repeat"]), {})[r["arm"]] = r
 key = {}
 def repo_dir(url):
-    parts = url.split("github.com/")[1].split("/tree/")[0].split("/")
-    return ROOT / "examples" / f"{parts[0]}__{parts[1]}"
+    repo, commit = url.split("github.com/")[1].split("/tree/")
+    owner, name = repo.split("/")[:2]
+    return ROOT / "examples" / f"{owner}__{name}" / commit.split("/")[0]   # repos are cached per pinned commit
 n = 0
 for (t, rep) in sorted(by):
     n += 1
