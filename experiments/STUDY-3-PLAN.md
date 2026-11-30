@@ -18,7 +18,7 @@ Study 3 checks whether the loop still wins on new tasks, and tests that copied i
 | Arm | What runs | Request ceiling |
 |---|---|---|
 | Agent alone (`prompt`) | Study 1/2's arm, unchanged: 1 request + up to 2 repairs (build and browser errors only) | 3 |
-| Feedback loop (`loop`) | Study 2's loop, unchanged: every repair gets the full checker verdict and screenshots, until it passes | 6 |
+| Feedback loop (`loop`) | Study 2's loop (same code; its feedback now comes from checker v9): every repair gets the full checker verdict and screenshots, until it passes | 6 |
 | Loop + fresh start (`loop-fresh`) | Same loop. After **2 rounds in a row with exactly the same failing checks**, the project is reset to the untouched host (`git reset --hard` to the baseline commit) and the round-1 request is sent again with no history. Copied from the Debugging Decay Index paper | 6 |
 
 Some answers get cut off mid-file; those get a "continue" request in every arm alike, as in Study 2, so the request
@@ -36,7 +36,7 @@ count can go above the ceiling.
 
 ## Controls
 - Model `gemini-3.5-flash-lite`, free tier, no fallback. Memory/RAG off in every arm.
-- Verdict: `strict_success`, Study 1's definition, unchanged.
+- Verdict: `strict_success`, Study 1's definition, but scored by **checker v9** (Study 2 used v5). New since Study 2: `kept` (the rest of the site must survive: no gutted or deleted pages, no removed CSS the site still uses), `single` v7 (a navbar rendered both in the root and in a page fails), a contrast check on navbar text, and Node built-ins are no longer counted as missing packages. They were added after Study 2's runs passed results that were really broken. The checker and its feedback are the same in every arm, so the comparison is fair, but Study 3's success rates are not directly comparable with Study 2's.
 - 2 repeats per arm → **120 runs**. Run order is randomised but the same on every resume.
 - Frozen code (`code_sha256`, set by `study3_make_tasks.py --freeze` after the smoke test). Any later code change is
   refused.
@@ -60,6 +60,8 @@ count can go above the ceiling.
 - 2 repeats are not independent samples.
 - `strict_success` agreed with the blinded review on only 76% of Study 2 runs (precision 0.70, recall 0.65): report
   the review alongside the checker.
+- The checker changed between Study 2 (v5) and Study 3 (v9): Study 3 checks replication of the *direction* of the
+  loop's effect, not Study 2's exact rates.
 
 ## How to run (one day, 3 workers)
 1. `experiments/run-study3-tasks.command` (no AI, about 30–90 min): finds the 10 hosts. The donors are already chosen.
