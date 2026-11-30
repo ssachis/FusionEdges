@@ -20,20 +20,17 @@ The main app also starts the optional connection service on port 8101. `zsh star
 
 Open **http://127.0.0.1:8000**. Click **Connect GitHub** to open GitHub directly. Sign in and, if repository access has not been granted, select repositories on GitHub. The sidebar refreshes automatically while you complete access; the two link fields remain available. You can hide the list and keep pasting links. The connection service uses port 8101 so repository previews cannot access its authenticated APIs. Restart any older server still displaying the replaced workspace before starting these commands.
 
-The original transfer flow is unchanged; selecting a private repository does not add authenticated cloning to that legacy flow. The separately implemented PR review workspace remains available at `http://127.0.0.1:8101/projects` as an optional secondary screen. Its transfer and publication flow is described below; it is not the default app or a required login step. Bringing its private-repository transfer and approval controls into the original result view remains follow-up work.
+There is one interface: the original app at `http://127.0.0.1:8000`. Port 8101 only runs the GitHub connection (sign-in, the repository list the app shows, and opening pull requests); it serves no pages of its own. Private repositories are not cloned with your sign-in yet.
 
 ## User flow
 
-1. Connect GitHub with a fine-grained token, or use GitHub App sign-in after one-time setup.
-2. In the **left sidebar**, select/add the repository that should receive changes. Targets must be writable; public and private targets are supported.
-3. Enter another person’s **public GitHub repository** and name a component. Optional instructions specify placement, props and host behavior to preserve.
-4. Confirm trust before running repository build scripts on this Mac. Private targets require separate consent before code is sent to the configured AI provider.
-5. The app pins source/donor commits, prepares the transfer in an account-owned local workspace, and records compatibility guidance, checks, screenshots and code diffs. No remote branch is created yet.
-6. Inspect the proposed diff, verification results and donor attribution. Missing checks remain unverified. Failed/unknown checks require explicit acknowledgement before a draft can be opened.
-7. **Approve & open draft PR** creates a `fusionedges/<component>-<id>` branch and a draft PR into the target’s default branch, normally `main`.
-8. Review CI and merge on GitHub when ready. FusionEdges never force-pushes, updates the default branch directly, or automatically merges.
+1. Click **Connect GitHub** (top right) and authorize FusionEdges for the repositories you want to change.
+2. Pick your site from the repository list under “Your site”, enter the donor repository and name a component.
+3. Run it. FusionEdges works out which donor file to bring and which of your files it replaces, and the agent repairs until every check passes (build, browser at two widths, the rest of the site kept, readable text, one copy).
+4. On the result, **Open pull request** becomes available only when every check passed. It creates a `fusionedges/<component>-<id>` branch and a draft PR into your default branch, with the checks and what the checker caught in the description.
+5. Review CI and merge on GitHub when ready. FusionEdges never force-pushes, updates the default branch directly, or merges.
 
-A new approval is required if local patch/check/report content changes. If the target default branch advanced since the integration started, regenerate against the latest commit. Partial publication can be retried; the app reuses its branch/PR rather than blindly pushing over an existing branch.
+If your default branch has new commits since the run, FusionEdges refuses to open the PR; run the integration again. Clicking twice returns the same PR. Changes to `.env` files, keys or `.github/` workflows block the PR.
 
 ## Option A: fine-grained token for the local demo
 
@@ -52,7 +49,7 @@ Public donor repositories are read anonymously so they do not need to be include
 
 Register a GitHub App with:
 
-- Homepage: `http://127.0.0.1:8101/projects`
+- Homepage: `http://127.0.0.1:8000/`
 - User authorization callback: `http://127.0.0.1:8101/auth/github/callback`
 - Repository **Contents** and **Pull requests** read/write permissions, plus required metadata access.
 - User authorization enabled. Install it on selected target repositories.

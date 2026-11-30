@@ -6,9 +6,10 @@ falling back to `next dev` when the build fails), opens it in Chromium and saves
     donors/<owner>__<repo>/desktop-nav.png, mobile-nav.png   the navbar crop, when one is found
 The 5 donors in the human spot-check go first. Resumable: finished donors are skipped. No AI calls.
 
-    python3 experiments/study-2/review/render_donors.py
+    python3 experiments/study-2/review/render_donors.py            (skips donors that already failed)
+    python3 experiments/study-2/review/render_donors.py --retry    (tries the failed ones again)
 """
-import json, os, shutil, signal, socket, subprocess, tempfile, time, urllib.request
+import json, os, shutil, signal, socket, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 
 REV = Path(__file__).resolve().parent
@@ -78,6 +79,8 @@ for i, url in enumerate(donors, 1):
     dest = OUT / tag
     if (dest / "desktop.png").exists():
         print(f"[{i}/{len(donors)}] {tag}: already rendered"); continue
+    if tag in status and "--retry" not in sys.argv:
+        print(f"[{i}/{len(donors)}] {tag}: skipped, failed before ({status[tag]}); add --retry to try again"); continue
     src = ROOT / "examples" / tag / commit.split("/")[0]
     if not src.is_dir():
         status[tag] = "source not in examples/"; print(f"[{i}/{len(donors)}] {tag}: source missing"); continue

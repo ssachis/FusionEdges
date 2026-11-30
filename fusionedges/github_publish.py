@@ -153,3 +153,75 @@ def publish(client,job,rec,plan,approved_digest,save):
     pr=found[0] if found else client.request('POST',prefix+'/pulls',{'title':plan['title'],'body':plan['body'],'head':branch,'base':plan['base'],'draft':True})
     state['pr']={k:pr.get(k) for k in ('number','html_url','draft','state')};save()
     return state['pr']
+
+
+# ---------------------------------------------------------------- PR from a finished run of the main interface
+RUN_ID=re.compile(r'^[0-9]{8}-[0-9]{6}-[a-z0-9-]{1,40}$')
+
+def run_ready(rec):
+    """Only a run whose every applicable check passed, which built, and which the browser check passed, may open a PR."""
+    c=rec.get('checks') or {}
+    if rec.get('status')!='done' or not (rec.get('options') or {}).get('component'):return 'Only a finished add-a-component run can open a pull request.'
+    if c.get('outcome')!='passed':return 'Every check must pass before FusionEdges opens a pull request.'
+    if (rec.get('build') or {}).get('ok') is not True:return 'The result must build before FusionEdges opens a pull request.'
+    if (rec.get('browser') or {}).get('pass') is not True or (rec.get('browser') or {}).get('skipped'):
+        return 'The browser check must pass (desktop and phone) before FusionEdges opens a pull request.'
+    return ''
+
+def run_job(client,public_client,rec,output_root):
+    """The publication record for a run: the user's writable repo at the exact commit the run started from, the donor
+    pinned by commit, and the run's starting copy exported next to its project (folder/source) for the diff."""
+    from .github_api import repo_name
+    from . import diffs
+    folder=Path(output_root)/rec['id'];project=Path(rec['project']).resolve()
+    if folder.resolve()!=project.parent:raise GitHubError('This run is not in the FusionEdges output folder.')
+    src,don=rec.get('source') or {},rec.get('donor') or {}
+    if not src.get('commit') or not str(src.get('url','')).startswith('https://github.com/'):
+        raise GitHubError('Pick your site from your GitHub repositories (not a folder) to open a pull request.')
+    if src.get('sub'):raise GitHubError('Pull requests for a subfolder of a repository are not supported yet.')
+    repo=client.repository(repo_name(src['url']),writable=True)
+    head=client.commit(repo['full_name'],repo['default_branch'])
+    if head['sha']!=src['commit']:
+        raise GitHubError(f"{repo['full_name']} has new commits on {repo['default_branch']} since this run. Run the integration again so the pull request matches.",409)
+    target={'repo':repo['full_name'],'id':repo['id'],'branch':repo['default_branch'],'sha':head['sha'],'tree':head['commit']['tree']['sha']}
+    dr=public_client.repository(repo_name(don.get('url','')))
+    donor={'repo':dr['full_name'],'url':dr['html_url'],'sha':don.get('commit') or '','subdir':don.get('sub') or '',
+           'license':public_client.license(dr['full_name'],don.get('commit') or dr['default_branch'])}
+    base=folder/'source'
+    if not base.is_dir():
+        tmp=folder/'source.tmp'
+        if tmp.exists():import shutil;shutil.rmtree(tmp)
+        tmp.mkdir();diffs._baseline(rec,project,tmp);tmp.replace(base)
+    state_path=folder/'publication.json'
+    state=json.loads(state_path.read_text()) if state_path.is_file() else {}
+    job={'id':re.sub(r'[^a-z0-9]','',rec['id'])[-10:],'component':(rec.get('options') or {}).get('component') or 'component',
+         'folder':str(folder),'target':target,'donor':donor,'publication':state}
+    return job,state_path
+
+def run_body_extra(rec):
+    """What the checker caught along the way, for the PR description."""
+    rounds=((rec.get('feedback_loop') or {}).get('loop') or {}).get('rounds') or []
+    caught=[r for r in rounds if r.get('failures')]
+    task=rec.get('auto_task') or {}
+    lines=[]
+    if task.get('host_file'):
+        lines+=['','## Task',f"FusionEdges picked the files itself: donor `{safe_md(task.get('donor_file') or '?')}` replaces `{safe_md(task['host_file'])}`"
+                +(f", which {len(task.get('rendered_in') or [])} file(s) render." if task.get('rendered_in') else '.')]
+    if rounds:
+        lines+=['','## Feedback loop',f"Passed every check in round {len(rounds)} of up to {((rec.get('feedback_loop') or {}).get('loop') or {}).get('max_rounds',6)}."]
+        for r in caught:lines.append(f"- Round {r.get('round')}: the checker failed {', '.join('`'+safe_md(f)+'`' for f in r['failures'])}; the agent was told exactly what to fix.")
+    return '\n'.join(lines)
+
+def publish_run(client,public_client,rec,output_root):
+    """Open a draft PR for a run that passed. Idempotent: a repeated click returns the same PR."""
+    reason=run_ready(rec)
+    if reason:raise GitHubError(reason,409)
+    job,state_path=run_job(client,public_client,rec,output_root)
+    if job['publication'].get('pr'):return job['publication']['pr']
+    plan=review(job,rec)
+    plan['body']=plan['body'].replace('\n## Verification',run_body_extra(rec)+'\n\n## Verification',1)
+    plan['body']=plan['body'].replace('The user reviewed the local diff before publication.','Opened from FusionEdges after every check passed.')
+    if not plan['can_publish']:raise GitHubError('No publishable change, or a protected file (.env, workflows, keys) changed. Review it locally first.')
+    def save():
+        tmp=state_path.with_suffix('.tmp');tmp.write_text(json.dumps(job['publication'],indent=2));tmp.chmod(0o600);tmp.replace(state_path)
+    return publish(client,job,rec,plan,plan['digest'],save)

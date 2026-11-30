@@ -1,4 +1,5 @@
-"""HTTP boundary for the GitHub product workspace; legacy lab remains separate."""
+"""GitHub connection service (port 8101): sign-in, the repository picker the main interface embeds, and opening a
+PR for a run that passed. Tokens stay in this process; generated sites are never served from this origin."""
 from __future__ import annotations
 import json
 import mimetypes
@@ -6,26 +7,26 @@ import urllib.parse
 from pathlib import Path
 from .github_auth import Sessions
 from .github_api import Client,GitHubError
-from .github_projects import Projects
+from . import github_publish, paths
 
 class Product:
     def __init__(self,origin,root):
         from .github_setup import Registration, load_config
         load_config(root)
-        self.origin=origin;self.sessions=Sessions(origin);self.projects=Projects(root)
+        self.origin=origin;self.sessions=Sessions(origin);self.publish_lock=__import__('threading').Lock()
         self.registration=Registration(origin,root)
 
 
 def handle(handler):
     parsed=urllib.parse.urlparse(handler.path);path=parsed.path
     if not getattr(handler.server, 'github_workspace', False):
-        if path.startswith(('/api/github/', '/auth/github/')) or path in ('/projects', '/picker'):
+        if path.startswith(('/api/github/', '/auth/github/')) or path == '/picker':
             handler._send(b'{"error":"Start the optional GitHub connection service on port 8101."}', 'application/json', 404)
             return True
         return False
-    public=path in ('/','/projects','/projects.js','/projects.css','/picker','/picker.js','/picker.css','/github-setup','/auth/github/start','/auth/github/connect','/auth/github/installed','/auth/github/callback','/auth/github/register/callback')
+    public=path in ('/','/projects','/picker','/picker.js','/picker.css','/setup.css','/github-setup','/auth/github/start','/auth/github/connect','/auth/github/installed','/auth/github/callback','/auth/github/register/callback')
     if path=='/api/status':return False
-    if path=='/lab' and handler.command=='GET':
+    if path in ('/','/projects','/lab') and handler.command=='GET':   # one interface: the main app on :8000
         handler._send(b'','text/plain',303,{'Location':'http://127.0.0.1:8000/'})
         return True
     if not public and not path.startswith('/api/github/'):
@@ -42,8 +43,8 @@ def handle(handler):
                 'Set-Cookie':product.sessions.cookie(setup_session),'Cache-Control':'no-store','Referrer-Policy':'no-referrer',
                 'Content-Security-Policy':"default-src 'self'; script-src 'none'; form-action https://github.com; frame-ancestors 'none'; base-uri 'none'"})
             return True
-        if handler.command=='GET' and path in ('/','/projects','/projects.js','/projects.css','/picker','/picker.js','/picker.css','/github-setup'):
-            file={'/':'projects.html','/projects':'projects.html','/projects.js':'projects.js','/projects.css':'projects.css','/picker':'picker.html','/picker.js':'picker.js','/picker.css':'picker.css','/github-setup':'github-setup.html'}[path]
+        if handler.command=='GET' and path in ('/picker','/picker.js','/picker.css','/setup.css'):
+            file={'/picker':'picker.html','/picker.js':'picker.js','/picker.css':'picker.css','/setup.css':'setup.css'}[path]
             p=Path(__file__).parent/'static'/file
             headers={'X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer',
                      'Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://avatars.githubusercontent.com; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'"}
@@ -99,26 +100,19 @@ def handle(handler):
                 product.sessions.disconnect(session);new=product.sessions.from_cookie('',create=True);respond(product.sessions.public(new),s=new);return True
         product.sessions.require(session)
         if path=='/api/github/repositories' and handler.command=='GET':respond({'repositories':Client(session['token']).repositories(session['kind'])});return True
-        if path=='/api/github/projects':
-            if handler.command=='GET':respond({'projects':product.projects.list(session)});return True
-            if handler.command=='POST':respond(product.projects.add(session,str(params.get('repo',''))),201);return True
+        # /api/github/runs/<run id>/publish: open a draft PR for a main-interface run whose every check passed
         parts=path.split('/')
-        # /api/github/projects/<project>/jobs[/<job>[/review|publish|artifact/...]]
-        if len(parts)>=6 and parts[3]=='projects' and parts[5]=='jobs':
-            pid=parts[4]
-            if len(parts)==6:
-                if handler.command=='GET':respond({'jobs':product.projects.jobs(session,pid)});return True
-                if handler.command=='POST':respond(product.projects.start(session,pid,params),202);return True
-            jid=parts[6]
-            if len(parts)==7 and handler.command=='GET':respond(product.projects.public(product.projects.job(session,pid,jid)));return True
-            if len(parts)==8 and parts[7]=='review' and handler.command=='GET':respond(product.projects.review(session,pid,jid));return True
-            if len(parts)==8 and parts[7]=='publish' and handler.command=='POST':respond(product.projects.publish(session,pid,jid,params));return True
-            if len(parts)>=9 and parts[7]=='artifact' and handler.command=='GET':
-                rel=urllib.parse.unquote('/'.join(parts[8:]));p=product.projects.artifact(session,pid,jid,rel)
-                extra={'X-Content-Type-Options':'nosniff'}
-                if p.suffix=='.zip':extra['Content-Disposition']='attachment; filename="component-integration.zip"'
-                handler._send(p.read_bytes(),mimetypes.guess_type(str(p))[0] or 'application/octet-stream',extra=extra);return True
-        raise GitHubError('Workspace endpoint not found.',404)
+        if len(parts)==6 and parts[3]=='runs' and parts[5]=='publish' and handler.command=='POST':
+            rid=parts[4]
+            if not github_publish.RUN_ID.fullmatch(rid):raise GitHubError('Run not found.',404)
+            run_file=paths.OUTPUT/rid/'run.json'
+            if not run_file.is_file():raise GitHubError('Run not found.',404)
+            rec=json.loads(run_file.read_text())
+            if rec.get('id')!=rid:raise GitHubError('Run not found.',404)
+            with product.publish_lock:
+                pr=github_publish.publish_run(Client(session['token']),Client(),rec,paths.OUTPUT)
+            respond({'pr':pr});return True
+        raise GitHubError('Endpoint not found.',404)
     except ConnectionError:
         handler.close_connection=True
         return True

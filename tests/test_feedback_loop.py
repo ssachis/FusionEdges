@@ -386,3 +386,86 @@ class BlockParserTest(unittest.TestCase):
             llm.CUSTOM.clear()
             os.environ.pop("FUSIONEDGES_PROVIDERS", None)
             shutil.rmtree(tmp, ignore_errors=True)
+
+
+class NodeBuiltinDeps(unittest.TestCase):
+    def test_node_builtins_are_not_missing_deps(self):
+        import re
+        from fusionedges import checks
+        code = "import path from 'path'\nimport { readFileSync } from 'node:fs'\nimport fs from 'fs/promises'\nimport x from 'lodash'\n"
+        found = {checks._pkg_name(m.group(1) or m.group(2)) for m in checks._IMPORT_PKG.finditer(code)}
+        missing = sorted(found - {"react"} - checks.BUILTIN_PKGS - {"@"})
+        missing = [m for m in missing if not m.startswith(("@/", "~/", "node:"))]
+        assert missing == ["lodash"]
+        assert {"path", "fs", "url", "crypto"} <= checks.NODE_BUILTINS
+
+
+class SingleCountsRenderSites(unittest.TestCase):
+    def _site(self, home):
+        import tempfile
+        from pathlib import Path
+        d = Path(tempfile.mkdtemp())
+        (d / "src/Component").mkdir(parents=True)
+        (d / "package.json").write_text('{"dependencies":{"react":"18"}}')
+        (d / "src/App.jsx").write_text("import Navbar from './Component/Navbar'\nimport Home from './Component/Home'\n"
+                                        "export default function App(){return <><Navbar /><Home/></>}\n")
+        (d / "src/Component/Navbar.jsx").write_text("export default function Navbar(){return <nav>x</nav>}\n")
+        (d / "src/Component/Home.jsx").write_text(home)
+        return d
+
+    def test_root_and_page_both_render_navbar(self):
+        from fusionedges import checks
+        site = self._site("import Navbar from './Navbar'\nexport default function Home(){return <div><Navbar /></div>}\n")
+        single = checks.component_checks(site, site, "navbar", {"ok": True}, "react-vite")["checks"]["single"]
+        self.assertIs(single["pass"], False)
+        self.assertIn("src/Component/Home.jsx", single["missing"][0])
+
+    def test_section_header_in_page_is_not_a_second_navbar(self):
+        from fusionedges import checks
+        site = self._site("import SectionHeader from './SectionHeader'\nexport default function Home(){return <SectionHeader/>}\n")
+        (site / "src/Component/SectionHeader.jsx").write_text("export default function SectionHeader(){return <h2/>}\n")
+        single = checks.component_checks(site, site, "navbar", {"ok": True}, "react-vite")["checks"]["single"]
+        self.assertIs(single["pass"], True)
+
+
+class KeptHostContent(unittest.TestCase):
+    def test_gutted_page_fails_and_navbar_rewrite_does_not(self):
+        import shutil, tempfile
+        from pathlib import Path
+        from fusionedges import checks
+        src = Path(tempfile.mkdtemp()); (src / "src").mkdir()
+        (src / "package.json").write_text('{"dependencies":{"react":"18"}}')
+        page = "export default function Home(){\n" + "".join(f"  const a{i} = {i};\n" for i in range(40)) + "  return <div/>\n}\n"
+        (src / "src/Home.jsx").write_text(page)
+        (src / "src/Navbar.jsx").write_text(page.replace("Home", "Navbar"))
+        out = Path(tempfile.mkdtemp()) / "o"; shutil.copytree(src, out)
+        (out / "src/Navbar.jsx").write_text("export default function Navbar(){return <nav/>}\n")   # own component: allowed
+        self.assertIs(checks.component_checks(src, out, "navbar", {"ok": True}, "")["checks"]["kept"]["pass"], True)
+        (out / "src/Home.jsx").write_text("export default function Home(){return <h1>Home Page</h1>}\n")
+        kept = checks.component_checks(src, out, "navbar", {"ok": True}, "")["checks"]["kept"]
+        self.assertIs(kept["pass"], False)
+        self.assertIn("src/Home.jsx", kept["missing"][0])
+
+    def test_output_label_is_stripped_from_file_paths(self):
+        from fusionedges import agents
+        m = agents._BLOCK.search("<<<FILE output:src/App.jsx>>>\nx\n<<<END>>>")
+        import re
+        self.assertEqual(re.sub(r"^(?:output|source):", "", m.group(1)), "src/App.jsx")
+
+
+class KeptHostCss(unittest.TestCase):
+    def test_removed_keyframes_and_classes_still_used_fail(self):
+        import shutil, tempfile
+        from pathlib import Path
+        from fusionedges import checks
+        src = Path(tempfile.mkdtemp()); (src / "src").mkdir()
+        (src / "package.json").write_text('{"dependencies":{"react":"18"}}')
+        (src / "src/index.css").write_text("@keyframes fadeIn{from{opacity:0}to{opacity:1}}\n.chip{color:red}\n.unused{color:blue}\n.dark{x:1}\n")
+        (src / "src/Home.jsx").write_text('export default function H(){return <div className="animate-[fadeIn_1s] chip dark:bg-black"><button/></div>}\n')
+        out = Path(tempfile.mkdtemp()) / "o"; shutil.copytree(src, out)
+        (out / "src/index.css").write_text("body{margin:0}\n")
+        kept = checks.component_checks(src, out, "navbar", {"ok": True}, "")["checks"]["kept"]
+        self.assertIs(kept["pass"], False)
+        joined = " ".join(kept["missing"])
+        self.assertIn("'fadeIn'", joined); self.assertIn("'chip'", joined)
+        self.assertNotIn("'unused'", joined); self.assertNotIn("'dark'", joined)   # dark:bg-black is a variant, not the class

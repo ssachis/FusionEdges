@@ -118,3 +118,15 @@ class SidewaysBaselineTest(unittest.TestCase):
         self.assertTrue(any("sideways" in p for p in browser.problems(res)))
         base = {"viewports": {"mobile": {"sideways": True}}}
         self.assertFalse(any("sideways" in p for p in browser.problems(res, base)))
+
+
+class LowContrastProblem(unittest.TestCase):
+    def test_unreadable_navbar_text_is_a_problem_unless_the_original_had_it(self):
+        from fusionedges import browser
+        vp = {"found": True, "links": ["Home", "About"], "hidden": [], "text": 500, "height": 60,
+              "low_contrast": [{"text": "Folio Motion", "ratio": 1.35}]}
+        res = {"component": "navbar", "viewports": {"desktop": vp}}
+        probs = browser.problems(res, None, "navbar")
+        self.assertTrue(any("nearly unreadable" in p and "Folio Motion" in p for p in probs), probs)
+        base = {"viewports": {"desktop": {"low_contrast": [{"text": "Folio Motion", "ratio": 1.2}]}}}
+        self.assertFalse(any("unreadable" in p for p in browser.problems(res, base, "navbar")))

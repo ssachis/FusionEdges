@@ -28,23 +28,35 @@ class HTTPTests(unittest.TestCase):
         try:
             with self.browser.open(req) as r:return r.status,json.loads(r.read())
         except urllib.error.HTTPError as e:return e.code,json.loads(e.read())
-    def test_credentials_not_echoed_and_projects_are_session_bound(self):
-        status,session=self.call('/api/github/session');self.assertEqual(status,200)
-        self.assertEqual(self.call('/api/github/projects')[0],401)
-        with patch.object(Client,'profile',return_value={'id':7,'login':'tester'}):
-            status,connected=self.call('/api/github/token',{'token':TOKEN},session['csrf'])
-        self.assertEqual(status,200);self.assertNotIn(TOKEN,json.dumps(connected));self.assertNotEqual(connected['csrf'],session['csrf'])
-        meta={'id':9,'full_name':'tester/site','private':False,'default_branch':'main','html_url':'https://github.com/tester/site','permissions':{'push':True}}
-        with patch.object(Client,'repository',return_value=meta):
-            status,project=self.call('/api/github/projects',{'repo':'tester/site'},connected['csrf'])
-        self.assertEqual(status,201);self.assertEqual(self.call('/api/github/projects')[1]['projects'][0]['id'],project['id'])
-        self.assertEqual(self.call('/api/github/disconnect',{},connected['csrf'])[0],200)
-        self.assertEqual(self.call('/api/github/projects')[0],401)
+    def test_credentials_not_echoed_and_run_publish_is_session_bound(self):
+        out=Path(self.temp.name)/'output';out.mkdir()
+        rid='20261111-202717-prompt';(out/rid).mkdir()
+        (out/rid/'run.json').write_text(json.dumps({'id':rid,'status':'done','options':{'component':'navbar'},'checks':{'outcome':'partial'}}))
+        with patch.object(paths,'OUTPUT',out):
+            status,session=self.call('/api/github/session');self.assertEqual(status,200)
+            self.assertEqual(self.call('/api/github/runs/'+rid+'/publish',{},session['csrf'])[0],401)
+            with patch.object(Client,'profile',return_value={'id':7,'login':'tester'}):
+                status,connected=self.call('/api/github/token',{'token':TOKEN},session['csrf'])
+            self.assertEqual(status,200);self.assertNotIn(TOKEN,json.dumps(connected));self.assertNotEqual(connected['csrf'],session['csrf'])
+            self.assertEqual(self.call('/api/github/runs/../../etc/publish',{},connected['csrf'])[0],404)
+            self.assertEqual(self.call('/api/github/runs/20990101-000000-none/publish',{},connected['csrf'])[0],404)
+            status,body=self.call('/api/github/runs/'+rid+'/publish',{},connected['csrf'])
+            self.assertEqual(status,409);self.assertIn('Every check must pass',body['error'])
+            self.assertEqual(self.call('/api/github/runs/'+rid+'/publish',{},'wrong-csrf')[0],403)
+            self.assertEqual(self.call('/api/github/disconnect',{},connected['csrf'])[0],200)
+    def test_green_workspace_is_gone(self):
+        opener=urllib.request.build_opener(type('NoRedirect',(urllib.request.HTTPRedirectHandler,),{'redirect_request':lambda *a,**k:None}))
+        for path in ['/','/projects']:
+            with self.assertRaises(urllib.error.HTTPError) as e:opener.open(self.origin+path)
+            self.assertEqual(e.exception.code,303);self.assertEqual(e.exception.headers['Location'],'http://127.0.0.1:8000/')
+        for path in ['/projects.js','/projects.css','/api/github/projects']:
+            with self.assertRaises(urllib.error.HTTPError) as e:self.browser.open(self.origin+path)
+            self.assertIn(e.exception.code,(401,404))
     def test_token_login_rejects_cross_origin_even_with_csrf(self):
         _,s=self.call('/api/github/session')
         self.assertEqual(self.call('/api/github/token',{'token':TOKEN},s['csrf'],'https://evil.example')[0],403)
     def test_product_has_csp_and_setup_route(self):
-        for path in ['/projects','/github-setup']:
+        for path in ['/github-setup']:
             with self.browser.open(self.origin+path) as response:
                 self.assertIn("frame-ancestors 'none'",response.headers['Content-Security-Policy'])
                 self.assertEqual(response.status,200)

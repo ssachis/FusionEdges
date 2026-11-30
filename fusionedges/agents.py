@@ -543,12 +543,12 @@ def apply_blocks(text: str, ws: Workspace) -> dict:
     """Apply FILE / DELETE / COPY blocks to the output workspace."""
     res = {"written": [], "deleted": [], "copied": [], "errors": []}
     for m in _BLOCK.finditer(text):
-        path, body = m.group(1).strip().strip("`"), m.group(2)
+        path, body = re.sub(r"^(?:(?:output|source):|path/relative/to/output/)", "", m.group(1).strip().strip("`")), m.group(2)   # echoed context labels
         body = re.sub(r"^```[\w-]*\n|\n```\s*$", "", body)  # models sometimes wrap content in fences
         r = ws.run("write_file", {"path": path, "content": body + ("\n" if not body.endswith("\n") else "")})
         (res["written"] if r.startswith("wrote") else res["errors"]).append(path if r.startswith("wrote") else f"{path}: {r}")
     for m in _DELETE.finditer(text):
-        r = ws.run("delete_file", {"path": m.group(1).strip()})
+        r = ws.run("delete_file", {"path": re.sub(r"^(?:(?:output|source):|path/relative/to/output/)", "", m.group(1).strip())})
         (res["deleted"] if r.startswith("deleted") else res["errors"]).append(m.group(1).strip() if r.startswith("deleted") else r)
     for m in _COPYB.finditer(text):
         r = ws.run("copy_asset", {"from_repo": m.group(1), "source": m.group(2).strip(), "destination": m.group(3).strip()})

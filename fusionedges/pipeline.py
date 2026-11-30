@@ -22,6 +22,7 @@ from pathlib import Path
 from . import adaptive, browser, compare, diffs, memory, metrics, paths, port, rag, records, store
 from .agents import fit_to_limit, report_markdown, run_edit_agent, run_oneshot, run_report_agent
 from .checks import component_checks, run_checks
+from .prompts import default_prompt
 from .repos import fetch
 from .scanner import scan
 from .preview import run_script
@@ -186,6 +187,15 @@ def run(params: dict, log=print, stage=lambda *a: None, run_id: str | None = Non
         rec["facts"] = sc["facts"]
         (folder / "facts.json").write_text(json.dumps(sc, indent=1))
         stage("scan", "done", f"source: {rec['source_framework']} · donor: {rec['donor_framework']} · {len(sc['facts'])} facts")
+        # Automatic task: with the generic component prompt, say exactly which donor file to bring and which host file
+        # to replace (Study 2 wrote this by hand per pair). A user-written prompt is left exactly as given.
+        if component and params.get("auto_task", True) and prompt.strip() == default_prompt(False, False, component).strip():
+            from . import autotask
+            task_plan = autotask.plan(source.path, donor.path, component)
+            prompt = autotask.instruction(task_plan) + "\n\n" + prompt
+            rec["prompt"], rec["auto_task"] = prompt, task_plan
+            log(f"[task] donor {component}: {task_plan['donor_file'] or '(not found)'} -> replaces {task_plan['host_file'] or '(none: add once in the layout)'}"
+                + (f", rendered by {len(task_plan['rendered_in'])} file(s)" if task_plan["rendered_in"] else ""))
         save()
 
         report, report_usage = None, None

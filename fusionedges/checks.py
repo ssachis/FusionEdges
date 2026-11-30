@@ -211,7 +211,14 @@ _HOOKS = re.compile(r"\b(useState|useEffect|useRef|useContext|useReducer|useLayo
                     r"useSearchParams)\s*\(|\bon[A-Z][a-zA-Z]+\s*=\s*\{")
 _BROWSER = re.compile(r"\b(window\.|document\.|localStorage\b|sessionStorage\b|navigator\.)")
 _IMPORT_PKG = re.compile(r"""^\s*import\s[^'"]*?['"]([^'"./][^'"]*)['"]|^\s*import\s+['"]([^'"./][^'"]*)['"]""", re.M)
-BUILTIN_PKGS = {"react", "react-dom", "next"}
+# Node's built-in modules (node:module builtinModules, Node 22) never appear in package.json.
+NODE_BUILTINS = {
+    "assert", "async_hooks", "buffer", "child_process", "cluster", "console", "constants", "crypto", "dgram",
+    "diagnostics_channel", "dns", "domain", "events", "fs", "http", "http2", "https", "inspector", "module", "net",
+    "os", "path", "perf_hooks", "process", "punycode", "querystring", "readline", "repl", "stream", "string_decoder",
+    "sys", "timers", "tls", "trace_events", "tty", "url", "util", "v8", "vm", "wasi", "worker_threads", "zlib",
+}
+BUILTIN_PKGS = {"react", "react-dom", "next"} | NODE_BUILTINS
 
 
 def _pkg_name(spec: str) -> str:
@@ -255,10 +262,14 @@ def donor_identifiers(donor: Path, component: str, source: Path) -> list:
     return sorted(n for n in names if not re.search(r"\b%s\b" % re.escape(n), own))
 
 
-CHECKS_VERSION = 5   # v2 (2026-10-27 pilot review): reachability for 'rendered', camelCase words for 'single',
+CHECKS_VERSION = 9   # v2 (2026-10-27 pilot review): reachability for 'rendered', camelCase words for 'single',
                      # adapted donor code (its distinctive strings) counts for 'donor_code'
                      # v3: the site's own scripts still find the classes/ids they look up (host-script-coupling)
                      # v4: optional 'browser' check (browser.py) when Playwright is available
+                     # v6: Node built-in modules (path, fs, url, ...) are not missing dependencies
+                     # v7: 'single' also fails when the root AND a page it renders both render the component
+                     # v8: 'kept': other host pages/components must not lose over half their code or be deleted
+                     # v9: 'kept' also fails when host CSS (keyframes, classes, --vars) still used by the site is removed
 ENTRIES = ("src/index.js", "src/index.jsx", "src/index.tsx", "src/main.jsx", "src/main.tsx", "src/main.js",
            "app/layout.tsx", "app/layout.jsx", "app/layout.js", "src/app/layout.tsx", "src/app/layout.jsx",
            "src/app/layout.js", "pages/_app.tsx", "pages/_app.jsx", "pages/_app.js", "src/pages/_app.tsx",
@@ -279,6 +290,28 @@ def _is_role(name: str, words: set) -> bool:
     """NavBar, Navbar, SiteHeader, MobileNav count as a navbar; Navigate, NavLink, HeaderLink do not."""
     w = _camel_words(name)
     return bool(w) and (name.lower() in words or w[-1] in words or "".join(w[-2:]) in words)
+
+
+def _strip_comments(src: str) -> str:
+    return re.sub(r"\{/\*.*?\*/\}|/\*.*?\*/|//[^\n]*", "", src or "", flags=re.S)
+
+
+def _rendered_imports(files: dict, path: str) -> list:
+    """(ComponentName, file) for each local import of `path` that `path` renders as JSX (<Home/>, element={<Home />})."""
+    src = _strip_comments(files.get(path, ""))
+    used = set(re.findall(r"<([A-Z]\w*)", src))
+    out = []
+    for m in re.finditer(r"""import\s+([A-Z]\w*)\s+from\s+['"](\.{1,2}/[^'"]+)['"]""", src):
+        name, spec = m.group(1), m.group(2)
+        if name not in used:
+            continue
+        base = str((Path(path).parent / spec)).replace("\\", "/")
+        base = "/".join(x for x in __import__("posixpath").normpath(base).split("/") if x != ".")
+        for cand in [base] + [base + e for e in (".jsx", ".tsx", ".js", ".ts")] + [base + "/index" + e for e in (".jsx", ".tsx", ".js", ".ts")]:
+            if cand in files:
+                out.append((name, cand))
+                break
+    return out
 
 
 def _camel_words(name: str) -> list:
@@ -329,6 +362,60 @@ def component_checks(source: Path, out: Path, component: str, build: dict, frame
 
     res["changed"] = {"label": "Something was added", "value": f"{len(added_code)} new, {len(touched) - len(added_code)} changed files",
                       "missing": [], "pass": bool(touched)}
+
+    # v8: the rest of the site survives. Replacing a navbar must not gut or delete the host's other pages/components
+    # (seen 2026-11-11: an agent "fixed" a doubled navbar by replacing every page with a placeholder, and passed).
+    if kw:
+        _roles = [{"nav", "navbar", "navigation", "header", "topbar", "appbar", "menubar", "menu"},
+                  {"footer", "bottombar"}, {"sidebar", "drawer", "sidenav"}, {"hero", "banner", "jumbotron"}]
+        _words = next((r for r in _roles if kw.replace(" ", "") in r), {kw.replace(" ", "")})
+        def _own_component(rel):
+            stem = Path(rel).name.split(".")[0]
+            camel = "".join(w[:1].upper() + w[1:] for w in re.split(r"[-_ ]+", stem) if w)
+            return _is_role(camel, _words)
+        lines = lambda t: sum(1 for l in (t or "").splitlines() if l.strip())
+        lost = []
+        for rel, old in before.items():
+            if Path(rel).suffix not in code_exts or _own_component(rel) or lines(old) < 30:
+                continue
+            new = after.get(rel)
+            if new is None:
+                lost.append(f"{rel}: deleted ({lines(old)} lines)")
+            elif lines(new) < 0.5 * lines(old):
+                lost.append(f"{rel}: {lines(old)} -> {lines(new)} lines")
+        # CSS the site defines and still uses must survive: keyframes, classes and custom properties that disappear
+        # from every stylesheet while the site's own code still names them (seen 2026-11-11: index.css rewritten,
+        # Home.jsx's fadeIn/fadeInUp/float animations silently dead; a still screenshot looks fine).
+        def _css_names(texts):
+            names = set()
+            for t in texts:
+                t = re.sub(r"/\*.*?\*/", "", t, flags=re.S)
+                names |= {("keyframes", n) for n in re.findall(r"@keyframes\s+([\w-]+)", t)}
+                names |= {("var", n) for n in re.findall(r"(--[\w-]+)\s*:", t)}
+                names |= {("class", n) for n in re.findall(r"(?<![\w-])\.([A-Za-z_][\w-]*)(?=[^{}]*\{)", t)}
+            return names
+        style_before = [t for r, t in before.items() if Path(r).suffix in STYLE]
+        style_after = [t for r, t in after.items() if Path(r).suffix in STYLE]
+        host_code = " ".join(t for r, t in after.items() if Path(r).suffix in code_exts and r in before)
+        class_tokens = set()   # tokens inside className="..." / class='...' / className={`...`} / cn(...) / clsx(...)
+        for m in re.finditer(r"""class(?:Name)?\s*=\s*(?:"([^"]*)"|'([^']*)'|\{\s*`([^`]*)`)|\b(?:clsx|cn|classNames|twMerge)\(([^)]*)\)""", host_code):
+            for t in re.split(r"[\s'\"`,]+", next(g for g in m.groups() if g is not None)):
+                class_tokens.add(t)
+        for kind, n in sorted(_css_names(style_before) - _css_names(style_after)):
+            if kind == "class":
+                used = n in class_tokens
+            else:   # keyframes: animate-[fadeIn_...], animation: fadeIn ...; vars: var(--x)
+                used = bool(re.search(r"(?<![A-Za-z0-9-])%s(?![A-Za-z0-9-])" % re.escape(n), host_code))   # '_' ends a name in animate-[fadeIn_1s]
+            if used:
+                lost.append(f"CSS {'animation' if kind == 'keyframes' else kind} '{n}' removed but still used by the site")
+        # stray copies: a new file whose path ENDS with an existing site file's path (path/relative/to/output/src/Home.jsx,
+        # output:src/App.jsx) duplicates the site somewhere it is never used; it pollutes the PR.
+        existing = [r for r in before if "/" in r]
+        for r in after:
+            if r not in before and any(r.endswith("/" + e) or r.endswith(":" + e) for e in existing):
+                lost.append(f"stray copy of a site file: {r}")
+        res["kept"] = {"label": "The rest of the site is kept", "value": f"{len(lost)} page(s)/component(s) gutted or deleted" if lost else "intact",
+                       "missing": lost, "pass": not lost}
 
     # the donor's own component (by name) must be in the output, not just any change that makes the build pass
     idents = donor_identifiers(donor, component, source) if donor else []
@@ -425,8 +512,25 @@ def component_checks(source: Path, out: Path, component: str, build: dict, frame
         for p in roots_files:
             tags |= {m.group(1) for m in re.finditer(r"<([A-Z]\w*)", after[p])
                      if _is_role(m.group(1), words)}
-        res["single"] = {"label": f"Only one {component} on the page", "value": ", ".join(sorted(tags)) or "none in layout/home",
-                         "missing": sorted(tags) if len(tags) > 1 else [], "pass": None if not tags else len(tags) == 1}
+        # v7: also count render SITES. A root (App.jsx, layout) that renders the navbar AND a page it renders
+        # (Home.jsx via <Route element={<Home/>}>) that renders it again shows two navbars on one page.
+        tag_re = lambda src: [m.group(1) for m in re.finditer(r"<([A-Z]\w*)", _strip_comments(src)) if _is_role(m.group(1), words)]
+        in_roots = sum(len(tag_re(after[p])) for p in roots_files)
+        doubled = []
+        for p in roots_files:
+            for page, rel in _rendered_imports(after, p):
+                if _is_role(page, words) or rel in roots_files:
+                    continue
+                same = sorted(set(tag_re(after.get(rel, ""))) & tags)   # the SAME component, not e.g. SectionHeader
+                if same and in_roots >= 1:
+                    doubled.append(f"{rel} renders {', '.join(same)} and {p} renders it too")
+        missing = sorted(tags) if len(tags) > 1 else []
+        missing += sorted(set(doubled))
+        value = ", ".join(sorted(tags)) or "none in layout/home"
+        if doubled:
+            value += f"; rendered twice on {len(set(doubled))} page(s)"
+        res["single"] = {"label": f"Only one {component} on the page", "value": value,
+                         "missing": missing, "pass": None if not (tags or doubled) else not missing}
 
     # the site's own scripts (e.g. jQuery in public/) look up classes/ids; losing them breaks the page at runtime,
     # which the build cannot see. The scanner found these selectors before the run, for both conditions alike.

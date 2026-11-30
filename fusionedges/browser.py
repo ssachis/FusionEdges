@@ -56,7 +56,39 @@ PROBE = r"""
   // a bug on desktop when they outnumber the visible ones
   const hidden = bar ? [...bar.querySelectorAll('a')].filter(a => !vis(a))
     .map(a => (a.textContent || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ')).filter(Boolean) : [];
+  // text in the bar that is nearly unreadable against what is behind it (WCAG contrast < 2:1; the guideline is 3:1)
+  const cv = document.createElement('canvas'); cv.width = cv.height = 1; const cx = cv.getContext('2d', {willReadFrequently: true});
+  const rgb = c => {   // any CSS colour (rgb, oklab, oklch, color(), named) -> {r,g,b,a}, via the browser's own canvas
+    if (!c || c === 'transparent') return {r: 0, g: 0, b: 0, a: 0};
+    const m = c.match(/^rgba?\(([^)]+)\)$/);
+    if (m) { const v = m[1].split(/[ ,/]+/).filter(Boolean).map(Number); return {r: v[0], g: v[1], b: v[2], a: v.length > 3 ? v[3] : 1}; }
+    cx.clearRect(0, 0, 1, 1); cx.fillStyle = '#000'; cx.fillStyle = c; cx.fillRect(0, 0, 1, 1);
+    const d = cx.getImageData(0, 0, 1, 1).data; return d[3] ? {r: d[0], g: d[1], b: d[2], a: d[3] / 255} : {r: 0, g: 0, b: 0, a: 0}; };
+  const lum = c => { const f = x => { x /= 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); };
+    return 0.2126 * f(c.r) + 0.7152 * f(c.g) + 0.0722 * f(c.b); };
+  const backdrop = el => {   // blend translucent backgrounds up to the first opaque one; null if an image/gradient is in the way
+    const layers = [];
+    for (let e = el; e; e = e.parentElement) { const s = getComputedStyle(e);
+      if (s.backgroundImage && s.backgroundImage !== 'none') return null;
+      const c = rgb(s.backgroundColor); if (c && c.a > 0) { layers.push(c); if (c.a >= 0.99) break; } }
+    let out = {r: 255, g: 255, b: 255, a: 1};
+    if (layers.length && layers[layers.length - 1].a >= 0.99) out = layers.pop();
+    else { const html = rgb(getComputedStyle(document.documentElement).backgroundColor); if (html && html.a >= 0.99) out = html; }
+    for (let i = layers.length - 1; i >= 0; i--) { const c = layers[i];
+      out = {r: c.r * c.a + out.r * (1 - c.a), g: c.g * c.a + out.g * (1 - c.a), b: c.b * c.a + out.b * (1 - c.a), a: 1}; }
+    return out; };
+  const lowContrast = [];
+  if (bar) for (const el of bar.querySelectorAll('*')) {
+    if (!vis(el)) continue;
+    const own = [...el.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent.trim()).join(' ').trim();
+    if (!own) continue;
+    const s = getComputedStyle(el), fg = rgb(s.color), bg = backdrop(el);
+    if (!fg || !bg || fg.a < 0.5 || (s.webkitTextFillColor && s.webkitTextFillColor !== s.color && rgb(s.webkitTextFillColor) && rgb(s.webkitTextFillColor).a < 0.1)) continue;
+    const [hi, lo] = [lum(fg), lum(bg)].sort((a, b) => b - a), ratio = (hi + 0.05) / (lo + 0.05);
+    if (ratio < 2) lowContrast.push({text: own.slice(0, 40), ratio: Math.round(ratio * 100) / 100});
+  }
   return {
+    low_contrast: lowContrast.slice(0, 10),
     found: !!bar,
     hidden: [...new Set(hidden)].slice(0, 30),
     tag: bar ? bar.tagName.toLowerCase() : null,
@@ -206,6 +238,13 @@ def problems(result: dict, baseline: dict | None = None, component: str = "navba
                            f"({', '.join(v['hidden'][:5])}); only {', '.join(v.get('links', [])) or 'nothing'} is visible.")
             elif result.get("component") != "footer" and vp == "mobile" and not v.get("links"):
                 out.append(f"On {label} the {name} has no visible link or menu button.")
+            low = v.get("low_contrast") or []
+            base_vp_early = ((baseline or {}).get("viewports") or {}).get(vp) or {}
+            base_low = {x.get("text") for x in base_vp_early.get("low_contrast", [])}
+            low = [x for x in low if x.get("text") not in base_low]
+            if v.get("found") and low:
+                out.append(f"On {label} the {name}'s text is nearly unreadable against its background: "
+                           + ", ".join(f"'{x['text']}' ({x['ratio']}:1)" for x in low[:3]) + " (needs at least 3:1).")
             if result.get("component") != "footer" and v.get("found") and (v.get("height") or 0) > 160:
                 out.append(f"On {label} the {name} is {v['height']}px tall: it is probably unstyled.")
         base_vp = ((baseline or {}).get("viewports") or {}).get(vp) or {}

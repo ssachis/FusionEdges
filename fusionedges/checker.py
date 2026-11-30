@@ -38,7 +38,8 @@ HINTS = {
     "deps": ("Code imports packages that package.json does not declare. Add each one to dependencies with a version "
              "compatible with the host, or remove the import and implement that part without it."),
     "assets": "Images the component uses do not exist. Copy them into public/ (or next to the file) or remove the reference.",
-    "single": "More than one copy of the component is rendered. Remove the site's old one so exactly one remains.",
+    "kept": "You removed or gutted the site's own pages/components (listed below). Restore their original content exactly and change ONLY the navigation: remove the old navbar usage, do not replace pages with placeholders. For a removed CSS animation/class/variable: put the site's original definition back in its stylesheet and add the donor's styles alongside it. Delete any stray copy (<<<DELETE path>>>).",
+    "single": "More than one copy of the component is rendered. Remove the site's old one so exactly one remains; if both the app root (App.jsx/layout) and the pages render it, keep it in ONE place only (listed below).",
     "router": "Router code from another setup was left in. Use the host's own routing (or plain links) instead.",
     "use_client": 'Files using hooks or event handlers in a Next.js app need "use client" as their first line.',
     "browser_api": "window/document is used while rendering. Move it into useEffect or guard it with typeof window.",
@@ -108,7 +109,7 @@ def verify(project, source, component: str, framework: str, *, donor=None, facts
 
 def feedback_text(v: dict, component: str = "component") -> str:
     """What the agent is told after a failed round, in plain words, most important first."""
-    order = ["build", "controlled_target", "changed", "donor_code", "mounted", "deps", "assets", "single", "router",
+    order = ["build", "controlled_target", "changed", "donor_code", "mounted", "deps", "assets", "kept", "single", "router",
              "use_client", "browser_api", "css_import", "host_scripts", "browser"]
     fs = sorted(v["failures"], key=lambda f: order.index(f["key"]) if f["key"] in order else len(order))
     lines = [f"The {component} is NOT done yet. {len(fs)} check(s) fail:"]

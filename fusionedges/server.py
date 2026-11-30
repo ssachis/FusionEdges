@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import mimetypes
 import platform
 import shutil
@@ -251,6 +252,11 @@ class Handler(BaseHTTPRequestHandler):
             if not llm.configured() and params.get("mode") not in ("port", "adaptive"):
                 return self._json({"error": "No AI key is set. Export GROQ_API_KEY, GEMINI_API_KEY, ANTHROPIC_API_KEY "
                                             "or OPENAI_API_KEY in the terminal and restart the server."}, 400)
+            if params.get("mode") == "loop":   # the product default: agent + checker feedback until every check passes
+                params["edit"] = "loop" if params.get("add_component") else params.get("edit")
+                params["mode"] = "prompt"
+            elif params.get("mode") == "prompt" and not params.get("edit"):
+                params["edit"] = "oneshot"   # "Agent alone" stays the research baseline
             params["mode"] = params.get("mode") if params.get("mode") in ("report", "history", "port", "port-ai", "port-report", "port-report-memory", "adaptive") else "prompt"
             job = Job(params["mode"])
             JOBS[job.id] = job

@@ -309,6 +309,7 @@ table.adh td small{display:block;color:var(--muted);font-size:12px}
 .ghpanel b{display:block;font:700 15px var(--sans);margin-bottom:4px}
 .ghpanel p{margin:6px 0}
 button.ghost:disabled{opacity:.55;cursor:not-allowed}
+.pr-note{align-self:center;font:500 13px var(--sans);color:var(--bad, #b42318)}
 @media (max-width:760px){.top{flex-wrap:wrap}.topright{justify-content:flex-start}.ghpanel{left:0;right:auto}}
 
 /* why */
@@ -469,7 +470,7 @@ button.ghost:disabled{opacity:.55;cursor:not-allowed}
   <section class="hero">
     <div>
       <h1>Borrow a component from any repo.</h1>
-      <p class="lede">Rules port it to fit your site, the AI fixes only what is left, then it builds and checks the result.</p>
+      <p class="lede">An agent fits it to your site. A checker builds it, opens it in a browser and sends back every problem until nothing is broken. Then it opens a pull request.</p>
     </div>
     <div class="stage" id="stage" role="img" aria-label="A navbar moves from the donor site into your site and replaces its header" title="Click to replay">
       <div class="win donor"><div class="bar"><i></i><i></i><i></i></div>
@@ -508,9 +509,12 @@ button.ghost:disabled{opacity:.55;cursor:not-allowed}
           <button type="button" class="chip" data-c="sidebar">sidebar</button>
         </div>
       </div>
-      <div class="auto-route"><b>Automatic assignment</b><span>Rules → compatibility check & repair → agent, only when needed.</span></div>
+      <div class="auto-route"><b>Agent + checker</b><span>The agent writes it; the checker builds, opens it in a browser and sends back every problem until all checks pass.</span></div>
       <details class="research-modes"><summary>Research comparison modes</summary>      <div class="seg" role="tablist" aria-label="Experiment condition">
-        <button type="button" role="tab" aria-selected="true" data-mode="adaptive">
+        <button type="button" role="tab" aria-selected="true" data-mode="loop">
+          <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M20 9a8 8 0 1 0 1 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Agent + checker<small>repairs until every check passes</small></span></button>
+        <button type="button" role="tab" aria-selected="false" data-mode="adaptive">
           <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 13h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           <span>Automatic<small>rules → compatibility → agent</small></span></button>
         <button type="button" role="tab" aria-selected="false" data-mode="report">
@@ -572,8 +576,9 @@ button.ghost:disabled{opacity:.55;cursor:not-allowed}
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let mode = "adaptive", prompts = {}, edited = false, poll = null;
+let mode = "loop", prompts = {}, edited = false, poll = null;
 const EXPLAIN = {
+  loop: "FusionEdges picks the donor file and the file it replaces. The agent writes the change; the checker builds it, opens it at desktop and phone width and checks the rest of your site survived, then sends every problem back until all checks pass (up to 6 rounds).",
   adaptive: "FusionEdges chooses the approach and tells you if it changes. Results that cannot be verified remain marked for review.",
   prompt: "The agent gets the component's code and your prompt, nothing else.",
   report: "A compatibility report is written first (what breaks, where it mounts, what to change), then sent to the agent with the same code.",
@@ -598,9 +603,9 @@ document.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
   mode = b.dataset.mode;
   document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x === b));
   $("#explain").textContent = EXPLAIN[mode];
-  $("#go").textContent = mode === "adaptive" ? "Integrate component" : "Run comparison";
+  $("#go").textContent = mode === "loop" ? "Integrate component" : "Run comparison";
 });
-$("#explain").textContent = EXPLAIN.adaptive;
+$("#explain").textContent = EXPLAIN.loop;
 $("#go").textContent = "Integrate component";
 
 $("#stage").onclick = () => { const f = $("#flyer"), o = document.querySelector(".nav.old");
@@ -652,7 +657,7 @@ function routingHtml(events,status){
     if(phases.length && phases[phases.length-1].label===label){phases[phases.length-1].reasons.push(...reasons);}
     else phases.push({label,reasons:[...reasons]});
   }
-  if(!phases.length)return '<p class="tag">Assignment pending — inspecting the repositories first.</p>';
+  if(!phases.length)return '';   // only the automatic (adaptive) mode assigns approaches
   const current=phases[phases.length-1], terminal=notes[notes.length-1];
   return `<div class="assignment-card"><b>${terminal ? esc(labels[terminal.route]) : "Assigned: "+esc(current.label)}</b>${phases.length>1?'<p class="tag">Approach changed: '+phases.map(p=>esc(p.label)).join(' → ')+'</p>':''}<ol>${phases.map((p,i)=>`<li><strong>${i+1}. ${esc(p.label)}</strong><span>${[...new Set(p.reasons)].map(esc).join('; ')}</span></li>`).join('')}</ol>${terminal?'<p class="tag">'+(terminal.reasons||[]).map(esc).join('; ')+'</p>':''}</div>`;
 }
@@ -742,7 +747,7 @@ function render(rec){
       <button class="ghost" onclick="openFolder('${esc(rec.id)}/project')">Show in Finder</button>
       <a class="ghost" href="/output/${id}/project.zip">Download .zip</a>
       <a class="ghost" href="/output/${id}/" target="_blank" rel="noopener">All run files</a>
-      <button class="ghost" disabled title="Coming soon: connect GitHub to open a pull request with this result" aria-disabled="true"><svg viewBox="0 0 16 16" aria-hidden="true" width="15" height="15"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg> Open pull request <em class="soon">soon</em></button>
+      ${prButton(rec)}
     </div>
     <div class="path">${esc(rec.project)}</div>
     <div class="cmd">cd "${esc(rec.project)}"\nnpm install && ${run}</div>
@@ -765,6 +770,35 @@ function render(rec){
   askAboutRun(rec);
 }
 
+const GH_SVG = `<svg viewBox="0 0 16 16" aria-hidden="true" width="15" height="15"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>`;
+function prReady(rec){
+  const c = rec.checks || {};
+  if (rec.status !== "done" || !(rec.options || {}).component) return "Only a finished add-a-component run can open a pull request.";
+  if (c.outcome !== "passed") return "Every check must pass before FusionEdges opens a pull request.";
+  if (!(rec.build && rec.build.ok === true)) return "The result must build first.";
+  if (!(rec.browser && rec.browser.pass === true && !rec.browser.skipped)) return "The browser check must pass first.";
+  if (!/^https:\/\/github\.com\//.test((rec.source || {}).url || "")) return "Pick your site from your GitHub repositories to open a pull request.";
+  return "";
+}
+function prButton(rec){
+  const why = prReady(rec);
+  if (why) return `<button class="ghost" disabled title="${esc(why)}" aria-disabled="true">${GH_SVG} Open pull request</button>`;
+  return `<button class="ghost pr" data-run="${esc(rec.id)}" onclick="openPR('${esc(rec.id)}', this)" title="Opens a draft pull request on a new branch of ${esc(rec.source.label || rec.source.url)}. Nothing is merged.">${GH_SVG} Open pull request</button><span class="pr-note" data-run-note="${esc(rec.id)}"></span>`;
+}
+function openPR(rid, btn){
+  const note = document.querySelector(`[data-run-note="${CSS.escape(rid)}"]`);
+  const sent = window.fusionedgesOpenPR && window.fusionedgesOpenPR(rid);
+  if (sent === "connect") { if (note) note.textContent = "Connect GitHub (top right), then click again."; return; }
+  btn.disabled = true; btn.lastChild.textContent = " Opening pull request…"; if (note) note.textContent = "";
+}
+function prResult(d){
+  const btn = document.querySelector(`button.pr[data-run="${CSS.escape(d.run || "")}"]`), note = document.querySelector(`[data-run-note="${CSS.escape(d.run || "")}"]`);
+  if (!btn) return;
+  if (d.pr && /^https:\/\/github\.com\//.test(d.pr.html_url || "")) {
+    const a = document.createElement("a"); a.className = "ghost main"; a.href = d.pr.html_url; a.target = "_blank"; a.rel = "noopener";
+    a.innerHTML = GH_SVG + " View draft pull request #" + esc(String(d.pr.number || "")); btn.replaceWith(a); if (note) note.textContent = "";
+  } else { btn.disabled = false; btn.lastChild.textContent = " Open pull request"; if (note) note.textContent = d.error || "Could not open the pull request."; }
+}
 async function runIt(rid, btn){
   const w = window.open("about:blank", "_blank");
   btn.disabled = true; btn.textContent = "Starting… (installs packages the first time)";
@@ -793,7 +827,7 @@ async function loadHistory(){
   $("#history").innerHTML = shown.map(r => {
     const [w, c] = OUTCOME[r.outcome] || [r.status === "error" ? "Error" : (r.outcome || r.status), r.status === "error" ? "bad" : "meh"];
     return `<button class="run" data-id="${esc(r.id)}"><span class="when">${esc((r.created||"").replace("T"," ").slice(5,16))}</span>
-      <span class="what"><span class="mode ${r.mode !== "prompt" ? "rep" : ""}" style="margin:0 8px 0 0">${{report: "with report", history: "report + history", port: "FusionEdges rules", "port-ai": "FusionEdges"}[r.mode] || "agent alone"}</span><b>${esc(r.component || "")}</b><span>${esc(r.source)} ← ${esc(r.donor)}</span></span>
+      <span class="what"><span class="mode ${r.mode !== "prompt" || r.edit === "loop" ? "rep" : ""}" style="margin:0 8px 0 0">${r.mode === "prompt" && r.edit === "loop" ? "agent + checker" : {report: "with report", history: "report + history", port: "FusionEdges rules", "port-ai": "FusionEdges", adaptive: "automatic"}[r.mode] || "agent alone"}</span><b>${esc(r.component || "")}</b><span>${esc(r.source)} ← ${esc(r.donor)}</span></span>
       <span class="pill ${c}">${esc(w)}${r.score ? " · " + esc(r.score) : ""}</span></button>`; }).join("")
     + (j.runs.length > 5 ? `<button type="button" class="ghost seeall" id="seeall" aria-expanded="${showAllRuns}">${showAllRuns ? "Show fewer" : `See all ${j.runs.length} runs`}</button>` : "");
   const sa = $("#seeall"); if (sa) sa.onclick = () => { showAllRuns = !showAllRuns; loadHistory(); };
@@ -1011,7 +1045,7 @@ async function askAboutRun(rec){
   const row = a.rows.find(r => r.prompt_run === rec.id || r.report_run === rec.id);
   if ($("#askbox") !== box) return;
   if (!row) {
-    box.innerHTML = `<p class="tag" style="margin:12px 0 0">To find out whether the report helps, run the same task in the ${rec.mode === "prompt" ? "Agent + report" : "Agent alone"} tab too.</p><div id="lessonbox"></div>`;
+    box.innerHTML = (rec.options || {}).edit === "loop" ? `<div id="lessonbox"></div>` : `<p class="tag" style="margin:12px 0 0">To find out whether the report helps, run the same task in the ${rec.mode === "prompt" ? "Agent + report" : "Agent alone"} tab too.</p><div id="lessonbox"></div>`;
     loadProposed([rec.id]);
     return;
   }
@@ -1364,6 +1398,10 @@ window.addEventListener("hashchange", route);
     b.querySelector("span").textContent="Connecting…";
     picker.src="http://127.0.0.1:8101/picker?watch=1&attempt="+Date.now();
   }
+  window.fusionedgesOpenPR = rid => {
+    if (!connected) { connectGithub(); return "connect"; }
+    picker.contentWindow.postMessage({type: "fusionedges-open-pr", run: rid}, "http://127.0.0.1:8101"); return "sent";
+  };
   window.addEventListener("message", e => {
     if(e.origin !== "http://127.0.0.1:8101" || e.source !== picker.contentWindow) return;
     if(e.data?.type === "fusionedges-connected") {if(!e.data.connected) connected=false; if(!e.data.connected){closeRepos();repositoryNames=[];repoToggle.classList.add("hidden");sourceInput.parentElement.classList.remove("has-repos");repoSelect.replaceChildren();} b.querySelector("span").textContent=e.data.connected ? (repositoryNames.length ? "GitHub connected" : "Loading repos…") : (authWindow && !authWindow.closed ? "Connecting…" : "Connect GitHub");}
@@ -1373,6 +1411,7 @@ window.addEventListener("hashchange", route);
       sourceInput.parentElement.classList.toggle("has-repos",!!repositoryNames.length);
       if(!repositoryNames.length)closeRepos();
     }
+    if(e.data?.type === "fusionedges-pr") {prResult(e.data);return;}
     if(e.data?.type === "fusionedges-ready") {connected=true;b.querySelector("span").textContent="GitHub connected";connectionNotice("");if(authWindow && !authWindow.closed){authWindow.close();sourceInput.focus();openRepos();}}
     if(e.data?.type === "fusionedges-error") {connectionNotice(e.data.message || "GitHub connection could not finish. Please try again.");}
     if(e.data?.type === "fusionedges-repository" && /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(e.data.repo)) {
