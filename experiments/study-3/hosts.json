@@ -1,0 +1,324 @@
+{
+ "tried": {
+  "michaeljlucas/portfolio": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "martinfiscina/react-vite-project": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "mesinkasir/cuteblogreact": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/mesinkasir/cuteblogreact/tree/b06cd281e108b8d3c656b76f2753644774ff3405",
+   "build": "react-scripts",
+   "nav_file": "src/Nav.js",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Cute Blog \ud83e\udd73\")",
+      "text": "Cute Blog \ud83e\udd73"
+     },
+     {
+      "selector": "h3:has-text(\"Cuteblog React \u270f\ufe0f\")",
+      "text": "Cuteblog React \u270f\ufe0f"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "tanusingh15/React": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "pixelcave/tailkit-starter-kit-react": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "Saikumararava/PortfolioReact": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "ntustRay/todo-list-react-vite": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "alexflorez64/actividad-npm-react-vite": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "boqn/portfolio": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "OmkarParhad88/Portfolio-vite-react": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/OmkarParhad88/Portfolio-vite-react/tree/36b5ae1a501cffc402d78e4a046b0a8651a60b6d",
+   "build": "vite",
+   "nav_file": "src/components/Navbar/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"OmkarParhad\")",
+      "text": "OmkarParhad"
+     },
+     {
+      "selector": "h2:has-text(\"My Skills\")",
+      "text": "My Skills"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "Koetbullar-Droide/refcard-05-react-vite": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "Shubhradeepp/react-portfolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/Shubhradeepp/react-portfolio/tree/51151bdf0a87b8aa4833c4671e76bc03b180589e",
+   "build": "vite",
+   "nav_file": "src/components/Navbar/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h3:has-text(\"What I work on\")",
+      "text": "What I work on"
+     },
+     {
+      "selector": "h3:has-text(\"Languages\")",
+      "text": "Languages"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "nehap557/react-website": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "enternal-L/Personal-Website": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "reactjs/uk.react.dev": {
+   "ok": false,
+   "why": "uses Next.js"
+  },
+  "shaurya14shah-art/football-simulator": {
+   "ok": false,
+   "why": "build: hunks/node.js:33268:153)\n    at async CAC.<anonymous> (file:///private/tmp/fe-study3/shaurya14shah-art__football-simulator/node_modules/vite/dist/node/cli.js:778:3) {\n  errors: [Getter/Setter]\n}\u001b[39m\n",
+   "built": true
+  },
+  "riizuki/riizuki.github.io": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/riizuki/riizuki.github.io/tree/eef342bf015e722b7756c3672da936bab502b0af",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h2:has-text(\"Not whatthe code says.What the userremembers.\")",
+      "text": "Not whatthe code says.What the userremembers."
+     },
+     {
+      "selector": "h2:has-text(\"Selected work\")",
+      "text": "Selected work"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "aniflax/Domex-Kids": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "kumaritesh654321/personal-website": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "adhokshajas/testReactWebsite": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "KareemGamal8/tastybite-react-website": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/KareemGamal8/tastybite-react-website/tree/621ece6feef7bc561aa3669ae490a42b27063306",
+   "build": "vite",
+   "nav_file": "src/components/Header.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Find your next favorite meal\")",
+      "text": "Find your next favorite meal"
+     },
+     {
+      "selector": "h3:has-text(\"Featured Recipes\")",
+      "text": "Featured Recipes"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "Aznar-7/Mi_Portfolio": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "sahitya1903/portfolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/sahitya1903/portfolio/tree/c1eeb87b3b320a76adfdf2a13410a56761878c72",
+   "build": "vite",
+   "nav_file": "src/components/layout/navbar/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Hey, I'm Sahitya..\")",
+      "text": "Hey, I'm Sahitya.."
+     },
+     {
+      "selector": "h2:has-text(\"Projects that ship value..\")",
+      "text": "Projects that ship value.."
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "radhika2326/moco-react-website": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/radhika2326/moco-react-website/tree/01d0527bd00ed64550fe886befaac02f01e4cfda",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Design Your Dream Modular Kitchen with MOCO\")",
+      "text": "Design Your Dream Modular Kitchen with MOCO"
+     },
+     {
+      "selector": "h2:has-text(\"Where Modularity Meets Modern Living\")",
+      "text": "Where Modularity Meets Modern Living"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "bhavyasachula/PortfolioReact": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "OpenCodeChicago/hacktoberfest-2025-frontend": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "AmankwahJohn/Portfolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/AmankwahJohn/Portfolio/tree/baa4612ed4200778f93ccd5a3af4c5f30c83bbae",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Hi, I'm John Adjei Amankwah\")",
+      "text": "Hi, I'm John Adjei Amankwah"
+     },
+     {
+      "selector": "h2:has-text(\"About Me\")",
+      "text": "About Me"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "msckolw/Teroment": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "urmc-cornell/urmc-website": {
+   "ok": false,
+   "why": "first page shows 0 usable headings (need 2)",
+   "built": true
+  },
+  "AjayKumar-AK1761/react-protofolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/AjayKumar-AK1761/react-protofolio/tree/207dbc96b11694f01dd2d36a989bbb7ae87c3b30",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Ajay P\")",
+      "text": "Ajay P"
+     },
+     {
+      "selector": "h2:has-text(\"About Me\")",
+      "text": "About Me"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "noahdondacasagrande-glitch/react-vite-revisao": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "hk-vk/portfolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/hk-vk/portfolio/tree/31dec985d7a17d7e0c2e408c3a4e384490edbb15",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"HARIKRISHNAN\")",
+      "text": "HARIKRISHNAN"
+     },
+     {
+      "selector": "h2:has-text(\"EXPERIENCE\")",
+      "text": "EXPERIENCE"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  }
+ }
+}
