@@ -3,6 +3,7 @@
 # Checks the new loop-fresh arm end to end on this Mac before spending the quota. Its run is named "smoke-study3" and
 # never counts as evidence. Run AFTER run-study3-tasks.command and BEFORE freezing.
 source ~/.zshrc 2>/dev/null   # Gemini keys (GEMINI_API_KEY_1..3 / GEMINI_API_KEY) live there
+[[ -f ~/.fusionedges-keys ]] && source ~/.fusionedges-keys   # private key file (chmod 600), never in the repo
 cd "$(dirname "$0")/.."
 export FUSIONEDGES_HOME="$PWD"
 if [[ -z "${GEMINI_API_KEY:-${GEMINI_API_KEY_1:-}}" ]]; then echo "NO_KEY: set GEMINI_API_KEY in ~/.zshrc"; exit 1; fi

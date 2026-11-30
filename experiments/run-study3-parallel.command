@@ -4,6 +4,7 @@
 # Keys: GEMINI_API_KEY_1, GEMINI_API_KEY_2, GEMINI_API_KEY_3 in ~/.zshrc (missing ones fall back to GEMINI_API_KEY).
 # First: run-study3-tasks.command, run-study3-smoke.command, then python3 experiments/study3_make_tasks.py --freeze
 source ~/.zshrc 2>/dev/null   # Gemini keys (GEMINI_API_KEY_1..3 / GEMINI_API_KEY) live there
+[[ -f ~/.fusionedges-keys ]] && source ~/.fusionedges-keys   # private key file (chmod 600), never in the repo
 cd "$(dirname "$0")/.."
 export FUSIONEDGES_HOME="$PWD"
 if ! grep -q '"status": "frozen"' experiments/study-3-fresh.json 2>/dev/null; then echo "Study 3 is not frozen yet: run python3 experiments/study3_make_tasks.py --freeze first."; exit 1; fi
