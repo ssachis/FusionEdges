@@ -142,6 +142,57 @@ class LoopTest(Base):
         self.assertIn("scrolls sideways", rec.requests[1][0]["text"])
 
 
+class FreshStartTest(Base):
+    """loop-fresh (Debugging Decay Index): same failing checks k rounds in a row -> reset to the host, resend round 1."""
+    def _git_baseline(self):
+        import subprocess
+        g = ["git", "-c", "user.name=t", "-c", "user.email=t@t", "-c", "init.defaultBranch=main"]
+        subprocess.run(g + ["init", "-q"], cwd=self.project, check=True)
+        subprocess.run(g + ["add", "-A"], cwd=self.project, check=True)
+        subprocess.run(g + ["commit", "-q", "-m", "FusionEdges baseline"], cwd=self.project, check=True)
+
+    def test_resets_and_resends_the_first_request_after_a_repeated_failure(self):
+        self._git_baseline()
+        stray = "<<<FILE src/stray.js>>>\nexport const x = 1;\n<<<END>>>\n"
+        rec = Recorder(stray + answer(NAV_WITH_ICONS), answer(NAV_WITH_ICONS), answer(NAV_OK))
+        fake_llm.install(("fake", rec))
+        res = loop.run_loop("Add the navbar", HOST, DONOR, self.project, {"source": {"framework": "vite"}, "donor": {},
+                            "facts": []}, lambda m: None, self.verify_with(browser_ok), "navbar", rounds=6,
+                            rounds_dir=self.tmp / "rounds", fresh_after=2)
+        self.assertTrue(res["loop"]["passed"])
+        self.assertEqual(res["loop"]["rounds_used"], 3)
+        self.assertEqual(res["loop"]["fresh_starts"], 1)
+        self.assertEqual(rec.requests[2][0]["text"], rec.requests[0][0]["text"])   # round 3 = the round-1 request
+        self.assertNotIn("CURRENT FILES YOU WROTE", rec.requests[2][0]["text"])
+        self.assertFalse((self.project / "src/stray.js").exists(), "reset must remove files from the failed attempt")
+        self.assertEqual([r_["attempt"] for r_ in res["loop"]["rounds"]], [1, 1, 2])
+
+    def test_plain_loop_never_restarts(self):
+        self._git_baseline()
+        rec = Recorder(answer(NAV_WITH_ICONS), answer(NAV_WITH_ICONS), answer(NAV_OK))
+        fake_llm.install(("fake", rec))
+        res = loop.run_loop("Add the navbar", HOST, DONOR, self.project, {"source": {"framework": "vite"}, "donor": {},
+                            "facts": []}, lambda m: None, self.verify_with(browser_ok), "navbar", rounds=6,
+                            rounds_dir=self.tmp / "rounds")
+        self.assertEqual(res["loop"]["fresh_starts"], 0)
+        self.assertIn("CURRENT FILES YOU WROTE", rec.requests[2][0]["text"])
+
+    def test_different_failures_do_not_trigger_a_restart(self):
+        self._git_baseline()
+        calls = {"n": 0}
+
+        def browser_alternating(project, component, shots=None, base=None, contract=None):
+            calls["n"] += 1
+            bad = calls["n"] % 2 == 1
+            return {"skipped": False, "problems": ["blank page"] if bad else [], "pass": not bad, "viewports": {}}
+        rec = Recorder(answer(NAV_WITH_ICONS), answer(NAV_OK), answer(NAV_OK))
+        fake_llm.install(("fake", rec))
+        res = loop.run_loop("Add the navbar", HOST, DONOR, self.project, {"source": {"framework": "vite"}, "donor": {},
+                            "facts": []}, lambda m: None, self.verify_with(browser_alternating), "navbar", rounds=6,
+                            rounds_dir=self.tmp / "rounds", fresh_after=2)
+        self.assertEqual(res["loop"]["fresh_starts"], 0)
+
+
 class ImageRefusalTest(Base):
     def test_request_is_retried_without_screenshots_when_refused(self):
         seen = []
