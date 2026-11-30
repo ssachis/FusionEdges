@@ -1,0 +1,3371 @@
+{
+ "made": "2026-11-30",
+ "queries": [
+  "nextjs portfolio language:TypeScript pushed:2026-11-06..2026-11-29 fork:false archived:false",
+  "next.js website language:TypeScript pushed:2026-11-06..2026-11-29 fork:false archived:false",
+  "nextjs landing page language:TypeScript pushed:2026-11-06..2026-11-29 fork:false archived:false"
+ ],
+ "seed": 261130,
+ "order": [
+  {
+   "full_name": "dev-zyrushiyao/portfolio-v3",
+   "pushed_at": "2026-11-18T06:09:20Z",
+   "size_kb": 5170
+  },
+  {
+   "full_name": "Shramkoweb/Portfolio",
+   "pushed_at": "2026-11-24T17:08:09Z",
+   "size_kb": 69823
+  },
+  {
+   "full_name": "heywood-dev/website",
+   "pushed_at": "2026-11-29T21:48:05Z",
+   "size_kb": 13059
+  },
+  {
+   "full_name": "eddedd88/nextjs-template",
+   "pushed_at": "2026-11-13T14:11:51Z",
+   "size_kb": 3597
+  },
+  {
+   "full_name": "robertying/thursday",
+   "pushed_at": "2026-11-29T00:30:37Z",
+   "size_kb": 1652
+  },
+  {
+   "full_name": "okeken/nextjs-saas-landing",
+   "pushed_at": "2026-11-21T18:19:21Z",
+   "size_kb": 5416
+  },
+  {
+   "full_name": "bulwarkmail/website",
+   "pushed_at": "2026-11-29T15:18:48Z",
+   "size_kb": 124930
+  },
+  {
+   "full_name": "jhancock532/bristol-social-groups",
+   "pushed_at": "2026-11-21T14:01:10Z",
+   "size_kb": 13764
+  },
+  {
+   "full_name": "DeibydBarragan/portfolio",
+   "pushed_at": "2026-11-19T03:53:25Z",
+   "size_kb": 18252
+  },
+  {
+   "full_name": "KaranJayakumar/portfolio",
+   "pushed_at": "2026-11-06T06:48:20Z",
+   "size_kb": 621
+  },
+  {
+   "full_name": "Himkush1414/manik-portfolio",
+   "pushed_at": "2026-11-28T05:03:54Z",
+   "size_kb": 65209
+  },
+  {
+   "full_name": "matteodante/portfolio-cockpit",
+   "pushed_at": "2026-11-28T22:55:08Z",
+   "size_kb": 263780
+  },
+  {
+   "full_name": "chasecee/chasecee.com",
+   "pushed_at": "2026-11-30T00:50:49Z",
+   "size_kb": 33568
+  },
+  {
+   "full_name": "pc-Blog/lxpavilion",
+   "pushed_at": "2026-11-13T08:53:17Z",
+   "size_kb": 3741608
+  },
+  {
+   "full_name": "Harding-Labs/landing-page",
+   "pushed_at": "2026-11-09T20:50:41Z",
+   "size_kb": 21123
+  },
+  {
+   "full_name": "alirezasafaei-dev/auditsystems",
+   "pushed_at": "2026-11-30T15:57:02Z",
+   "size_kb": 2553
+  },
+  {
+   "full_name": "sarozpradhan64/React-Next-Portfolio",
+   "pushed_at": "2026-11-21T01:48:50Z",
+   "size_kb": 10597
+  },
+  {
+   "full_name": "hajdu-patrik/3D-Printer-Slicer-Website",
+   "pushed_at": "2026-11-26T20:54:57Z",
+   "size_kb": 2786
+  },
+  {
+   "full_name": "Dinusha-Fernando/Portfolio-website",
+   "pushed_at": "2026-11-26T17:57:59Z",
+   "size_kb": 15281
+  },
+  {
+   "full_name": "johnrathgeber/website",
+   "pushed_at": "2026-11-14T15:03:33Z",
+   "size_kb": 25411
+  },
+  {
+   "full_name": "hhimanish/dhruvsatya",
+   "pushed_at": "2026-11-06T13:39:14Z",
+   "size_kb": 138624
+  },
+  {
+   "full_name": "Soccerbeats/weddingwebsite",
+   "pushed_at": "2026-11-07T15:15:43Z",
+   "size_kb": 1257506
+  },
+  {
+   "full_name": "fathiranugrahh/kick-avenue",
+   "pushed_at": "2026-11-08T11:04:23Z",
+   "size_kb": 451
+  },
+  {
+   "full_name": "tamjidul04/Marketing_Portfolio",
+   "pushed_at": "2026-11-28T21:18:33Z",
+   "size_kb": 4911
+  },
+  {
+   "full_name": "chaibuilder/core",
+   "pushed_at": "2026-11-30T00:58:52Z",
+   "size_kb": 13801
+  },
+  {
+   "full_name": "NyLaurent/Portfolio",
+   "pushed_at": "2026-11-09T11:42:31Z",
+   "size_kb": 31795
+  },
+  {
+   "full_name": "maahir-garg/opportunity-radar-web",
+   "pushed_at": "2026-11-10T11:15:50Z",
+   "size_kb": 299
+  },
+  {
+   "full_name": "rawjrk/gvfsashgawt-next",
+   "pushed_at": "2026-11-26T00:32:17Z",
+   "size_kb": 2499
+  },
+  {
+   "full_name": "contentful/template-ecommerce-webapp-nextjs",
+   "pushed_at": "2026-11-30T11:29:05Z",
+   "size_kb": 1969
+  },
+  {
+   "full_name": "gadingnst/gading.dev",
+   "pushed_at": "2026-11-23T01:26:06Z",
+   "size_kb": 42180
+  },
+  {
+   "full_name": "Profit-HQ/QDoge-website",
+   "pushed_at": "2026-11-27T06:01:01Z",
+   "size_kb": 64130
+  },
+  {
+   "full_name": "ramou1/portfolio",
+   "pushed_at": "2026-11-28T00:59:08Z",
+   "size_kb": 95859
+  },
+  {
+   "full_name": "jeffjadulco/jeffjadulco.com",
+   "pushed_at": "2026-11-09T17:52:39Z",
+   "size_kb": 4759
+  },
+  {
+   "full_name": "Unbound224/Unbound-site",
+   "pushed_at": "2026-11-24T15:16:49Z",
+   "size_kb": 4668
+  },
+  {
+   "full_name": "tpservicesca/tp-pavers",
+   "pushed_at": "2026-11-23T00:51:38Z",
+   "size_kb": 197121
+  },
+  {
+   "full_name": "Samuel3945/pagemerchantai",
+   "pushed_at": "2026-11-18T00:34:43Z",
+   "size_kb": 273
+  },
+  {
+   "full_name": "debajit13/portfolio-next",
+   "pushed_at": "2026-11-24T13:59:32Z",
+   "size_kb": 3076
+  },
+  {
+   "full_name": "singhteekam/BloggerSpace",
+   "pushed_at": "2026-11-14T02:18:51Z",
+   "size_kb": 10652
+  },
+  {
+   "full_name": "The-BlackShadoww/landing",
+   "pushed_at": "2026-11-08T16:33:35Z",
+   "size_kb": 325
+  },
+  {
+   "full_name": "LuC-9/custom-portfolio",
+   "pushed_at": "2026-11-19T19:53:34Z",
+   "size_kb": 75791
+  },
+  {
+   "full_name": "teddymalhan/NextPortfolio",
+   "pushed_at": "2026-11-06T02:02:35Z",
+   "size_kb": 15323
+  },
+  {
+   "full_name": "nathan20021/summer-portfolio",
+   "pushed_at": "2026-11-24T23:36:59Z",
+   "size_kb": 33495
+  },
+  {
+   "full_name": "bohd4nx/app-landing",
+   "pushed_at": "2026-11-08T23:38:02Z",
+   "size_kb": 1543
+  },
+  {
+   "full_name": "adanac-alpine/adanac-website",
+   "pushed_at": "2026-11-29T03:31:19Z",
+   "size_kb": 3782
+  },
+  {
+   "full_name": "mylesberueda/portfolio",
+   "pushed_at": "2026-11-28T05:20:55Z",
+   "size_kb": 49340
+  },
+  {
+   "full_name": "KelvinYou/portfolio-website",
+   "pushed_at": "2026-11-29T00:57:32Z",
+   "size_kb": 84244
+  },
+  {
+   "full_name": "cisdeli/cisdeli.github.io",
+   "pushed_at": "2026-11-06T08:40:03Z",
+   "size_kb": 80528
+  },
+  {
+   "full_name": "saeedkolivand/saeed-kolivand-portfolio",
+   "pushed_at": "2026-11-28T16:52:46Z",
+   "size_kb": 42675
+  },
+  {
+   "full_name": "sijomonps/sijomonps.github.io",
+   "pushed_at": "2026-11-28T07:17:59Z",
+   "size_kb": 17882
+  },
+  {
+   "full_name": "langohk2025/website",
+   "pushed_at": "2026-11-26T09:15:22Z",
+   "size_kb": 32775
+  },
+  {
+   "full_name": "oseeshogun/Mon-portfolio",
+   "pushed_at": "2026-11-14T22:36:20Z",
+   "size_kb": 2212
+  },
+  {
+   "full_name": "neiljosephdelrosario/neiljoseph-portfolio",
+   "pushed_at": "2026-11-12T10:06:51Z",
+   "size_kb": 1038634
+  },
+  {
+   "full_name": "ocasc/website",
+   "pushed_at": "2026-11-27T09:04:45Z",
+   "size_kb": 3952
+  },
+  {
+   "full_name": "95tuanle/portfolio",
+   "pushed_at": "2026-11-17T12:20:19Z",
+   "size_kb": 1049
+  },
+  {
+   "full_name": "lucaazalim/azal.im",
+   "pushed_at": "2026-11-25T18:29:30Z",
+   "size_kb": 42337
+  },
+  {
+   "full_name": "QVllasa/domain-selling-page",
+   "pushed_at": "2026-11-17T02:43:28Z",
+   "size_kb": 34422
+  },
+  {
+   "full_name": "tunardev/portfolio",
+   "pushed_at": "2026-11-14T13:36:13Z",
+   "size_kb": 1135
+  },
+  {
+   "full_name": "TheCapybaraLabs/capy_website",
+   "pushed_at": "2026-11-11T17:52:11Z",
+   "size_kb": 14080
+  },
+  {
+   "full_name": "Abrar-Quadri26710/AbrarPersonalWebsitePortfolio",
+   "pushed_at": "2026-11-17T08:02:52Z",
+   "size_kb": 1557
+  },
+  {
+   "full_name": "HamzaRahiim/Agency_Portfolio",
+   "pushed_at": "2026-11-28T19:23:31Z",
+   "size_kb": 38898
+  },
+  {
+   "full_name": "maskarvivek556-tech/little-stars-preschool---daycare",
+   "pushed_at": "2026-11-19T07:30:59Z",
+   "size_kb": 7115
+  },
+  {
+   "full_name": "Sa3ed-031/landing-template",
+   "pushed_at": "2026-11-26T11:39:00Z",
+   "size_kb": 1689
+  },
+  {
+   "full_name": "launchtic/launchtic",
+   "pushed_at": "2026-11-23T08:02:02Z",
+   "size_kb": 6555
+  },
+  {
+   "full_name": "Dillona25/MyDocDayWeb",
+   "pushed_at": "2026-11-24T03:53:58Z",
+   "size_kb": 79636
+  },
+  {
+   "full_name": "ronitjadhav/ronit.io",
+   "pushed_at": "2026-11-27T13:10:00Z",
+   "size_kb": 17068
+  },
+  {
+   "full_name": "bfc-developer/BFC_Capital_Website2026",
+   "pushed_at": "2026-11-26T06:42:52Z",
+   "size_kb": 319530
+  },
+  {
+   "full_name": "riddhilimbachiya/riddhilimbachiya.com",
+   "pushed_at": "2026-11-27T10:48:16Z",
+   "size_kb": 120886
+  },
+  {
+   "full_name": "FF21Coliving/ff21-web",
+   "pushed_at": "2026-11-29T09:25:09Z",
+   "size_kb": 122996
+  },
+  {
+   "full_name": "amirardalan/portfolio",
+   "pushed_at": "2026-11-26T22:40:31Z",
+   "size_kb": 44212
+  },
+  {
+   "full_name": "KarimAkmal88/nexa",
+   "pushed_at": "2026-11-12T12:18:51Z",
+   "size_kb": 5167
+  },
+  {
+   "full_name": "sharvin808/Principle-s-Portfolio",
+   "pushed_at": "2026-11-07T09:32:13Z",
+   "size_kb": 2514
+  },
+  {
+   "full_name": "Sodeeqalli/portfolio-site",
+   "pushed_at": "2026-11-18T16:21:45Z",
+   "size_kb": 113
+  },
+  {
+   "full_name": "NWACus/web",
+   "pushed_at": "2026-11-25T20:11:37Z",
+   "size_kb": 34560
+  },
+  {
+   "full_name": "paulstroot/portfolio-nextJS",
+   "pushed_at": "2026-11-23T17:44:02Z",
+   "size_kb": 4181
+  },
+  {
+   "full_name": "Mo7ammedd/mdx-portofolio",
+   "pushed_at": "2026-11-12T10:29:22Z",
+   "size_kb": 18842
+  },
+  {
+   "full_name": "armchairfuturist-code/ArmchairFuturistLanding",
+   "pushed_at": "2026-11-29T16:53:54Z",
+   "size_kb": 31736
+  },
+  {
+   "full_name": "reblox01/Portfolio",
+   "pushed_at": "2026-11-21T22:18:34Z",
+   "size_kb": 1531
+  },
+  {
+   "full_name": "YilmazBatal/Website",
+   "pushed_at": "2026-11-19T18:34:35Z",
+   "size_kb": 54661
+  },
+  {
+   "full_name": "j471n/j471n.in",
+   "pushed_at": "2026-11-13T09:59:42Z",
+   "size_kb": 14716
+  },
+  {
+   "full_name": "ungaaaabungaaa/MyPortfolio",
+   "pushed_at": "2026-11-24T19:09:24Z",
+   "size_kb": 46793
+  },
+  {
+   "full_name": "alejogarlati/nuven-landing",
+   "pushed_at": "2026-11-19T14:50:45Z",
+   "size_kb": 1628
+  },
+  {
+   "full_name": "gustavoborges89/clear-infinity-website",
+   "pushed_at": "2026-11-28T16:13:43Z",
+   "size_kb": 3279
+  },
+  {
+   "full_name": "HughOzean/carplaybridge",
+   "pushed_at": "2026-11-27T09:32:47Z",
+   "size_kb": 573
+  },
+  {
+   "full_name": "boldare/openai-assistant",
+   "pushed_at": "2026-11-20T19:29:09Z",
+   "size_kb": 2031
+  },
+  {
+   "full_name": "Sa3ed-031/menu-landing",
+   "pushed_at": "2026-11-26T11:42:31Z",
+   "size_kb": 1027
+  },
+  {
+   "full_name": "agility/agilitycms-nextjs-starter",
+   "pushed_at": "2026-11-09T21:42:08Z",
+   "size_kb": 1050
+  },
+  {
+   "full_name": "Ayushd70/ayushd70.github.io",
+   "pushed_at": "2026-11-10T12:45:59Z",
+   "size_kb": 1674
+  },
+  {
+   "full_name": "anishgithub890/personal-portfolio",
+   "pushed_at": "2026-11-21T13:57:40Z",
+   "size_kb": 12480
+  },
+  {
+   "full_name": "alemoraru/nextjs-portofolio-website",
+   "pushed_at": "2026-11-16T20:30:05Z",
+   "size_kb": 16656
+  },
+  {
+   "full_name": "MuhammadTanveerAbbas/Layers-Editor-Landing-Page",
+   "pushed_at": "2026-11-08T11:48:47Z",
+   "size_kb": 255
+  },
+  {
+   "full_name": "shiv-999/signalcraft-landing",
+   "pushed_at": "2026-11-12T13:10:19Z",
+   "size_kb": 57
+  },
+  {
+   "full_name": "yigit433/website-v2",
+   "pushed_at": "2026-11-29T12:31:24Z",
+   "size_kb": 16225
+  },
+  {
+   "full_name": "vishnu893-maker/bitify-website",
+   "pushed_at": "2026-11-16T12:23:21Z",
+   "size_kb": 35797
+  },
+  {
+   "full_name": "Abhiz2411/3D-interactive-portfolio",
+   "pushed_at": "2026-11-26T21:24:09Z",
+   "size_kb": 164153
+  },
+  {
+   "full_name": "holiday-river-expeditions/website",
+   "pushed_at": "2026-11-20T17:35:33Z",
+   "size_kb": 15397
+  },
+  {
+   "full_name": "tengfone/portfolio",
+   "pushed_at": "2026-11-17T04:42:41Z",
+   "size_kb": 6608
+  },
+  {
+   "full_name": "Skolaczk/Portfolio",
+   "pushed_at": "2026-11-29T21:10:16Z",
+   "size_kb": 1714
+  },
+  {
+   "full_name": "tdavidson/portfolio",
+   "pushed_at": "2026-11-29T04:06:22Z",
+   "size_kb": 34771
+  },
+  {
+   "full_name": "killcod3/NextGenPortfolio",
+   "pushed_at": "2026-11-09T18:09:17Z",
+   "size_kb": 363
+  },
+  {
+   "full_name": "ovioplus/website",
+   "pushed_at": "2026-11-19T15:22:12Z",
+   "size_kb": 112096
+  },
+  {
+   "full_name": "sinchang/website",
+   "pushed_at": "2026-11-19T01:25:37Z",
+   "size_kb": 1086
+  },
+  {
+   "full_name": "daduu16/denizservis-web",
+   "pushed_at": "2026-11-23T15:52:27Z",
+   "size_kb": 11992
+  },
+  {
+   "full_name": "michael-eva/next-studio-website",
+   "pushed_at": "2026-11-25T11:25:55Z",
+   "size_kb": 5119
+  },
+  {
+   "full_name": "AriusLee/carvo-landing",
+   "pushed_at": "2026-11-18T03:35:48Z",
+   "size_kb": 204016
+  },
+  {
+   "full_name": "zhutmost/analog-blog-starter",
+   "pushed_at": "2026-11-26T04:22:23Z",
+   "size_kb": 36397
+  },
+  {
+   "full_name": "Performance-Rhythm/performance-rhythm-web",
+   "pushed_at": "2026-11-07T22:53:59Z",
+   "size_kb": 35788
+  },
+  {
+   "full_name": "carlos-hfc/buzzvel-test",
+   "pushed_at": "2026-11-16T00:40:00Z",
+   "size_kb": 1083
+  },
+  {
+   "full_name": "kent2cky/smartcore-website",
+   "pushed_at": "2026-11-29T20:49:41Z",
+   "size_kb": 277
+  },
+  {
+   "full_name": "mitmarcus/mitmarcus.com",
+   "pushed_at": "2026-11-16T18:56:22Z",
+   "size_kb": 38995
+  },
+  {
+   "full_name": "shamsudeen123/portfolio-nextjs",
+   "pushed_at": "2026-11-14T20:18:31Z",
+   "size_kb": 51185
+  },
+  {
+   "full_name": "akhila-ariyachandra/akhilaariyachandra.com",
+   "pushed_at": "2026-11-18T16:34:41Z",
+   "size_kb": 23396
+  },
+  {
+   "full_name": "NotHarshhaa/links-portfolio",
+   "pushed_at": "2026-11-28T06:10:59Z",
+   "size_kb": 6021
+  },
+  {
+   "full_name": "pountzas/portfolio-next-react",
+   "pushed_at": "2026-11-30T13:35:44Z",
+   "size_kb": 1428
+  },
+  {
+   "full_name": "serialexperimentsrio/robot-parlor",
+   "pushed_at": "2026-11-24T08:52:51Z",
+   "size_kb": 49
+  },
+  {
+   "full_name": "TerraConstructs/website",
+   "pushed_at": "2026-11-25T06:09:21Z",
+   "size_kb": 7326
+  },
+  {
+   "full_name": "Spidey-Acer/Claude-Community-Kenya",
+   "pushed_at": "2026-11-30T10:15:08Z",
+   "size_kb": 16721
+  },
+  {
+   "full_name": "benhassoune02/Graphe_project",
+   "pushed_at": "2026-11-14T15:31:49Z",
+   "size_kb": 53
+  },
+  {
+   "full_name": "simrail/map-v2",
+   "pushed_at": "2026-11-16T23:29:06Z",
+   "size_kb": 273554
+  },
+  {
+   "full_name": "dennislee928/next_js_portfolio",
+   "pushed_at": "2026-11-16T03:27:22Z",
+   "size_kb": 28885
+  },
+  {
+   "full_name": "vishwam-shah/portfolio",
+   "pushed_at": "2026-11-21T05:14:16Z",
+   "size_kb": 26957
+  },
+  {
+   "full_name": "daavhid/portfolio",
+   "pushed_at": "2026-11-25T15:51:42Z",
+   "size_kb": 1467
+  },
+  {
+   "full_name": "wirtzdan/website",
+   "pushed_at": "2026-11-28T16:55:50Z",
+   "size_kb": 27979
+  },
+  {
+   "full_name": "Azizbek432/my-portfolio-v5",
+   "pushed_at": "2026-11-15T17:51:04Z",
+   "size_kb": 637
+  },
+  {
+   "full_name": "YD811/potbot-v2",
+   "pushed_at": "2026-11-27T05:55:24Z",
+   "size_kb": 22695
+  },
+  {
+   "full_name": "fotedev/My-portfolio",
+   "pushed_at": "2026-11-28T00:41:56Z",
+   "size_kb": 15906
+  },
+  {
+   "full_name": "myr124/portfolio-updated",
+   "pushed_at": "2026-11-06T17:11:36Z",
+   "size_kb": 49009
+  },
+  {
+   "full_name": "lorenzoogarciia/portfolio-lgarcia",
+   "pushed_at": "2026-11-06T20:57:40Z",
+   "size_kb": 20611
+  },
+  {
+   "full_name": "zohaf/portfolio",
+   "pushed_at": "2026-11-07T02:30:36Z",
+   "size_kb": 4405
+  },
+  {
+   "full_name": "vstorm-co/vstormos-landing",
+   "pushed_at": "2026-11-27T11:58:50Z",
+   "size_kb": 16369
+  },
+  {
+   "full_name": "bobadilla-tech/bobadilla.tech",
+   "pushed_at": "2026-11-25T21:03:58Z",
+   "size_kb": 19748
+  },
+  {
+   "full_name": "frzxw/medical-store-landing",
+   "pushed_at": "2026-11-23T14:56:31Z",
+   "size_kb": 6887
+  },
+  {
+   "full_name": "Abdul-luh/my_portfolio",
+   "pushed_at": "2026-11-15T06:14:09Z",
+   "size_kb": 10096
+  },
+  {
+   "full_name": "softlogixtechnologies/nextjs-programmatic-seo-starter",
+   "pushed_at": "2026-11-06T16:07:26Z",
+   "size_kb": 27
+  },
+  {
+   "full_name": "nishadw/website",
+   "pushed_at": "2026-11-30T00:11:43Z",
+   "size_kb": 19324
+  },
+  {
+   "full_name": "sreetamdas/sreetamdas.com",
+   "pushed_at": "2026-11-17T10:35:10Z",
+   "size_kb": 126694
+  },
+  {
+   "full_name": "fredericosanntana/dpo2u-landing-page",
+   "pushed_at": "2026-11-16T14:41:30Z",
+   "size_kb": 76908
+  },
+  {
+   "full_name": "akshay-abraham/Quantalink",
+   "pushed_at": "2026-11-29T07:23:30Z",
+   "size_kb": 23338
+  },
+  {
+   "full_name": "Feven-Tolosa/Digital-Solutions",
+   "pushed_at": "2026-11-19T05:27:31Z",
+   "size_kb": 4194
+  },
+  {
+   "full_name": "Kanjo-Elkamira-Ndi/harvest-outreach-ministries-website",
+   "pushed_at": "2026-11-22T10:54:24Z",
+   "size_kb": 3317
+  },
+  {
+   "full_name": "sujallchaudhary/portfolio",
+   "pushed_at": "2026-11-18T11:40:01Z",
+   "size_kb": 69947
+  },
+  {
+   "full_name": "shami233/portfolio",
+   "pushed_at": "2026-11-19T19:52:59Z",
+   "size_kb": 6160
+  },
+  {
+   "full_name": "ElanCao/aegis-landing",
+   "pushed_at": "2026-11-18T08:01:12Z",
+   "size_kb": 402
+  },
+  {
+   "full_name": "harveybailey313/insol-technologies-website",
+   "pushed_at": "2026-11-28T05:23:35Z",
+   "size_kb": 14204
+  },
+  {
+   "full_name": "sohaibirfann/sohaibirfann.github.io",
+   "pushed_at": "2026-11-27T14:02:49Z",
+   "size_kb": 601336
+  },
+  {
+   "full_name": "AdityaKodez/adityaojha",
+   "pushed_at": "2026-11-29T13:34:26Z",
+   "size_kb": 52843
+  },
+  {
+   "full_name": "mdmathewdc/mathew-dony-portfolio",
+   "pushed_at": "2026-11-10T10:52:10Z",
+   "size_kb": 17004
+  },
+  {
+   "full_name": "sanaro99/SanchitArora",
+   "pushed_at": "2026-11-20T10:55:19Z",
+   "size_kb": 93638
+  },
+  {
+   "full_name": "magincia-intelligence/magincia_web",
+   "pushed_at": "2026-11-29T19:17:32Z",
+   "size_kb": 2740
+  },
+  {
+   "full_name": "xsrazy/Xsrazy-Landing-Page",
+   "pushed_at": "2026-11-27T04:41:38Z",
+   "size_kb": 794
+  },
+  {
+   "full_name": "optionxi/optionxi-website",
+   "pushed_at": "2026-11-28T07:43:44Z",
+   "size_kb": 6775
+  },
+  {
+   "full_name": "owen9825/owen_next_website",
+   "pushed_at": "2026-11-23T11:35:26Z",
+   "size_kb": 27110
+  },
+  {
+   "full_name": "luizvortex/line-flow-landing-page-nextjs",
+   "pushed_at": "2026-11-24T13:33:16Z",
+   "size_kb": 2619
+  },
+  {
+   "full_name": "frisia-immobilien/frisia-immobilien-website",
+   "pushed_at": "2026-11-13T09:09:14Z",
+   "size_kb": 116157
+  },
+  {
+   "full_name": "adritash/website",
+   "pushed_at": "2026-11-26T18:13:38Z",
+   "size_kb": 54341
+  },
+  {
+   "full_name": "nightmaregaurav/portfolio",
+   "pushed_at": "2026-11-27T13:55:13Z",
+   "size_kb": 1406
+  },
+  {
+   "full_name": "chengpeiquan/chengpeiquan.com",
+   "pushed_at": "2026-11-29T19:07:29Z",
+   "size_kb": 6485
+  },
+  {
+   "full_name": "PratyushPaliwal/portfolio",
+   "pushed_at": "2026-11-21T18:54:21Z",
+   "size_kb": 4305
+  },
+  {
+   "full_name": "Prince140903/chesapeake_pharma",
+   "pushed_at": "2026-11-24T11:55:40Z",
+   "size_kb": 54744
+  },
+  {
+   "full_name": "Kahaan83/Padmavati_website",
+   "pushed_at": "2026-11-18T12:06:01Z",
+   "size_kb": 2467
+  },
+  {
+   "full_name": "medevs/smart-portfolio",
+   "pushed_at": "2026-11-28T12:10:18Z",
+   "size_kb": 28352
+  },
+  {
+   "full_name": "MGM-Laboratory/mgm-website",
+   "pushed_at": "2026-11-23T20:51:37Z",
+   "size_kb": 85279
+  },
+  {
+   "full_name": "amymeij22/myportfolio",
+   "pushed_at": "2026-11-18T15:53:09Z",
+   "size_kb": 1688
+  },
+  {
+   "full_name": "Simlex/portfolio",
+   "pushed_at": "2026-11-18T22:16:19Z",
+   "size_kb": 57184
+  },
+  {
+   "full_name": "robertpetersen7-art/westward-clothing",
+   "pushed_at": "2026-11-12T16:25:18Z",
+   "size_kb": 3855
+  },
+  {
+   "full_name": "kauehenrick/fuxi-lp",
+   "pushed_at": "2026-11-13T00:26:24Z",
+   "size_kb": 52
+  },
+  {
+   "full_name": "HamzaHajMtir1/My_Portfolio",
+   "pushed_at": "2026-11-12T21:34:51Z",
+   "size_kb": 61761
+  },
+  {
+   "full_name": "ralksta/immich-folio",
+   "pushed_at": "2026-11-30T08:10:28Z",
+   "size_kb": 61338
+  },
+  {
+   "full_name": "styfle/styfle.dev",
+   "pushed_at": "2026-11-18T14:50:49Z",
+   "size_kb": 7630
+  },
+  {
+   "full_name": "FahadIbrahim93/hopetheorylabs-site",
+   "pushed_at": "2026-11-27T04:23:08Z",
+   "size_kb": 7745
+  },
+  {
+   "full_name": "allanlasser/allanlasser.com",
+   "pushed_at": "2026-11-25T19:23:28Z",
+   "size_kb": 4790
+  },
+  {
+   "full_name": "Manav47699/Portfolio",
+   "pushed_at": "2026-11-26T11:55:54Z",
+   "size_kb": 29764
+  },
+  {
+   "full_name": "haidarialisina202614-beep/hindukush-bridge",
+   "pushed_at": "2026-11-19T19:14:15Z",
+   "size_kb": 1215
+  },
+  {
+   "full_name": "VATMENA/mena-website",
+   "pushed_at": "2026-11-21T15:21:38Z",
+   "size_kb": 31907
+  },
+  {
+   "full_name": "lyonjs/lyonjs.github.com",
+   "pushed_at": "2026-11-30T01:53:52Z",
+   "size_kb": 42854
+  },
+  {
+   "full_name": "DoerFlow/website",
+   "pushed_at": "2026-11-09T08:38:43Z",
+   "size_kb": 518
+  },
+  {
+   "full_name": "Fio-Vay-CashBack/website",
+   "pushed_at": "2026-11-14T09:24:13Z",
+   "size_kb": 484
+  },
+  {
+   "full_name": "Dodera-Software/dodera-nextjs",
+   "pushed_at": "2026-11-25T17:27:40Z",
+   "size_kb": 17127
+  },
+  {
+   "full_name": "Je5514/portfolio2",
+   "pushed_at": "2026-11-22T03:46:38Z",
+   "size_kb": 2527
+  },
+  {
+   "full_name": "Cam-Bennett/pallume-website",
+   "pushed_at": "2026-11-26T18:09:05Z",
+   "size_kb": 30806
+  },
+  {
+   "full_name": "bibiyo21/mediconnect-web",
+   "pushed_at": "2026-11-22T05:01:46Z",
+   "size_kb": 381
+  },
+  {
+   "full_name": "NamuraCode/Portafolio",
+   "pushed_at": "2026-11-07T08:45:07Z",
+   "size_kb": 45473
+  },
+  {
+   "full_name": "superneko160/mysite",
+   "pushed_at": "2026-11-28T14:25:50Z",
+   "size_kb": 1037
+  },
+  {
+   "full_name": "syedfurqanullah/foodies-hub-restaurant",
+   "pushed_at": "2026-11-06T08:05:29Z",
+   "size_kb": 29739
+  },
+  {
+   "full_name": "sanity-io/template-nextjs-personal-website",
+   "pushed_at": "2026-11-27T12:27:29Z",
+   "size_kb": 7463
+  },
+  {
+   "full_name": "nuhptr/metaverse-landing-page",
+   "pushed_at": "2026-11-22T23:21:00Z",
+   "size_kb": 28755
+  },
+  {
+   "full_name": "MuhammadTanveerAbbas/opsync-mvp-lp",
+   "pushed_at": "2026-11-08T11:53:26Z",
+   "size_kb": 481
+  },
+  {
+   "full_name": "Ridox-Studio/Ridox-Studio",
+   "pushed_at": "2026-11-18T17:15:33Z",
+   "size_kb": 6669
+  },
+  {
+   "full_name": "Shatlyk1011/emerald-ui",
+   "pushed_at": "2026-11-26T10:48:24Z",
+   "size_kb": 4470
+  },
+  {
+   "full_name": "BjornMelin/bjornmelin-platform-io",
+   "pushed_at": "2026-11-17T23:48:43Z",
+   "size_kb": 5444
+  },
+  {
+   "full_name": "sean-xiao-zhao7/portfolio_personal_nextjs",
+   "pushed_at": "2026-11-20T23:14:35Z",
+   "size_kb": 436
+  },
+  {
+   "full_name": "ryangandev/ryangan-portfolio",
+   "pushed_at": "2026-11-29T13:05:26Z",
+   "size_kb": 6610
+  },
+  {
+   "full_name": "Cor-Care/corcare-website",
+   "pushed_at": "2026-11-24T21:12:06Z",
+   "size_kb": 873
+  },
+  {
+   "full_name": "KaiBelmo/portfolio",
+   "pushed_at": "2026-11-17T00:58:06Z",
+   "size_kb": 27599
+  },
+  {
+   "full_name": "ayush-khatrii/AK-Portfolio",
+   "pushed_at": "2026-11-28T11:13:39Z",
+   "size_kb": 3916
+  },
+  {
+   "full_name": "formtango/nextjs-landing-page-template",
+   "pushed_at": "2026-11-29T13:06:26Z",
+   "size_kb": 928
+  },
+  {
+   "full_name": "chr-ge/chr-ge.com",
+   "pushed_at": "2026-11-29T20:36:04Z",
+   "size_kb": 14851
+  },
+  {
+   "full_name": "sehmaluva/portfolioV2",
+   "pushed_at": "2026-11-10T13:32:11Z",
+   "size_kb": 9343
+  },
+  {
+   "full_name": "rayventerprise/react-nextjs-venterprise",
+   "pushed_at": "2026-11-07T17:09:07Z",
+   "size_kb": 33725
+  },
+  {
+   "full_name": "rakibutsho/SPIDER_NODE-uptime-tracker",
+   "pushed_at": "2026-11-29T03:48:32Z",
+   "size_kb": 15986
+  },
+  {
+   "full_name": "saidMounaim/mounaim.dev",
+   "pushed_at": "2026-11-08T18:38:28Z",
+   "size_kb": 1957
+  },
+  {
+   "full_name": "arpitha-co/portfolio",
+   "pushed_at": "2026-11-23T17:03:41Z",
+   "size_kb": 46992
+  },
+  {
+   "full_name": "trackepayfintech/trackepay-website",
+   "pushed_at": "2026-11-21T18:46:20Z",
+   "size_kb": 150354
+  },
+  {
+   "full_name": "benodeveloper/portfolio",
+   "pushed_at": "2026-11-27T19:30:30Z",
+   "size_kb": 23253
+  },
+  {
+   "full_name": "niu-acm/niu-acm-website",
+   "pushed_at": "2026-11-06T02:38:56Z",
+   "size_kb": 31017
+  },
+  {
+   "full_name": "brianyxdeng/portfolio-website",
+   "pushed_at": "2026-11-22T09:13:45Z",
+   "size_kb": 567
+  },
+  {
+   "full_name": "bmessaoudi/bilalmessaoudi-landing-page",
+   "pushed_at": "2026-11-18T22:39:17Z",
+   "size_kb": 9520
+  },
+  {
+   "full_name": "Yagasaki7K/website-steamfolio",
+   "pushed_at": "2026-11-27T20:25:23Z",
+   "size_kb": 119764
+  },
+  {
+   "full_name": "Arseniyboss/portfolio",
+   "pushed_at": "2026-11-21T14:45:39Z",
+   "size_kb": 45681
+  },
+  {
+   "full_name": "joset98/portfolio-nextjs",
+   "pushed_at": "2026-11-08T17:46:27Z",
+   "size_kb": 3837
+  },
+  {
+   "full_name": "Ali-Haggag7/Ali-Haggag-Portfolio",
+   "pushed_at": "2026-11-16T21:47:01Z",
+   "size_kb": 19408
+  },
+  {
+   "full_name": "AhqafCoder/PortFolio-Ahqaf",
+   "pushed_at": "2026-11-17T22:12:23Z",
+   "size_kb": 11641
+  },
+  {
+   "full_name": "PabloEzeRomano/gemm-apps-landing",
+   "pushed_at": "2026-11-18T11:44:48Z",
+   "size_kb": 1535
+  },
+  {
+   "full_name": "antoinekm/antoinek.fr",
+   "pushed_at": "2026-11-30T03:13:02Z",
+   "size_kb": 12986
+  },
+  {
+   "full_name": "racquellevia/eyelight-website",
+   "pushed_at": "2026-11-07T03:40:06Z",
+   "size_kb": 119
+  },
+  {
+   "full_name": "lsst-sqre/squareone",
+   "pushed_at": "2026-11-26T16:03:32Z",
+   "size_kb": 11246
+  },
+  {
+   "full_name": "Ayyoubkhelifi/My-Portfolio",
+   "pushed_at": "2026-11-14T23:33:40Z",
+   "size_kb": 19485
+  },
+  {
+   "full_name": "radithyama/personal-portfolio-nextJS",
+   "pushed_at": "2026-11-09T15:58:18Z",
+   "size_kb": 2344
+  },
+  {
+   "full_name": "thenamespace/landing-page",
+   "pushed_at": "2026-11-30T01:35:05Z",
+   "size_kb": 49798
+  },
+  {
+   "full_name": "MuhammadTanveerAbbas/V2-Portfolio",
+   "pushed_at": "2026-11-08T11:33:48Z",
+   "size_kb": 7552
+  },
+  {
+   "full_name": "wu-changxing/connectonion-docs-site",
+   "pushed_at": "2026-11-29T21:16:22Z",
+   "size_kb": 86765
+  },
+  {
+   "full_name": "codegiyu/portfolio",
+   "pushed_at": "2026-11-09T16:55:43Z",
+   "size_kb": 5120
+  },
+  {
+   "full_name": "brionmario/brionmario.com",
+   "pushed_at": "2026-11-29T20:43:41Z",
+   "size_kb": 20134
+  },
+  {
+   "full_name": "TahaHamdy-MernDev/ecombo-landing",
+   "pushed_at": "2026-11-22T21:57:15Z",
+   "size_kb": 6688
+  },
+  {
+   "full_name": "BenMcLean981/portfolio-website",
+   "pushed_at": "2026-11-27T23:13:33Z",
+   "size_kb": 13970
+  },
+  {
+   "full_name": "vohungbk/portfolio",
+   "pushed_at": "2026-11-25T10:50:19Z",
+   "size_kb": 11053
+  },
+  {
+   "full_name": "DomDodge/dominicdodge",
+   "pushed_at": "2026-11-23T16:50:44Z",
+   "size_kb": 11190
+  },
+  {
+   "full_name": "JamstackTemplates/next-portfolio-minimal",
+   "pushed_at": "2026-11-19T17:32:10Z",
+   "size_kb": 592
+  },
+  {
+   "full_name": "nwplus/external-templates",
+   "pushed_at": "2026-11-25T23:56:25Z",
+   "size_kb": 779989
+  },
+  {
+   "full_name": "abhinavkdeval08-design/Abhinav-Portfolio",
+   "pushed_at": "2026-11-13T11:21:57Z",
+   "size_kb": 161
+  },
+  {
+   "full_name": "MBEDOBE/dkm-pro",
+   "pushed_at": "2026-11-13T15:23:13Z",
+   "size_kb": 4769
+  },
+  {
+   "full_name": "AndrewUru/ai-saas",
+   "pushed_at": "2026-11-17T23:07:24Z",
+   "size_kb": 1514
+  },
+  {
+   "full_name": "KlessitonRodrigues/aws-nextjs-static-deploy",
+   "pushed_at": "2026-11-17T18:12:35Z",
+   "size_kb": 362
+  },
+  {
+   "full_name": "AlexisF9/Portfolio-2025",
+   "pushed_at": "2026-11-16T09:10:16Z",
+   "size_kb": 11056
+  },
+  {
+   "full_name": "bl4tcz/portfolio",
+   "pushed_at": "2026-11-27T19:27:41Z",
+   "size_kb": 1119
+  },
+  {
+   "full_name": "zgoingco13/portfolio_website",
+   "pushed_at": "2026-11-23T23:42:33Z",
+   "size_kb": 168912
+  },
+  {
+   "full_name": "Rayhan-Arrazy/sass-landing-page",
+   "pushed_at": "2026-11-17T07:32:30Z",
+   "size_kb": 975
+  },
+  {
+   "full_name": "ancoiscailletfr/ancoiscaillet.fr",
+   "pushed_at": "2026-11-17T04:13:28Z",
+   "size_kb": 3665
+  },
+  {
+   "full_name": "bobadilla-tech/ultirequiem.xyz",
+   "pushed_at": "2026-11-26T12:20:45Z",
+   "size_kb": 1189
+  },
+  {
+   "full_name": "FindMalek/website",
+   "pushed_at": "2026-11-28T10:19:11Z",
+   "size_kb": 182154
+  },
+  {
+   "full_name": "Hacksore/Hacksore",
+   "pushed_at": "2026-11-26T16:53:10Z",
+   "size_kb": 28228
+  },
+  {
+   "full_name": "logos-co/logos-web",
+   "pushed_at": "2026-11-30T16:17:34Z",
+   "size_kb": 5504258
+  },
+  {
+   "full_name": "PasscodesApp/Passcodes-Website",
+   "pushed_at": "2026-11-11T03:40:57Z",
+   "size_kb": 1743
+  },
+  {
+   "full_name": "cxgrd/cxgrd-com",
+   "pushed_at": "2026-11-25T11:57:18Z",
+   "size_kb": 2302
+  },
+  {
+   "full_name": "jaykeraliya0/Project-Byte-Bunch",
+   "pushed_at": "2026-11-21T18:39:53Z",
+   "size_kb": 18385
+  },
+  {
+   "full_name": "Abosi-Godwin/Abosi",
+   "pushed_at": "2026-11-14T21:25:22Z",
+   "size_kb": 5962
+  },
+  {
+   "full_name": "TheAdroitDev/Portfolio",
+   "pushed_at": "2026-11-11T15:13:54Z",
+   "size_kb": 39089
+  },
+  {
+   "full_name": "Mukkun007/PORTFOLIO-LOVA",
+   "pushed_at": "2026-11-17T21:55:54Z",
+   "size_kb": 8643
+  },
+  {
+   "full_name": "Dicklesworthstone/asupersync_website",
+   "pushed_at": "2026-11-06T23:21:38Z",
+   "size_kb": 1777
+  },
+  {
+   "full_name": "dodyagung/dodyagung.com",
+   "pushed_at": "2026-11-21T15:53:32Z",
+   "size_kb": 18043
+  },
+  {
+   "full_name": "zonyra-hubert/Simple-Portfolio-site",
+   "pushed_at": "2026-11-24T08:40:21Z",
+   "size_kb": 2485
+  },
+  {
+   "full_name": "rajibdas51/devfolio",
+   "pushed_at": "2026-11-18T20:19:49Z",
+   "size_kb": 8646
+  },
+  {
+   "full_name": "manolo1104/paraiso-encantado-nextjs",
+   "pushed_at": "2026-11-17T03:00:36Z",
+   "size_kb": 235591
+  },
+  {
+   "full_name": "seventhreelabs/website",
+   "pushed_at": "2026-11-25T17:20:57Z",
+   "size_kb": 1259
+  },
+  {
+   "full_name": "hiero-ledger/hiero-website",
+   "pushed_at": "2026-11-27T21:18:48Z",
+   "size_kb": 75764
+  },
+  {
+   "full_name": "thedoublej15/riztek-website",
+   "pushed_at": "2026-11-29T01:22:27Z",
+   "size_kb": 82694
+  },
+  {
+   "full_name": "sylvain243/talacorp-website",
+   "pushed_at": "2026-11-23T13:52:57Z",
+   "size_kb": 10391
+  },
+  {
+   "full_name": "Manish-Tamang/dittu",
+   "pushed_at": "2026-11-23T17:24:04Z",
+   "size_kb": 760
+  },
+  {
+   "full_name": "contentful/template-marketing-webapp-nextjs",
+   "pushed_at": "2026-11-30T11:35:50Z",
+   "size_kb": 5255
+  },
+  {
+   "full_name": "chirag-ghosh/grey-mater",
+   "pushed_at": "2026-11-15T08:56:28Z",
+   "size_kb": 120748
+  },
+  {
+   "full_name": "aitezazdev/Portfolio",
+   "pushed_at": "2026-11-23T15:19:09Z",
+   "size_kb": 33012
+  },
+  {
+   "full_name": "Vibhor0409/soccer4everyone-web",
+   "pushed_at": "2026-11-20T00:33:58Z",
+   "size_kb": 3582
+  },
+  {
+   "full_name": "jutosj/my-personal-website",
+   "pushed_at": "2026-11-28T15:11:30Z",
+   "size_kb": 2437
+  },
+  {
+   "full_name": "shivam-iyk/portfolio-v1",
+   "pushed_at": "2026-11-25T08:30:52Z",
+   "size_kb": 351
+  },
+  {
+   "full_name": "juliansalvador727/portfolio",
+   "pushed_at": "2026-11-29T15:49:47Z",
+   "size_kb": 23201
+  },
+  {
+   "full_name": "AttaUrRehman121/munasa-website",
+   "pushed_at": "2026-11-19T10:41:47Z",
+   "size_kb": 1773
+  },
+  {
+   "full_name": "btkcodedev/portfolio-website",
+   "pushed_at": "2026-11-27T14:44:58Z",
+   "size_kb": 3226
+  },
+  {
+   "full_name": "Wammiri/landing-04-tally",
+   "pushed_at": "2026-11-25T08:06:41Z",
+   "size_kb": 113
+  },
+  {
+   "full_name": "neeraja-pradeep/Flarize_Landing_page_Website_Nextjs",
+   "pushed_at": "2026-11-07T06:40:22Z",
+   "size_kb": 1012
+  },
+  {
+   "full_name": "maskarvivek556-tech/zivara-jewels",
+   "pushed_at": "2026-11-19T13:01:25Z",
+   "size_kb": 19212
+  },
+  {
+   "full_name": "bozzhik/portfolio",
+   "pushed_at": "2026-11-24T12:35:24Z",
+   "size_kb": 27226
+  },
+  {
+   "full_name": "WasiqB/next-portfolio",
+   "pushed_at": "2026-11-25T18:29:52Z",
+   "size_kb": 3099
+  },
+  {
+   "full_name": "pranshu05/pranshu05.vercel.app",
+   "pushed_at": "2026-11-23T09:00:45Z",
+   "size_kb": 57647
+  },
+  {
+   "full_name": "shinleehyeon/portfolio",
+   "pushed_at": "2026-11-21T02:11:50Z",
+   "size_kb": 144690
+  },
+  {
+   "full_name": "xnabil354/my-portfolio",
+   "pushed_at": "2026-11-21T02:36:36Z",
+   "size_kb": 2155
+  },
+  {
+   "full_name": "joeljosjoseph/my-portfolio",
+   "pushed_at": "2026-11-23T21:41:40Z",
+   "size_kb": 13333
+  },
+  {
+   "full_name": "BIShare-project/bishare-web",
+   "pushed_at": "2026-11-24T00:20:29Z",
+   "size_kb": 84221
+  },
+  {
+   "full_name": "kirill-markin/kirill-markin-com",
+   "pushed_at": "2026-11-29T20:06:01Z",
+   "size_kb": 4934
+  },
+  {
+   "full_name": "chappyasel/PersonalWebsite",
+   "pushed_at": "2026-11-29T21:17:27Z",
+   "size_kb": 117375
+  },
+  {
+   "full_name": "thakurdotdev/portfolio",
+   "pushed_at": "2026-11-29T06:41:02Z",
+   "size_kb": 7243
+  },
+  {
+   "full_name": "redasalem/AI_Landing_Page",
+   "pushed_at": "2026-11-25T20:14:10Z",
+   "size_kb": 29896
+  },
+  {
+   "full_name": "nasirbutt320-stack/whobuysjunkcarsnearme-website",
+   "pushed_at": "2026-11-24T07:26:53Z",
+   "size_kb": 1234
+  },
+  {
+   "full_name": "EnzoSylvestrin/Portfolio-v2",
+   "pushed_at": "2026-11-26T20:17:54Z",
+   "size_kb": 6938
+  },
+  {
+   "full_name": "dharsini1210-pixel/product-landing-page",
+   "pushed_at": "2026-11-27T08:01:14Z",
+   "size_kb": 406
+  },
+  {
+   "full_name": "AmineOuerghi07/NextJsPortfolio",
+   "pushed_at": "2026-11-12T22:56:09Z",
+   "size_kb": 196
+  },
+  {
+   "full_name": "andrefelipebarros/My-Site",
+   "pushed_at": "2026-11-09T19:54:09Z",
+   "size_kb": 9259
+  },
+  {
+   "full_name": "yassine-omari/pocket",
+   "pushed_at": "2026-11-29T23:05:24Z",
+   "size_kb": 18060
+  },
+  {
+   "full_name": "omer-poyraz/nextjs-landing-page-template",
+   "pushed_at": "2026-11-15T13:24:09Z",
+   "size_kb": 1073
+  },
+  {
+   "full_name": "rossmoody/rossmoody.com",
+   "pushed_at": "2026-11-10T20:51:06Z",
+   "size_kb": 15723
+  },
+  {
+   "full_name": "aditya-mitra/aditya-mitra.github.io",
+   "pushed_at": "2026-11-12T14:01:25Z",
+   "size_kb": 26538
+  },
+  {
+   "full_name": "yodkwtf/my-portfolio-website",
+   "pushed_at": "2026-11-15T21:36:27Z",
+   "size_kb": 32445
+  },
+  {
+   "full_name": "dylans/halfstackconf-next",
+   "pushed_at": "2026-11-23T15:53:26Z",
+   "size_kb": 74697
+  },
+  {
+   "full_name": "thegeekyb0y/portfolio",
+   "pushed_at": "2026-11-28T06:20:50Z",
+   "size_kb": 11515
+  },
+  {
+   "full_name": "princek64/my-portfolio",
+   "pushed_at": "2026-11-26T14:58:53Z",
+   "size_kb": 71038
+  },
+  {
+   "full_name": "dev-mnadeem/ai-product-landing-page",
+   "pushed_at": "2026-11-07T22:29:19Z",
+   "size_kb": 1383
+  },
+  {
+   "full_name": "Tiyu-tech/my_portfolio",
+   "pushed_at": "2026-11-15T23:38:24Z",
+   "size_kb": 8911
+  },
+  {
+   "full_name": "gabrielebolognese/FlashFX-landing-page",
+   "pushed_at": "2026-11-11T21:32:54Z",
+   "size_kb": 64381
+  },
+  {
+   "full_name": "mersennet/website",
+   "pushed_at": "2026-11-30T14:29:13Z",
+   "size_kb": 277
+  },
+  {
+   "full_name": "alsonick/notnick.io",
+   "pushed_at": "2026-11-29T23:43:12Z",
+   "size_kb": 891027
+  },
+  {
+   "full_name": "dlarroder/dalelarroder",
+   "pushed_at": "2026-11-29T01:27:17Z",
+   "size_kb": 18814
+  },
+  {
+   "full_name": "Harmin30/portfolio-website",
+   "pushed_at": "2026-11-12T06:05:14Z",
+   "size_kb": 2983
+  },
+  {
+   "full_name": "dolphinswarm/portfolio",
+   "pushed_at": "2026-11-19T01:43:59Z",
+   "size_kb": 1153719
+  },
+  {
+   "full_name": "ashharrison90/ashharrison90.github.io",
+   "pushed_at": "2026-11-25T10:37:55Z",
+   "size_kb": 37352
+  },
+  {
+   "full_name": "nixrajput/portfolio-nextjs",
+   "pushed_at": "2026-11-24T16:40:24Z",
+   "size_kb": 11844
+  },
+  {
+   "full_name": "LordRonz/lordronz-site",
+   "pushed_at": "2026-11-25T17:30:40Z",
+   "size_kb": 19090
+  },
+  {
+   "full_name": "renedeanda/viet.io",
+   "pushed_at": "2026-11-27T22:50:57Z",
+   "size_kb": 1177773
+  },
+  {
+   "full_name": "MArbabBashir/my-portfolio",
+   "pushed_at": "2026-11-06T07:28:50Z",
+   "size_kb": 216
+  },
+  {
+   "full_name": "vijay-2155/gdg-viit",
+   "pushed_at": "2026-11-29T09:30:23Z",
+   "size_kb": 17974
+  },
+  {
+   "full_name": "peterfan727/my-website",
+   "pushed_at": "2026-11-27T06:07:20Z",
+   "size_kb": 2468
+  },
+  {
+   "full_name": "hunghg255/hunghg.me",
+   "pushed_at": "2026-11-09T06:21:26Z",
+   "size_kb": 33325
+  },
+  {
+   "full_name": "suneettipirneni/site",
+   "pushed_at": "2026-11-11T18:18:21Z",
+   "size_kb": 14729
+  },
+  {
+   "full_name": "nimeshm05/portfolio",
+   "pushed_at": "2026-11-24T20:29:55Z",
+   "size_kb": 1938297
+  },
+  {
+   "full_name": "leomet07/nextportfolio",
+   "pushed_at": "2026-11-29T04:17:32Z",
+   "size_kb": 42785
+  },
+  {
+   "full_name": "Abdel1117/Portfolio_V2",
+   "pushed_at": "2026-11-17T14:45:07Z",
+   "size_kb": 5704
+  },
+  {
+   "full_name": "zydhanlinnar11/zydhan.com",
+   "pushed_at": "2026-11-15T18:05:52Z",
+   "size_kb": 14165
+  },
+  {
+   "full_name": "levineam/superaicoach-site",
+   "pushed_at": "2026-11-24T16:04:09Z",
+   "size_kb": 7292
+  },
+  {
+   "full_name": "Yassine-Kooli/yassine-portfolio-nextjs",
+   "pushed_at": "2026-11-12T13:52:10Z",
+   "size_kb": 50141
+  },
+  {
+   "full_name": "NeelStack/website",
+   "pushed_at": "2026-11-10T12:23:31Z",
+   "size_kb": 12114
+  },
+  {
+   "full_name": "jethrolanda/portfolio",
+   "pushed_at": "2026-11-16T18:33:05Z",
+   "size_kb": 1875
+  },
+  {
+   "full_name": "wings1685/flugel-website-next",
+   "pushed_at": "2026-11-14T02:26:08Z",
+   "size_kb": 4731
+  },
+  {
+   "full_name": "BartoszJarocki/jarocki.me",
+   "pushed_at": "2026-11-21T09:29:34Z",
+   "size_kb": 37010
+  },
+  {
+   "full_name": "stevahnes/stevanussatria.com",
+   "pushed_at": "2026-11-29T01:39:40Z",
+   "size_kb": 19566
+  },
+  {
+   "full_name": "mxrtcendik/mertcendik",
+   "pushed_at": "2026-11-06T07:49:57Z",
+   "size_kb": 2398
+  },
+  {
+   "full_name": "ZachScroggins/my-website",
+   "pushed_at": "2026-11-10T13:26:39Z",
+   "size_kb": 30081
+  },
+  {
+   "full_name": "sinceaihq/sinceai",
+   "pushed_at": "2026-11-30T11:29:11Z",
+   "size_kb": 223672
+  },
+  {
+   "full_name": "ysahih/Portfolio",
+   "pushed_at": "2026-11-18T10:05:59Z",
+   "size_kb": 249954
+  },
+  {
+   "full_name": "jashdoshi/alro",
+   "pushed_at": "2026-11-24T12:40:34Z",
+   "size_kb": 17887
+  },
+  {
+   "full_name": "7ovr/shadcn-next-starter",
+   "pushed_at": "2026-11-30T10:11:24Z",
+   "size_kb": 1106
+  },
+  {
+   "full_name": "Cadogy/Cadogy_Site",
+   "pushed_at": "2026-11-27T08:45:03Z",
+   "size_kb": 18349
+  },
+  {
+   "full_name": "Tanushree-RD/my-portfolio",
+   "pushed_at": "2026-11-08T10:51:18Z",
+   "size_kb": 3268
+  },
+  {
+   "full_name": "sunnypatell/Portfolio",
+   "pushed_at": "2026-11-29T15:43:11Z",
+   "size_kb": 7277
+  },
+  {
+   "full_name": "om154/omurray.dev",
+   "pushed_at": "2026-11-17T04:11:05Z",
+   "size_kb": 127866
+  },
+  {
+   "full_name": "jorenverdad/portfolio",
+   "pushed_at": "2026-11-17T14:03:50Z",
+   "size_kb": 114174
+  },
+  {
+   "full_name": "dinhanhthi/dinhanhthi.com",
+   "pushed_at": "2026-11-26T23:09:34Z",
+   "size_kb": 19293
+  },
+  {
+   "full_name": "swayam5342/website",
+   "pushed_at": "2026-11-18T03:26:18Z",
+   "size_kb": 7491
+  },
+  {
+   "full_name": "Shubhdeep12/shubhdeepchhabra.in",
+   "pushed_at": "2026-11-28T05:26:29Z",
+   "size_kb": 44775
+  },
+  {
+   "full_name": "smcnab1/portfolio",
+   "pushed_at": "2026-11-26T20:25:32Z",
+   "size_kb": 9911
+  },
+  {
+   "full_name": "mbeps/personal-portfolio",
+   "pushed_at": "2026-11-20T21:39:54Z",
+   "size_kb": 591853
+  },
+  {
+   "full_name": "radzhiv25/improved-landing",
+   "pushed_at": "2026-11-25T18:15:46Z",
+   "size_kb": 275
+  },
+  {
+   "full_name": "MA-Ahmad/myPortfolio",
+   "pushed_at": "2026-11-14T23:17:33Z",
+   "size_kb": 41011
+  },
+  {
+   "full_name": "Bentonio96/Landing-Page",
+   "pushed_at": "2026-11-19T18:16:04Z",
+   "size_kb": 91120
+  },
+  {
+   "full_name": "Jaemo12/newportfolio",
+   "pushed_at": "2026-11-11T17:09:07Z",
+   "size_kb": 117674
+  },
+  {
+   "full_name": "Aleix1379/portfolio",
+   "pushed_at": "2026-11-27T10:59:16Z",
+   "size_kb": 12156
+  },
+  {
+   "full_name": "KenKaiii/kens-landing-page",
+   "pushed_at": "2026-11-19T02:59:04Z",
+   "size_kb": 195
+  },
+  {
+   "full_name": "Chia1104/chia1104.dev",
+   "pushed_at": "2026-11-25T16:14:11Z",
+   "size_kb": 49084
+  },
+  {
+   "full_name": "pingwu/agentic-landing-template",
+   "pushed_at": "2026-11-07T05:03:23Z",
+   "size_kb": 333
+  },
+  {
+   "full_name": "arkher/my-portfolio",
+   "pushed_at": "2026-11-22T17:53:29Z",
+   "size_kb": 4074
+  },
+  {
+   "full_name": "cavalcantiKaua011/landing-plaquinhas",
+   "pushed_at": "2026-11-23T13:15:56Z",
+   "size_kb": 274
+  },
+  {
+   "full_name": "Epic2077/elegant-sounds",
+   "pushed_at": "2026-11-20T13:00:43Z",
+   "size_kb": 21825
+  },
+  {
+   "full_name": "x4zu/Crumbify-Website",
+   "pushed_at": "2026-11-09T11:42:23Z",
+   "size_kb": 10158
+  },
+  {
+   "full_name": "mikemaz-dev/portfolio-site",
+   "pushed_at": "2026-11-17T07:43:50Z",
+   "size_kb": 10431
+  },
+  {
+   "full_name": "esteriella/portfolio",
+   "pushed_at": "2026-11-28T08:23:12Z",
+   "size_kb": 9889
+  },
+  {
+   "full_name": "assignment-sets/portfolio",
+   "pushed_at": "2026-11-16T11:50:01Z",
+   "size_kb": 1756
+  },
+  {
+   "full_name": "zyad-yasser/new-portfolio",
+   "pushed_at": "2026-11-12T12:58:47Z",
+   "size_kb": 21802
+  },
+  {
+   "full_name": "0v3nb1rd/portfolio",
+   "pushed_at": "2026-11-30T04:11:49Z",
+   "size_kb": 3964
+  },
+  {
+   "full_name": "teamzatgoinnovation-collab/website",
+   "pushed_at": "2026-11-28T01:31:21Z",
+   "size_kb": 1115
+  },
+  {
+   "full_name": "NextJSTemplates/solid-nextjs",
+   "pushed_at": "2026-11-18T04:13:42Z",
+   "size_kb": 13288
+  },
+  {
+   "full_name": "Arindam200/site",
+   "pushed_at": "2026-11-18T15:35:42Z",
+   "size_kb": 13502
+  },
+  {
+   "full_name": "nimalekyt-bit/visitka-site",
+   "pushed_at": "2026-11-14T14:02:52Z",
+   "size_kb": 1941
+  },
+  {
+   "full_name": "BrandonT17/portfolio-website",
+   "pushed_at": "2026-11-22T05:34:45Z",
+   "size_kb": 1322
+  },
+  {
+   "full_name": "andymagill/dev.magill.next",
+   "pushed_at": "2026-11-30T04:11:11Z",
+   "size_kb": 29890
+  },
+  {
+   "full_name": "betafontes/leadsoft_landingpage",
+   "pushed_at": "2026-11-23T01:05:14Z",
+   "size_kb": 4768
+  },
+  {
+   "full_name": "Rabin18Glan/portfolioV2",
+   "pushed_at": "2026-11-14T09:18:32Z",
+   "size_kb": 15948
+  },
+  {
+   "full_name": "Blazity/next-saas-starter",
+   "pushed_at": "2026-11-30T16:14:49Z",
+   "size_kb": 13860
+  },
+  {
+   "full_name": "Wammiri/landing-02-cambr",
+   "pushed_at": "2026-11-25T08:06:35Z",
+   "size_kb": 119
+  },
+  {
+   "full_name": "actionplatform/website",
+   "pushed_at": "2026-11-29T20:46:14Z",
+   "size_kb": 297
+  },
+  {
+   "full_name": "kaiyn-capital/kaiyn-website",
+   "pushed_at": "2026-11-30T01:09:27Z",
+   "size_kb": 21839
+  },
+  {
+   "full_name": "kishanhitk/MyPRs",
+   "pushed_at": "2026-11-22T14:29:07Z",
+   "size_kb": 5341
+  },
+  {
+   "full_name": "abd3llahyoussef/portfolio",
+   "pushed_at": "2026-11-10T00:04:31Z",
+   "size_kb": 195
+  },
+  {
+   "full_name": "gabutersproject/portfolio-website",
+   "pushed_at": "2026-11-08T17:32:32Z",
+   "size_kb": 22532
+  },
+  {
+   "full_name": "sanidhyy/modern-portfolio",
+   "pushed_at": "2026-11-19T05:22:06Z",
+   "size_kb": 7115
+  },
+  {
+   "full_name": "Calesi19/Illustrators-Gallery",
+   "pushed_at": "2026-11-14T00:17:39Z",
+   "size_kb": 42749
+  },
+  {
+   "full_name": "NguyenXuanTiep05/Xuan-Tiep_Website",
+   "pushed_at": "2026-11-30T16:04:55Z",
+   "size_kb": 578
+  },
+  {
+   "full_name": "navarrillo/sergionavarro.me-nextjs",
+   "pushed_at": "2026-11-15T18:00:58Z",
+   "size_kb": 547
+  },
+  {
+   "full_name": "seebu-svg/sportika-website-4ebda3f5",
+   "pushed_at": "2026-11-20T17:55:12Z",
+   "size_kb": 605
+  },
+  {
+   "full_name": "Sauti-Labs/sauti-website",
+   "pushed_at": "2026-11-18T14:29:43Z",
+   "size_kb": 11712
+  },
+  {
+   "full_name": "alvin-dennis/Personal-Portfolio-2.0",
+   "pushed_at": "2026-11-06T09:51:32Z",
+   "size_kb": 17683
+  },
+  {
+   "full_name": "ddlaskowski/parkettleggingoslo-nextjs",
+   "pushed_at": "2026-11-17T08:26:19Z",
+   "size_kb": 129748
+  },
+  {
+   "full_name": "aniruddhaadak80/Folio-Motion",
+   "pushed_at": "2026-11-30T06:38:41Z",
+   "size_kb": 12332
+  },
+  {
+   "full_name": "ymyzk/portfolio",
+   "pushed_at": "2026-11-17T13:59:15Z",
+   "size_kb": 10456
+  },
+  {
+   "full_name": "RayzerDev/portfolio",
+   "pushed_at": "2026-11-29T22:07:00Z",
+   "size_kb": 7819
+  },
+  {
+   "full_name": "Kartik11O/aesken-website",
+   "pushed_at": "2026-11-14T11:50:34Z",
+   "size_kb": 289
+  },
+  {
+   "full_name": "Aniketchavan7/portfolio",
+   "pushed_at": "2026-11-24T06:20:44Z",
+   "size_kb": 57521
+  },
+  {
+   "full_name": "JackDev21/portoflio-nextjs",
+   "pushed_at": "2026-11-19T17:18:03Z",
+   "size_kb": 15889
+  },
+  {
+   "full_name": "c00p75/portfolio",
+   "pushed_at": "2026-11-12T13:56:30Z",
+   "size_kb": 190226
+  },
+  {
+   "full_name": "Naresh-Khatri/3d-portfolio",
+   "pushed_at": "2026-11-28T15:37:54Z",
+   "size_kb": 28480
+  },
+  {
+   "full_name": "braydoncoyer/braydoncoyer.dev",
+   "pushed_at": "2026-11-25T20:31:49Z",
+   "size_kb": 101579
+  },
+  {
+   "full_name": "RethinkLedgers/nonprofit-team-skills-website",
+   "pushed_at": "2026-11-29T18:44:41Z",
+   "size_kb": 58
+  },
+  {
+   "full_name": "Selenium39/find-emails-from-websites",
+   "pushed_at": "2026-11-10T02:23:14Z",
+   "size_kb": 128
+  },
+  {
+   "full_name": "mohammad-mghn/portfolio",
+   "pushed_at": "2026-11-19T11:52:04Z",
+   "size_kb": 40551
+  },
+  {
+   "full_name": "henriquebf/2022.latintravel.de",
+   "pushed_at": "2026-11-17T14:39:28Z",
+   "size_kb": 10994
+  },
+  {
+   "full_name": "1-ARIjitS/portfolio-nextjs",
+   "pushed_at": "2026-11-29T09:54:01Z",
+   "size_kb": 29385
+  },
+  {
+   "full_name": "MuhammadTanveerAbbas/Devcard",
+   "pushed_at": "2026-11-29T01:43:54Z",
+   "size_kb": 6343
+  },
+  {
+   "full_name": "FluroAsh/nextjs-mdx-portfolio",
+   "pushed_at": "2026-11-15T00:33:36Z",
+   "size_kb": 3475
+  },
+  {
+   "full_name": "liberusoftware/module-crm-landing-pages-and-funnels-nextjs",
+   "pushed_at": "2026-11-06T11:34:07Z",
+   "size_kb": 8
+  },
+  {
+   "full_name": "AdiSol/portfolio",
+   "pushed_at": "2026-11-19T08:07:09Z",
+   "size_kb": 106135
+  },
+  {
+   "full_name": "dapperAuteur/bam-landing-page",
+   "pushed_at": "2026-11-24T18:52:32Z",
+   "size_kb": 40320
+  },
+  {
+   "full_name": "codebucks27/nextjs-portfolio-starter-template",
+   "pushed_at": "2026-11-15T10:32:08Z",
+   "size_kb": 27249
+  },
+  {
+   "full_name": "luuppiry/luuppi-next",
+   "pushed_at": "2026-11-29T14:41:40Z",
+   "size_kb": 31318
+  },
+  {
+   "full_name": "Yass5002/portfolio",
+   "pushed_at": "2026-11-28T13:34:07Z",
+   "size_kb": 7267
+  },
+  {
+   "full_name": "chazmcgrill/hurricane-charlie-website",
+   "pushed_at": "2026-11-30T08:15:09Z",
+   "size_kb": 62474
+  },
+  {
+   "full_name": "zakisheriff/Liquid-Glass",
+   "pushed_at": "2026-11-18T04:27:17Z",
+   "size_kb": 69817
+  },
+  {
+   "full_name": "Ozy2022/epinova-landing-page",
+   "pushed_at": "2026-11-17T22:20:03Z",
+   "size_kb": 4553
+  },
+  {
+   "full_name": "Yonko-Kunal/portfolio",
+   "pushed_at": "2026-11-25T07:28:38Z",
+   "size_kb": 22394
+  },
+  {
+   "full_name": "lisagorewitdecker/estopdrvngschl-nextjs",
+   "pushed_at": "2026-11-27T10:38:25Z",
+   "size_kb": 12433
+  },
+  {
+   "full_name": "Wammiri/landing-01-foundations",
+   "pushed_at": "2026-11-25T08:06:27Z",
+   "size_kb": 121
+  },
+  {
+   "full_name": "umanitoba-cssa/cssa-website-next",
+   "pushed_at": "2026-11-29T20:35:23Z",
+   "size_kb": 447231
+  },
+  {
+   "full_name": "sandeep0431/PORTFOLIO-2.0",
+   "pushed_at": "2026-11-15T07:29:06Z",
+   "size_kb": 12767
+  },
+  {
+   "full_name": "reazulislamreaz/nextjs-portfolio",
+   "pushed_at": "2026-11-23T21:33:24Z",
+   "size_kb": 25793
+  },
+  {
+   "full_name": "Aditya-0011/portfolio-website",
+   "pushed_at": "2026-11-27T08:55:24Z",
+   "size_kb": 11666
+  },
+  {
+   "full_name": "bymaul/maulana.dev",
+   "pushed_at": "2026-11-29T13:10:32Z",
+   "size_kb": 15542
+  },
+  {
+   "full_name": "Suvraneel/Suvraneel.github.io",
+   "pushed_at": "2026-11-28T12:39:48Z",
+   "size_kb": 936637
+  },
+  {
+   "full_name": "GenissonEmilio/Portfolio",
+   "pushed_at": "2026-11-14T18:17:09Z",
+   "size_kb": 60647
+  },
+  {
+   "full_name": "makigtawn/new-portfolio-design",
+   "pushed_at": "2026-11-26T14:52:21Z",
+   "size_kb": 170
+  },
+  {
+   "full_name": "xizon/fullstack-nextjs-app-template",
+   "pushed_at": "2026-11-15T14:02:53Z",
+   "size_kb": 31595
+  },
+  {
+   "full_name": "Harshamasina/DYILanding",
+   "pushed_at": "2026-11-11T05:27:53Z",
+   "size_kb": 109184
+  },
+  {
+   "full_name": "kauabrazduarte/kaua.dev.br",
+   "pushed_at": "2026-11-22T11:13:39Z",
+   "size_kb": 5520
+  },
+  {
+   "full_name": "doinel1a/next-ts-better-auth-trpc-drizzle",
+   "pushed_at": "2026-11-14T05:33:05Z",
+   "size_kb": 2241
+  },
+  {
+   "full_name": "nbhavsar-a11y/my-first-website-obr",
+   "pushed_at": "2026-11-11T20:49:24Z",
+   "size_kb": 60
+  },
+  {
+   "full_name": "psparwez/portfolio",
+   "pushed_at": "2026-11-23T23:57:10Z",
+   "size_kb": 2174
+  },
+  {
+   "full_name": "felipemenezes098/ui-flx",
+   "pushed_at": "2026-11-09T23:11:16Z",
+   "size_kb": 86119
+  },
+  {
+   "full_name": "pengucoder-vibecoding/pengu-landing-page",
+   "pushed_at": "2026-11-15T17:55:13Z",
+   "size_kb": 47
+  },
+  {
+   "full_name": "pedroapfilho/website",
+   "pushed_at": "2026-11-18T16:23:20Z",
+   "size_kb": 958739
+  },
+  {
+   "full_name": "ECarry/photography-website",
+   "pushed_at": "2026-11-14T16:59:38Z",
+   "size_kb": 121440
+  },
+  {
+   "full_name": "yassenshopov/yassenshopov.com",
+   "pushed_at": "2026-11-29T13:13:55Z",
+   "size_kb": 257025
+  },
+  {
+   "full_name": "arhamsarwar786/chatsupplies-website",
+   "pushed_at": "2026-11-10T04:26:19Z",
+   "size_kb": 20531
+  },
+  {
+   "full_name": "Somilg11/portfolio",
+   "pushed_at": "2026-11-11T19:56:11Z",
+   "size_kb": 18940
+  },
+  {
+   "full_name": "Sonupandit9693/sonu.dev",
+   "pushed_at": "2026-11-22T17:46:36Z",
+   "size_kb": 12093
+  },
+  {
+   "full_name": "acesknust/aces-website",
+   "pushed_at": "2026-11-28T10:05:08Z",
+   "size_kb": 181589
+  },
+  {
+   "full_name": "marcuswmc/sattis-nextjs-website",
+   "pushed_at": "2026-11-23T16:20:13Z",
+   "size_kb": 230200
+  },
+  {
+   "full_name": "Think-Round-Inc/ThinkRound-New-Website",
+   "pushed_at": "2026-11-24T18:34:56Z",
+   "size_kb": 10945
+  },
+  {
+   "full_name": "pb2851flvs/WebsiteBuilder",
+   "pushed_at": "2026-11-22T20:57:25Z",
+   "size_kb": 3
+  },
+  {
+   "full_name": "remcostoeten/remcostoeten.nl",
+   "pushed_at": "2026-11-22T22:44:33Z",
+   "size_kb": 28371
+  },
+  {
+   "full_name": "byPixelTV/bypixel.dev",
+   "pushed_at": "2026-11-27T16:17:57Z",
+   "size_kb": 19058
+  },
+  {
+   "full_name": "cw1997/www.changwei.me",
+   "pushed_at": "2026-11-11T16:56:04Z",
+   "size_kb": 10322
+  },
+  {
+   "full_name": "SandeepAi369/victory-youth",
+   "pushed_at": "2026-11-30T14:20:54Z",
+   "size_kb": 3181
+  },
+  {
+   "full_name": "LokeshXs/My-Portfolio--Lokesh-Singh",
+   "pushed_at": "2026-11-09T15:15:26Z",
+   "size_kb": 66175
+  },
+  {
+   "full_name": "punyakrit/portfolio-website-nextjs",
+   "pushed_at": "2026-11-22T18:00:59Z",
+   "size_kb": 109824
+  },
+  {
+   "full_name": "fbrzlarosa/stackbyte-website",
+   "pushed_at": "2026-11-20T07:31:32Z",
+   "size_kb": 1093
+  },
+  {
+   "full_name": "Achim-Sommer/nextjs-portfolio",
+   "pushed_at": "2026-11-27T15:14:21Z",
+   "size_kb": 13630
+  },
+  {
+   "full_name": "0xarchit/portfolio",
+   "pushed_at": "2026-11-07T18:26:49Z",
+   "size_kb": 3475
+  },
+  {
+   "full_name": "tarranprior/runebot.app",
+   "pushed_at": "2026-11-29T15:24:24Z",
+   "size_kb": 1197
+  },
+  {
+   "full_name": "alfaris/teracloud-website",
+   "pushed_at": "2026-11-17T13:46:43Z",
+   "size_kb": 741
+  },
+  {
+   "full_name": "hilmanXcode/Portfolio-Next",
+   "pushed_at": "2026-11-12T15:33:56Z",
+   "size_kb": 389
+  },
+  {
+   "full_name": "sanidhyy/space-portfolio",
+   "pushed_at": "2026-11-19T15:28:00Z",
+   "size_kb": 9665
+  },
+  {
+   "full_name": "mateonunez/website",
+   "pushed_at": "2026-11-29T17:07:34Z",
+   "size_kb": 17975
+  },
+  {
+   "full_name": "TheSalley/WebSite-Report",
+   "pushed_at": "2026-11-26T14:34:51Z",
+   "size_kb": 127385
+  },
+  {
+   "full_name": "revyme-web/builder",
+   "pushed_at": "2026-11-10T19:50:10Z",
+   "size_kb": 12034
+  },
+  {
+   "full_name": "dev-sire/DeveloperPortfolio",
+   "pushed_at": "2026-11-26T19:12:49Z",
+   "size_kb": 36782
+  },
+  {
+   "full_name": "sigma7863/sigma7863.github.io",
+   "pushed_at": "2026-11-30T01:34:59Z",
+   "size_kb": 5286
+  },
+  {
+   "full_name": "carsonSgit/portfolio",
+   "pushed_at": "2026-11-12T22:07:09Z",
+   "size_kb": 22143
+  },
+  {
+   "full_name": "mohamedkahter3344-commits/FreshCart-Ecommerce-Website",
+   "pushed_at": "2026-11-08T19:35:02Z",
+   "size_kb": 432
+  },
+  {
+   "full_name": "Muhammad-Taqi-Dev/DevFolioX",
+   "pushed_at": "2026-11-21T19:28:32Z",
+   "size_kb": 11634
+  },
+  {
+   "full_name": "andcoding/My-Portfolio",
+   "pushed_at": "2026-11-28T17:00:16Z",
+   "size_kb": 7351
+  },
+  {
+   "full_name": "Bartek532/zagrodzki.me",
+   "pushed_at": "2026-11-17T00:38:19Z",
+   "size_kb": 132376
+  },
+  {
+   "full_name": "ebru/ebrukaya.me",
+   "pushed_at": "2026-11-29T08:05:03Z",
+   "size_kb": 43249
+  },
+  {
+   "full_name": "viperadnan-git/viperadnan-git.github.io",
+   "pushed_at": "2026-11-23T08:33:55Z",
+   "size_kb": 757
+  },
+  {
+   "full_name": "BIGBEASTISHANK/bigbeastishank.com",
+   "pushed_at": "2026-11-07T03:03:09Z",
+   "size_kb": 51983
+  },
+  {
+   "full_name": "Xhale1/portfolio-site",
+   "pushed_at": "2026-11-19T00:24:19Z",
+   "size_kb": 9942
+  },
+  {
+   "full_name": "Abdullah-dev0/portfolio",
+   "pushed_at": "2026-11-21T23:18:42Z",
+   "size_kb": 11404
+  },
+  {
+   "full_name": "Brandon-Magalhaes/Crypto-Landing",
+   "pushed_at": "2026-11-10T02:57:46Z",
+   "size_kb": 6592
+  },
+  {
+   "full_name": "vineetkukreti/japan-tours-website",
+   "pushed_at": "2026-11-16T17:12:09Z",
+   "size_kb": 205
+  },
+  {
+   "full_name": "roberteggl/eggl.dev",
+   "pushed_at": "2026-11-30T02:48:20Z",
+   "size_kb": 7741
+  },
+  {
+   "full_name": "MatinT-SA/personal-website",
+   "pushed_at": "2026-11-28T18:15:31Z",
+   "size_kb": 93890
+  },
+  {
+   "full_name": "onyx-pro8/nextjs-landing-page",
+   "pushed_at": "2026-11-26T05:37:07Z",
+   "size_kb": 4929
+  },
+  {
+   "full_name": "v01dst/mahmoud-ahmed-portfolio",
+   "pushed_at": "2026-11-13T16:53:58Z",
+   "size_kb": 479
+  },
+  {
+   "full_name": "spikethea/portfolio",
+   "pushed_at": "2026-11-10T04:18:11Z",
+   "size_kb": 311116
+  },
+  {
+   "full_name": "sachigoyal/portfolio",
+   "pushed_at": "2026-11-07T15:36:56Z",
+   "size_kb": 6767
+  },
+  {
+   "full_name": "aniq-ui-pro/nextjs-3d-landing-page",
+   "pushed_at": "2026-11-14T23:17:32Z",
+   "size_kb": 20554
+  },
+  {
+   "full_name": "buildingbetterwebsites/campuscycle-starter",
+   "pushed_at": "2026-11-14T11:34:45Z",
+   "size_kb": 1802
+  },
+  {
+   "full_name": "pat-mart/portfolio",
+   "pushed_at": "2026-11-22T04:00:58Z",
+   "size_kb": 745
+  },
+  {
+   "full_name": "shricodev/portfolio",
+   "pushed_at": "2026-11-15T03:41:33Z",
+   "size_kb": 15958
+  },
+  {
+   "full_name": "V4Sofronic/allure-beauty-studio",
+   "pushed_at": "2026-11-22T06:29:38Z",
+   "size_kb": 17186
+  },
+  {
+   "full_name": "JeetDas5/portfolio",
+   "pushed_at": "2026-11-29T17:48:45Z",
+   "size_kb": 25161
+  },
+  {
+   "full_name": "ingoau/xkcd-webapp",
+   "pushed_at": "2026-11-21T01:35:19Z",
+   "size_kb": 300
+  },
+  {
+   "full_name": "BrianRuizy/portfolio-website",
+   "pushed_at": "2026-11-12T21:30:16Z",
+   "size_kb": 380683
+  },
+  {
+   "full_name": "lloydrichards/proj_portfolio-website",
+   "pushed_at": "2026-11-26T17:04:49Z",
+   "size_kb": 141344
+  },
+  {
+   "full_name": "hernanhawryluk/portfolio-nextjs-app",
+   "pushed_at": "2026-11-17T21:50:47Z",
+   "size_kb": 27070
+  },
+  {
+   "full_name": "Wissko/tbs-website",
+   "pushed_at": "2026-11-17T16:39:44Z",
+   "size_kb": 89328
+  },
+  {
+   "full_name": "arkalevi21/demo-DTP-Sistem-iGracias",
+   "pushed_at": "2026-11-27T08:28:34Z",
+   "size_kb": 4436
+  },
+  {
+   "full_name": "WomB0ComB0/portfolio",
+   "pushed_at": "2026-11-29T15:30:06Z",
+   "size_kb": 32144
+  },
+  {
+   "full_name": "gui-bus/MAGUI-Landing-Pages",
+   "pushed_at": "2026-11-26T12:27:01Z",
+   "size_kb": 346900
+  },
+  {
+   "full_name": "OneManShow-RealEstate/website",
+   "pushed_at": "2026-11-22T17:19:20Z",
+   "size_kb": 229
+  },
+  {
+   "full_name": "totalox/mini-portfolio",
+   "pushed_at": "2026-11-29T20:08:47Z",
+   "size_kb": 1719
+  },
+  {
+   "full_name": "BillSharifzade/tek",
+   "pushed_at": "2026-11-11T15:48:59Z",
+   "size_kb": 18458
+  },
+  {
+   "full_name": "anthonyroll/portfolio",
+   "pushed_at": "2026-11-29T18:59:58Z",
+   "size_kb": 10545
+  },
+  {
+   "full_name": "mantism/personal-website",
+   "pushed_at": "2026-11-15T21:48:04Z",
+   "size_kb": 31535
+  },
+  {
+   "full_name": "filpgc/Portfolio",
+   "pushed_at": "2026-11-10T16:06:34Z",
+   "size_kb": 4454
+  },
+  {
+   "full_name": "Faiq-Khokhar/my-3d-portfolio-2026",
+   "pushed_at": "2026-11-11T13:26:32Z",
+   "size_kb": 17609
+  },
+  {
+   "full_name": "erikunha/portfolio",
+   "pushed_at": "2026-11-27T18:58:01Z",
+   "size_kb": 61777
+  },
+  {
+   "full_name": "armbian/website",
+   "pushed_at": "2026-11-22T10:53:43Z",
+   "size_kb": 4915
+  },
+  {
+   "full_name": "mokhtaruiux-cyber/arsann-website",
+   "pushed_at": "2026-11-23T16:51:50Z",
+   "size_kb": 185125
+  },
+  {
+   "full_name": "SpeedOut-Source/pnp",
+   "pushed_at": "2026-11-26T14:22:30Z",
+   "size_kb": 4598
+  },
+  {
+   "full_name": "MellaTechnologies/website",
+   "pushed_at": "2026-11-26T07:49:43Z",
+   "size_kb": 40889
+  },
+  {
+   "full_name": "portovep/pabloporto.me",
+   "pushed_at": "2026-11-18T16:40:09Z",
+   "size_kb": 262257
+  },
+  {
+   "full_name": "ShakyaJU/pokepod-web",
+   "pushed_at": "2026-11-14T16:29:39Z",
+   "size_kb": 9754
+  },
+  {
+   "full_name": "stevenfabre/stevenfabre.com",
+   "pushed_at": "2026-11-10T17:12:26Z",
+   "size_kb": 139572
+  },
+  {
+   "full_name": "gouthamkrishnaps/portfolio-2026",
+   "pushed_at": "2026-11-27T04:40:17Z",
+   "size_kb": 18054
+  },
+  {
+   "full_name": "lewismorgan/lewis",
+   "pushed_at": "2026-11-17T12:02:56Z",
+   "size_kb": 2088
+  },
+  {
+   "full_name": "Stosiu/nextjs-developer-portfolio",
+   "pushed_at": "2026-11-27T14:04:58Z",
+   "size_kb": 34732
+  },
+  {
+   "full_name": "nirholas/crypto-data-aggregator",
+   "pushed_at": "2026-11-20T02:16:56Z",
+   "size_kb": 10581
+  },
+  {
+   "full_name": "Thanhbo209/portfolio",
+   "pushed_at": "2026-11-10T06:48:40Z",
+   "size_kb": 14502
+  },
+  {
+   "full_name": "PuspaDaya-Apps/Website-Puspadaya",
+   "pushed_at": "2026-11-07T06:21:58Z",
+   "size_kb": 37307
+  },
+  {
+   "full_name": "hminsky2002/WNYU",
+   "pushed_at": "2026-11-10T04:57:11Z",
+   "size_kb": 1297
+  },
+  {
+   "full_name": "RonenMars/threadbase-website",
+   "pushed_at": "2026-11-22T23:29:50Z",
+   "size_kb": 78864
+  },
+  {
+   "full_name": "tanxsh/portfolio-website",
+   "pushed_at": "2026-11-21T05:24:01Z",
+   "size_kb": 1042
+  },
+  {
+   "full_name": "MuhammadYasinSaleem/Portfolio",
+   "pushed_at": "2026-11-15T15:50:37Z",
+   "size_kb": 9519
+  },
+  {
+   "full_name": "shaneTF/portfolio-website-nextjs",
+   "pushed_at": "2026-11-22T23:05:25Z",
+   "size_kb": 480
+  },
+  {
+   "full_name": "cooperability/cooperability.com",
+   "pushed_at": "2026-11-30T14:11:30Z",
+   "size_kb": 232140
+  },
+  {
+   "full_name": "ipatchfaraz/otb-website",
+   "pushed_at": "2026-11-26T06:19:54Z",
+   "size_kb": 72414
+  },
+  {
+   "full_name": "next-winter-1404/nova",
+   "pushed_at": "2026-11-14T14:49:32Z",
+   "size_kb": 42435
+  },
+  {
+   "full_name": "VistaCast/website",
+   "pushed_at": "2026-11-10T13:35:24Z",
+   "size_kb": 1473
+  },
+  {
+   "full_name": "Wammiri/landing-03-market-clarity",
+   "pushed_at": "2026-11-25T08:06:41Z",
+   "size_kb": 122
+  },
+  {
+   "full_name": "sanidhyy/lovable-clone",
+   "pushed_at": "2026-11-19T10:13:32Z",
+   "size_kb": 2675
+  },
+  {
+   "full_name": "NeuroTechX/neurotechx-website",
+   "pushed_at": "2026-11-30T06:52:24Z",
+   "size_kb": 31775
+  },
+  {
+   "full_name": "maahir-garg/drape-landing",
+   "pushed_at": "2026-11-10T11:15:44Z",
+   "size_kb": 560
+  },
+  {
+   "full_name": "najmiter/najmiter.github.io",
+   "pushed_at": "2026-11-14T09:50:45Z",
+   "size_kb": 12216
+  },
+  {
+   "full_name": "webiny/website-builder-nextjs",
+   "pushed_at": "2026-11-09T10:15:59Z",
+   "size_kb": 866
+  },
+  {
+   "full_name": "Trhova/Trhova.github.io",
+   "pushed_at": "2026-11-27T11:26:32Z",
+   "size_kb": 2594
+  },
+  {
+   "full_name": "denniskigen/denniskigen.com",
+   "pushed_at": "2026-11-29T23:31:58Z",
+   "size_kb": 9170
+  },
+  {
+   "full_name": "Shivanipalya26/portfolio",
+   "pushed_at": "2026-11-27T12:33:15Z",
+   "size_kb": 2325
+  },
+  {
+   "full_name": "shigefumi9018-png/RC_website",
+   "pushed_at": "2026-11-18T14:02:17Z",
+   "size_kb": 2792
+  },
+  {
+   "full_name": "darkpencil1/portfolio",
+   "pushed_at": "2026-11-23T15:36:53Z",
+   "size_kb": 102766
+  },
+  {
+   "full_name": "mariosknl/portfolio_new",
+   "pushed_at": "2026-11-29T05:27:40Z",
+   "size_kb": 20691
+  },
+  {
+   "full_name": "ieeeutaustin/ieeeut-website",
+   "pushed_at": "2026-11-10T13:52:34Z",
+   "size_kb": 733794
+  },
+  {
+   "full_name": "barilefrancesco/my-portfolio",
+   "pushed_at": "2026-11-21T18:09:07Z",
+   "size_kb": 1199
+  },
+  {
+   "full_name": "Agroalva/landing-page",
+   "pushed_at": "2026-11-13T11:22:49Z",
+   "size_kb": 7891
+  },
+  {
+   "full_name": "MethaweeSuksri/Get2KnowMe",
+   "pushed_at": "2026-11-24T08:55:51Z",
+   "size_kb": 249
+  },
+  {
+   "full_name": "desnaakee/dieselroom",
+   "pushed_at": "2026-11-11T13:02:57Z",
+   "size_kb": 205
+  },
+  {
+   "full_name": "akmalmzkki25/adiron-cipta-kreasi-website",
+   "pushed_at": "2026-11-26T13:21:38Z",
+   "size_kb": 10965
+  },
+  {
+   "full_name": "kremalicious/portfolio",
+   "pushed_at": "2026-11-27T13:46:23Z",
+   "size_kb": 191696
+  },
+  {
+   "full_name": "Tanya57790/banking-company-website",
+   "pushed_at": "2026-11-29T18:51:06Z",
+   "size_kb": 2322
+  },
+  {
+   "full_name": "VigneshwarRamadoss/Chandra-Groups-Website",
+   "pushed_at": "2026-11-23T17:32:55Z",
+   "size_kb": 188545
+  },
+  {
+   "full_name": "TheRealMangoAPI/portfolio",
+   "pushed_at": "2026-11-10T19:48:30Z",
+   "size_kb": 2545
+  },
+  {
+   "full_name": "NotHarshhaa/cv-portfolio",
+   "pushed_at": "2026-11-28T06:12:36Z",
+   "size_kb": 5622
+  },
+  {
+   "full_name": "NguyenNguyen0/my-portfolio",
+   "pushed_at": "2026-11-17T04:54:34Z",
+   "size_kb": 17410
+  },
+  {
+   "full_name": "theprinceraj/theprinceraj.github.io",
+   "pushed_at": "2026-11-15T19:20:34Z",
+   "size_kb": 16420
+  },
+  {
+   "full_name": "danger-ahead/nextjs_dev_folio",
+   "pushed_at": "2026-11-15T07:27:09Z",
+   "size_kb": 665
+  },
+  {
+   "full_name": "afonsojramos/afonsojramos.me",
+   "pushed_at": "2026-11-29T18:10:51Z",
+   "size_kb": 28075
+  },
+  {
+   "full_name": "chrishacia/devholm",
+   "pushed_at": "2026-11-29T14:56:48Z",
+   "size_kb": 6763
+  },
+  {
+   "full_name": "NSniha/typescript-nextjs-hikes-landing-page",
+   "pushed_at": "2026-11-15T18:50:09Z",
+   "size_kb": 2055
+  },
+  {
+   "full_name": "TheCrether/thecrether-web",
+   "pushed_at": "2026-11-18T22:02:24Z",
+   "size_kb": 26238
+  },
+  {
+   "full_name": "rodcast/rodcast.github.io",
+   "pushed_at": "2026-11-30T04:25:41Z",
+   "size_kb": 8698
+  },
+  {
+   "full_name": "HananelSabag/kinders-landing",
+   "pushed_at": "2026-11-14T17:20:13Z",
+   "size_kb": 2822
+  },
+  {
+   "full_name": "mvdevelop/mvdev-portfolio",
+   "pushed_at": "2026-11-24T20:34:41Z",
+   "size_kb": 43462
+  },
+  {
+   "full_name": "FlytziTv/portfolio",
+   "pushed_at": "2026-11-12T09:41:57Z",
+   "size_kb": 88405
+  },
+  {
+   "full_name": "ythecombinator/space",
+   "pushed_at": "2026-11-23T06:23:17Z",
+   "size_kb": 1217216
+  },
+  {
+   "full_name": "gr8monk3ys/lscaturchio.xyz",
+   "pushed_at": "2026-11-30T06:27:17Z",
+   "size_kb": 228571
+  },
+  {
+   "full_name": "sheikhmanik/Portfolio",
+   "pushed_at": "2026-11-11T12:08:14Z",
+   "size_kb": 8848
+  },
+  {
+   "full_name": "genovotechnologies/website",
+   "pushed_at": "2026-11-17T20:11:59Z",
+   "size_kb": 1199
+  },
+  {
+   "full_name": "Nijinjoy/portfolio_website",
+   "pushed_at": "2026-11-21T07:52:27Z",
+   "size_kb": 421
+  },
+  {
+   "full_name": "govijr/portfolio",
+   "pushed_at": "2026-11-21T15:37:25Z",
+   "size_kb": 3013
+  },
+  {
+   "full_name": "awesome-pro/portfolio",
+   "pushed_at": "2026-11-28T01:47:33Z",
+   "size_kb": 25241
+  },
+  {
+   "full_name": "iliketocode2/Profile-Website-v2",
+   "pushed_at": "2026-11-20T19:32:04Z",
+   "size_kb": 207143
+  },
+  {
+   "full_name": "Kizuno18/landing-page-kizubot",
+   "pushed_at": "2026-11-25T16:20:45Z",
+   "size_kb": 456237
+  },
+  {
+   "full_name": "AleHanndro/itsm-croqueton-2026",
+   "pushed_at": "2026-11-23T06:21:04Z",
+   "size_kb": 37171
+  },
+  {
+   "full_name": "Mrbaeksang/my-site-template",
+   "pushed_at": "2026-11-06T07:38:03Z",
+   "size_kb": 4113
+  },
+  {
+   "full_name": "francislagmay24/nextjs_portfolio",
+   "pushed_at": "2026-11-24T03:09:51Z",
+   "size_kb": 276
+  },
+  {
+   "full_name": "codariadev/luisa-reis-lp",
+   "pushed_at": "2026-11-22T03:03:26Z",
+   "size_kb": 1284
+  },
+  {
+   "full_name": "NikTailTech/niktailtech.github.io",
+   "pushed_at": "2026-11-20T13:12:48Z",
+   "size_kb": 2959
+  },
+  {
+   "full_name": "MuhammedEl-Sayed/castle",
+   "pushed_at": "2026-11-20T23:17:50Z",
+   "size_kb": 988
+  },
+  {
+   "full_name": "serdargokhan/serdargokhan.dev",
+   "pushed_at": "2026-11-14T12:57:12Z",
+   "size_kb": 1997
+  },
+  {
+   "full_name": "abena07/bennett-eghan",
+   "pushed_at": "2026-11-24T10:57:07Z",
+   "size_kb": 36296
+  },
+  {
+   "full_name": "Vibhor0409/humanitarians-web",
+   "pushed_at": "2026-11-20T00:34:00Z",
+   "size_kb": 11882
+  },
+  {
+   "full_name": "Yagnik-Gohil/portfolio-v4",
+   "pushed_at": "2026-11-14T05:33:32Z",
+   "size_kb": 152
+  },
+  {
+   "full_name": "theo-vanbandon/portfolio-nextjs",
+   "pushed_at": "2026-11-26T12:03:48Z",
+   "size_kb": 23751
+  },
+  {
+   "full_name": "tonmoy001-byte/pradip-acharya-website",
+   "pushed_at": "2026-11-12T04:31:26Z",
+   "size_kb": 11576
+  },
+  {
+   "full_name": "Safeya-Yasien/portfolio",
+   "pushed_at": "2026-11-10T19:10:59Z",
+   "size_kb": 7509
+  },
+  {
+   "full_name": "hoppin-app/website",
+   "pushed_at": "2026-11-30T13:24:05Z",
+   "size_kb": 22235
+  },
+  {
+   "full_name": "Joshua-Booth/website",
+   "pushed_at": "2026-11-29T23:16:30Z",
+   "size_kb": 8002
+  },
+  {
+   "full_name": "lapeyrade/nextjs-portfolio-blog-template",
+   "pushed_at": "2026-11-27T11:46:05Z",
+   "size_kb": 895
+  },
+  {
+   "full_name": "ombhamre069-max/intellobloom-website",
+   "pushed_at": "2026-11-16T08:41:10Z",
+   "size_kb": 14880
+  },
+  {
+   "full_name": "NextJSTemplates/startup-nextjs",
+   "pushed_at": "2026-11-18T04:32:48Z",
+   "size_kb": 2391
+  },
+  {
+   "full_name": "robert-kratz/robertkratz-web",
+   "pushed_at": "2026-11-14T15:22:23Z",
+   "size_kb": 3441
+  },
+  {
+   "full_name": "ri0n-dev/ri0n-dev",
+   "pushed_at": "2026-11-17T14:11:17Z",
+   "size_kb": 67390
+  },
+  {
+   "full_name": "LakshayD02/Lakshay_MacOS_Portfolio",
+   "pushed_at": "2026-11-27T15:53:50Z",
+   "size_kb": 50645
+  },
+  {
+   "full_name": "devalentineomonya/portfolio",
+   "pushed_at": "2026-11-14T10:53:40Z",
+   "size_kb": 26433
+  },
+  {
+   "full_name": "dimitresouza12/myclinica-landing",
+   "pushed_at": "2026-11-27T13:58:15Z",
+   "size_kb": 6918
+  },
+  {
+   "full_name": "steveja42/optionswhatif",
+   "pushed_at": "2026-11-17T19:57:30Z",
+   "size_kb": 1090
+  },
+  {
+   "full_name": "andyhqtran/andytran.me",
+   "pushed_at": "2026-11-27T22:12:26Z",
+   "size_kb": 51684
+  },
+  {
+   "full_name": "ciaranmci27/valiance-media-nextjs-starter",
+   "pushed_at": "2026-11-24T21:21:20Z",
+   "size_kb": 3378
+  },
+  {
+   "full_name": "ThijnK/portfolio",
+   "pushed_at": "2026-11-25T13:19:26Z",
+   "size_kb": 2409
+  },
+  {
+   "full_name": "wickenico/wailbrew-site-v2",
+   "pushed_at": "2026-11-28T09:29:21Z",
+   "size_kb": 12812
+  },
+  {
+   "full_name": "ClementBobin/portfolio",
+   "pushed_at": "2026-11-25T07:57:14Z",
+   "size_kb": 72835
+  },
+  {
+   "full_name": "aulianza/aulianza.id",
+   "pushed_at": "2026-11-24T07:43:36Z",
+   "size_kb": 5924
+  },
+  {
+   "full_name": "maxwlang/React-Portfolio",
+   "pushed_at": "2026-11-21T21:34:05Z",
+   "size_kb": 123533
+  },
+  {
+   "full_name": "performinterp/pi-website",
+   "pushed_at": "2026-11-21T12:47:51Z",
+   "size_kb": 205068
+  },
+  {
+   "full_name": "mrepol742/melvinjonesrepol",
+   "pushed_at": "2026-11-24T18:34:19Z",
+   "size_kb": 74715
+  },
+  {
+   "full_name": "AfrozSaqlain/Saqlain_Afroz_Portfolio",
+   "pushed_at": "2026-11-10T11:47:23Z",
+   "size_kb": 28134
+  },
+  {
+   "full_name": "NF31/Portfolio",
+   "pushed_at": "2026-11-12T00:16:54Z",
+   "size_kb": 796
+  },
+  {
+   "full_name": "mezotv/portfolio",
+   "pushed_at": "2026-11-22T19:36:34Z",
+   "size_kb": 11455
+  },
+  {
+   "full_name": "NurtrBot/mjs-website",
+   "pushed_at": "2026-11-25T19:09:13Z",
+   "size_kb": 1890276
+  },
+  {
+   "full_name": "ngoclongxdev/nextjs14_portfolio",
+   "pushed_at": "2026-11-11T07:50:58Z",
+   "size_kb": 13351
+  },
+  {
+   "full_name": "jogboms/developer-story",
+   "pushed_at": "2026-11-29T05:53:06Z",
+   "size_kb": 553
+  },
+  {
+   "full_name": "EdgarBarrantes/edgar.barrantes.dev",
+   "pushed_at": "2026-11-21T11:38:29Z",
+   "size_kb": 2431
+  },
+  {
+   "full_name": "ejlson/bintang-website",
+   "pushed_at": "2026-11-24T15:16:42Z",
+   "size_kb": 78932
+  },
+  {
+   "full_name": "956MB/website",
+   "pushed_at": "2026-11-15T17:33:56Z",
+   "size_kb": 585640
+  },
+  {
+   "full_name": "Tis-Emman/emman-portfolio.me",
+   "pushed_at": "2026-11-28T15:14:03Z",
+   "size_kb": 15242
+  },
+  {
+   "full_name": "DaveBitter/portfolio",
+   "pushed_at": "2026-11-07T11:43:36Z",
+   "size_kb": 167955
+  },
+  {
+   "full_name": "chazmcgrill/developer-portfolio",
+   "pushed_at": "2026-11-28T12:31:55Z",
+   "size_kb": 41177
+  },
+  {
+   "full_name": "misaid/personal-websitev2",
+   "pushed_at": "2026-11-17T07:20:16Z",
+   "size_kb": 3168
+  },
+  {
+   "full_name": "meszarosdezso/Self-site",
+   "pushed_at": "2026-11-29T15:21:02Z",
+   "size_kb": 18629
+  },
+  {
+   "full_name": "muhammad-ammar-ibne-saif/techon-skills",
+   "pushed_at": "2026-11-09T18:53:35Z",
+   "size_kb": 4544
+  },
+  {
+   "full_name": "OCexports/ocean-crest",
+   "pushed_at": "2026-11-17T16:46:03Z",
+   "size_kb": 107394
+  },
+  {
+   "full_name": "mayleneee01/porto-zhico",
+   "pushed_at": "2026-11-06T06:47:10Z",
+   "size_kb": 58188
+  },
+  {
+   "full_name": "RusilKoirala/senn",
+   "pushed_at": "2026-11-09T14:08:08Z",
+   "size_kb": 13605
+  },
+  {
+   "full_name": "wanfahdiva/wanfahdiva.com",
+   "pushed_at": "2026-11-17T18:46:03Z",
+   "size_kb": 79999
+  },
+  {
+   "full_name": "li-lay/portfolio",
+   "pushed_at": "2026-11-29T02:24:27Z",
+   "size_kb": 2764
+  },
+  {
+   "full_name": "yuvrajsingh1711/weather-web",
+   "pushed_at": "2026-11-19T15:55:57Z",
+   "size_kb": 63
+  },
+  {
+   "full_name": "fengyiyi/magic-portfolio",
+   "pushed_at": "2026-11-26T02:28:08Z",
+   "size_kb": 14108
+  },
+  {
+   "full_name": "vibe-engineers/landing-page",
+   "pushed_at": "2026-11-28T11:46:55Z",
+   "size_kb": 5174
+  },
+  {
+   "full_name": "skillzl/skillzl.dev",
+   "pushed_at": "2026-11-22T21:03:26Z",
+   "size_kb": 3682
+  },
+  {
+   "full_name": "iyansr/iyansr.id-reborn",
+   "pushed_at": "2026-11-16T14:27:24Z",
+   "size_kb": 114783
+  },
+  {
+   "full_name": "GustavoWidman/portfolio",
+   "pushed_at": "2026-11-21T22:34:49Z",
+   "size_kb": 36976
+  },
+  {
+   "full_name": "0xc0-labs/offby1.cc",
+   "pushed_at": "2026-11-25T21:05:52Z",
+   "size_kb": 548
+  },
+  {
+   "full_name": "KalleHahl/HaloCE-Portfolio",
+   "pushed_at": "2026-11-10T20:13:51Z",
+   "size_kb": 41568
+  },
+  {
+   "full_name": "NikolasRummel/sanity-portfolio",
+   "pushed_at": "2026-11-24T21:53:59Z",
+   "size_kb": 77271
+  },
+  {
+   "full_name": "kitthiphatn/landing-page-for-lomprayah-cargo-nextjs",
+   "pushed_at": "2026-11-26T13:31:45Z",
+   "size_kb": 606
+  },
+  {
+   "full_name": "Zgit-hub237/Zfolio",
+   "pushed_at": "2026-11-29T21:40:51Z",
+   "size_kb": 15869
+  },
+  {
+   "full_name": "trpfrog/trpfrog.net",
+   "pushed_at": "2026-11-28T03:19:43Z",
+   "size_kb": 25480
+  },
+  {
+   "full_name": "calebephrem/website",
+   "pushed_at": "2026-11-28T08:25:26Z",
+   "size_kb": 15288
+  },
+  {
+   "full_name": "mustafagenc/homepage",
+   "pushed_at": "2026-11-28T21:06:50Z",
+   "size_kb": 8272
+  },
+  {
+   "full_name": "incentro-ic/incentro.dev",
+   "pushed_at": "2026-11-20T13:31:22Z",
+   "size_kb": 87
+  },
+  {
+   "full_name": "055-Junaid/arak-lighting-website",
+   "pushed_at": "2026-11-29T05:43:35Z",
+   "size_kb": 76161
+  },
+  {
+   "full_name": "n-k-d/MaterialPortfolio",
+   "pushed_at": "2026-11-19T06:13:45Z",
+   "size_kb": 4663
+  },
+  {
+   "full_name": "Mclakez/NextJS-Portfolio",
+   "pushed_at": "2026-11-14T11:51:33Z",
+   "size_kb": 5066
+  },
+  {
+   "full_name": "payloadcms/website",
+   "pushed_at": "2026-11-19T18:50:40Z",
+   "size_kb": 48056
+  },
+  {
+   "full_name": "nextpointer/next-portfolio",
+   "pushed_at": "2026-11-24T22:53:15Z",
+   "size_kb": 1624
+  },
+  {
+   "full_name": "Khanhbroo/nextjs-portfolio",
+   "pushed_at": "2026-11-23T12:55:49Z",
+   "size_kb": 7854
+  },
+  {
+   "full_name": "jckli/site",
+   "pushed_at": "2026-11-23T03:53:36Z",
+   "size_kb": 16553
+  },
+  {
+   "full_name": "arshak-p/paymama",
+   "pushed_at": "2026-11-07T11:52:32Z",
+   "size_kb": 437
+  },
+  {
+   "full_name": "MatheusAnsel/streamer-landing-page",
+   "pushed_at": "2026-11-21T01:04:56Z",
+   "size_kb": 6823
+  },
+  {
+   "full_name": "cesargdm/cesargdm.com",
+   "pushed_at": "2026-11-17T04:35:00Z",
+   "size_kb": 29998
+  },
+  {
+   "full_name": "ilfanzamstfv/portfolio-web",
+   "pushed_at": "2026-11-14T13:56:36Z",
+   "size_kb": 2106
+  },
+  {
+   "full_name": "Ssw7777/asset-monitor-26-9-6",
+   "pushed_at": "2026-11-10T21:22:37Z",
+   "size_kb": 621
+  },
+  {
+   "full_name": "IgorKowalczyk/igorkowalczyk.dev",
+   "pushed_at": "2026-11-23T22:03:18Z",
+   "size_kb": 1035133
+  },
+  {
+   "full_name": "khou22/khou22.github.io",
+   "pushed_at": "2026-11-24T21:13:36Z",
+   "size_kb": 3171459
+  },
+  {
+   "full_name": "dev-enoch/soltrace",
+   "pushed_at": "2026-11-26T16:09:34Z",
+   "size_kb": 1010
+  },
+  {
+   "full_name": "limnpay/sparklab-website",
+   "pushed_at": "2026-11-06T21:23:39Z",
+   "size_kb": 49296
+  },
+  {
+   "full_name": "ubaid541/portfolio-nextjs",
+   "pushed_at": "2026-11-26T17:49:35Z",
+   "size_kb": 6691
+  },
+  {
+   "full_name": "Ssmith362/AcornElectric",
+   "pushed_at": "2026-11-24T16:02:52Z",
+   "size_kb": 9244
+  },
+  {
+   "full_name": "owenbcoding/owencodes-nextjs",
+   "pushed_at": "2026-11-29T06:42:59Z",
+   "size_kb": 34521
+  },
+  {
+   "full_name": "nirnejak/nirnejak-website",
+   "pushed_at": "2026-11-28T15:08:58Z",
+   "size_kb": 387562
+  },
+  {
+   "full_name": "darshit7/portfolio-ui",
+   "pushed_at": "2026-11-26T18:43:45Z",
+   "size_kb": 1357
+  },
+  {
+   "full_name": "J0Money/payload-practice-site",
+   "pushed_at": "2026-11-23T08:35:17Z",
+   "size_kb": 33562
+  },
+  {
+   "full_name": "mike840609/assets_tracker",
+   "pushed_at": "2026-11-24T09:46:35Z",
+   "size_kb": 26923
+  },
+  {
+   "full_name": "growthstats/gs-portfolio",
+   "pushed_at": "2026-11-23T08:19:22Z",
+   "size_kb": 3859
+  },
+  {
+   "full_name": "atalaycavusoglu/primecareads-website",
+   "pushed_at": "2026-11-08T21:03:48Z",
+   "size_kb": 328
+  },
+  {
+   "full_name": "aaimeraud/ouro",
+   "pushed_at": "2026-11-23T23:50:29Z",
+   "size_kb": 2812
+  },
+  {
+   "full_name": "AIBuissnessGroup/ABGWebsite",
+   "pushed_at": "2026-11-19T06:26:52Z",
+   "size_kb": 443193
+  },
+  {
+   "full_name": "mashafrancis/francismasha.com",
+   "pushed_at": "2026-11-06T10:59:43Z",
+   "size_kb": 97810
+  },
+  {
+   "full_name": "Afsal7359/frk-lighting",
+   "pushed_at": "2026-11-25T18:09:47Z",
+   "size_kb": 16350
+  },
+  {
+   "full_name": "SiroDevs/SiroDevs",
+   "pushed_at": "2026-11-24T20:37:59Z",
+   "size_kb": 36405
+  },
+  {
+   "full_name": "ixartz/SaaS-Boilerplate",
+   "pushed_at": "2026-11-27T21:17:39Z",
+   "size_kb": 6732
+  },
+  {
+   "full_name": "Zainpreneur/nextjs-ref-admin-chronicle",
+   "pushed_at": "2026-11-23T17:16:16Z",
+   "size_kb": 1468
+  },
+  {
+   "full_name": "adel-dot-jpg/personal-website",
+   "pushed_at": "2026-11-17T03:02:11Z",
+   "size_kb": 7718
+  },
+  {
+   "full_name": "mateuslacorte/lacorte",
+   "pushed_at": "2026-11-21T02:37:54Z",
+   "size_kb": 3714
+  },
+  {
+   "full_name": "D4Community/d4-website-revamped",
+   "pushed_at": "2026-11-18T21:15:04Z",
+   "size_kb": 43896
+  },
+  {
+   "full_name": "KasperiP/windows11-portfolio",
+   "pushed_at": "2026-11-22T19:58:36Z",
+   "size_kb": 1734
+  },
+  {
+   "full_name": "sanidhyy/portfolio",
+   "pushed_at": "2026-11-19T14:18:18Z",
+   "size_kb": 4551
+  },
+  {
+   "full_name": "CodeMate-AI/landingpage-nextjs",
+   "pushed_at": "2026-11-30T04:40:51Z",
+   "size_kb": 1308819
+  },
+  {
+   "full_name": "gaureshpai/hseruag",
+   "pushed_at": "2026-11-12T05:09:55Z",
+   "size_kb": 44843
+  },
+  {
+   "full_name": "musbabaff/larethpiercetr",
+   "pushed_at": "2026-11-18T11:48:43Z",
+   "size_kb": 4367
+  },
+  {
+   "full_name": "kavinvalli/kavinvalli.github.io",
+   "pushed_at": "2026-11-27T00:32:38Z",
+   "size_kb": 95210
+  },
+  {
+   "full_name": "LuanRoger/portfolio",
+   "pushed_at": "2026-11-25T19:10:21Z",
+   "size_kb": 9883
+  },
+  {
+   "full_name": "cviterales/portfolio-nextjs",
+   "pushed_at": "2026-11-12T04:41:42Z",
+   "size_kb": 57692
+  },
+  {
+   "full_name": "AlexandreDresch/98.portfolio",
+   "pushed_at": "2026-11-28T02:48:59Z",
+   "size_kb": 14068
+  },
+  {
+   "full_name": "Xennis/react-notion-render",
+   "pushed_at": "2026-11-20T08:13:03Z",
+   "size_kb": 378
+  },
+  {
+   "full_name": "adrianhajdin/accentio",
+   "pushed_at": "2026-11-12T16:48:14Z",
+   "size_kb": 647
+  },
+  {
+   "full_name": "ridwaanhall/ridwaanhall-com",
+   "pushed_at": "2026-11-18T16:26:19Z",
+   "size_kb": 18894
+  },
+  {
+   "full_name": "ocrahq/ocra-site",
+   "pushed_at": "2026-11-29T18:53:40Z",
+   "size_kb": 7949
+  },
+  {
+   "full_name": "rajdeepwif-eng/taskautopilot-web",
+   "pushed_at": "2026-11-10T07:42:50Z",
+   "size_kb": 30760
+  },
+  {
+   "full_name": "ApeiroConstruction/apeiro-website",
+   "pushed_at": "2026-11-26T18:28:39Z",
+   "size_kb": 21269
+  }
+ ]
+}

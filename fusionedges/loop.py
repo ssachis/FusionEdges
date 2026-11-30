@@ -10,11 +10,17 @@ Round 1 is built exactly like the agent-alone arm's first request (agents.onesho
 is a fresh, small request: the failing checks with how to fix them, the build output when it fails, the files written
 so far, package.json, and (FUSIONEDGES_LOOP_IMAGES=1, default) the desktop and phone screenshots of the current
 result when the browser check fails. The loop stops at the first pass: no tokens are spent on a result that works.
+
+    fresh start   (FUSIONEDGES_LOOP_FRESH_AFTER=k, condition loop-fresh) copied from the Debugging Decay Index paper
+                  (Adnan & Kuhn 2025): when the last k rounds failed with exactly the same failing checks, the project is
+                  reset to the untouched host copy and the next round is the round-1 request again, with no history.
+                  Same round ceiling as the plain loop. k=0 (default) never restarts.
 """
 from __future__ import annotations
 
 import os
 import shutil
+import subprocess
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -38,7 +44,20 @@ def settings() -> dict:
     return {"loop_rounds": _env_int("FUSIONEDGES_LOOP_ROUNDS", 6),
             "parallel": _env_int("FUSIONEDGES_PARALLEL", 3),
             "parallel_rounds": _env_int("FUSIONEDGES_PARALLEL_ROUNDS", 2),
-            "images": os.environ.get("FUSIONEDGES_LOOP_IMAGES", "1") != "0"}
+            "images": os.environ.get("FUSIONEDGES_LOOP_IMAGES", "1") != "0",
+            "fresh_after": max(0, int(os.environ.get("FUSIONEDGES_LOOP_FRESH_AFTER", "2") or 0))}
+
+
+def reset_to_baseline(output: Path, log) -> bool:
+    """Throw away every change since the baseline commit (the untouched host copy). node_modules is git-ignored and
+    kept as a warm cache; checker.verify reinstalls when package.json differs."""
+    try:
+        for cmd in (["git", "reset", "-q", "--hard", "HEAD"], ["git", "clean", "-q", "-f", "-d"]):
+            subprocess.run(cmd, cwd=output, check=True, capture_output=True, timeout=120)
+        return True
+    except (OSError, subprocess.SubprocessError) as e:
+        log(f"[loop] fresh start: could not reset the project ({e}); continuing without a reset")
+        return False
 
 
 def _ask(s: Session, msgs: list, log) -> str:
@@ -59,7 +78,7 @@ def _ask(s: Session, msgs: list, log) -> str:
 def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log, verify, component: str = "",
              started_from: str = "source", rounds: int = 6, budget_chars: int | None = None, images: bool = True,
              stop: threading.Event | None = None, label: str = "loop", rounds_dir: Path | None = None,
-             report: dict | None = None) -> dict:
+             report: dict | None = None, fresh_after: int = 0) -> dict:
     """`verify(output, shots_dir)` -> checker.verify(...) result. Returns the usual agent totals plus "loop"."""
     output = Path(output)
     s = Session(label, log)
@@ -71,6 +90,7 @@ def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log
     rounds_log, history = [], []
     passed, stopped_by_other, run_error, summary, last = False, False, "", "", None
     builds = build_failures = no_files = 0
+    fresh_starts, same_streak, prev_keys, attempt_round = 0, 0, None, 1   # attempt_round: round within this attempt
 
     def current_files(room=14000):
         files = []
@@ -125,7 +145,7 @@ def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log
             if no_files >= 2:
                 break
             messages = [{"role": "user", "text": (
-                (messages[0]["text"] if r == 1 else "TASK:\n" + task + "\n\n" + (feedback_text(last, component) if last else ""))
+                (messages[0]["text"] if attempt_round == 1 else "TASK:\n" + task + "\n\n" + (feedback_text(last, component) if last else ""))
                 + "\n\nYou did not output any <<<FILE ...>>> blocks. Output the files now in the required format, then <<<DONE>>>.")}]
             continue
         v = verify(output, (Path(rounds_dir) / f"round-{r}") if rounds_dir else None)
@@ -135,7 +155,7 @@ def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log
             build_failures += v["build"].get("ok") is False
         keys = [f["key"] for f in v["failures"]]
         rounds_log.append({"round": r, "pass": v["pass"], "failures": keys, "files": got["written"],
-                           "build_ok": v["build"].get("ok")})
+                           "build_ok": v["build"].get("ok"), "attempt": fresh_starts + 1})
         log(f"[{label}] round {r}/{rounds}: " + ("PASSES every check" if v["pass"] else "failing: " + ", ".join(keys)))
         if v["pass"]:
             passed = True
@@ -144,6 +164,17 @@ def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log
             break
         if r >= rounds:
             break
+        same_streak = same_streak + 1 if keys == prev_keys else 1
+        prev_keys = keys
+        if fresh_after and same_streak >= fresh_after and reset_to_baseline(output, log):
+            fresh_starts += 1
+            log(f"[{label}] round {r}: same failing checks for {same_streak} rounds; FRESH START from the untouched "
+                f"host (attempt {fresh_starts + 1})")
+            applied = {"written": [], "deleted": [], "copied": [], "errors": []}
+            history, last, same_streak, prev_keys, no_files, attempt_round = [], None, 0, None, 0, 1
+            messages = [{"role": "user", "text": first}]
+            continue
+        attempt_round += 1
         history.append(f"round {r}: failing " + ", ".join(f"{f['key']} ({f['value'][:60]})" for f in v["failures"]))
         need_donor = any(k in ("donor_code", "mounted", "changed") for k in keys)
         text = (f"Round {r + 1} of {rounds}. You are adding the {component or 'requested component'} to the OUTPUT "
@@ -166,6 +197,7 @@ def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log
               "apply_errors": applied["errors"], "tool_calls": 0, "context": context_info,
               "loop": {"label": label, "max_rounds": rounds, "rounds_used": r, "passed": passed,
                        "stopped_by_other": stopped_by_other, "rounds": rounds_log,
+                       "fresh_after": fresh_after, "fresh_starts": fresh_starts,
                        "last_failures": [f["key"] for f in (last or {}).get("failures", [])] if last else ["not-checked"],
                        "last_build_ok": (last or {}).get("build", {}).get("ok") if last else None}})
     if run_error:
@@ -287,6 +319,8 @@ def run_for_pipeline(edit: str, task: str, source: Path, donor: Path, project: P
             f"pass every check wins")
         return run_parallel(task, source, donor, project, scan, log, verify, component, started_from,
                             cfg["parallel"], cfg["parallel_rounds"], budget_chars, cfg["images"])
-    log(f"[loop] one agent, up to {cfg['loop_rounds']} rounds; it stops at the first round that passes every check")
+    fresh = cfg["fresh_after"] if edit == "loop-fresh" else 0
+    log(f"[loop] one agent, up to {cfg['loop_rounds']} rounds; it stops at the first round that passes every check"
+        + (f"; fresh start after {fresh} rounds with the same failing checks" if fresh else ""))
     return run_loop(task, source, donor, project, scan, log, verify, component, started_from, cfg["loop_rounds"],
-                    budget_chars, cfg["images"], rounds_dir=project.parent / "rounds")
+                    budget_chars, cfg["images"], rounds_dir=project.parent / "rounds", fresh_after=fresh)

@@ -1,0 +1,108 @@
+{
+ "tried": {
+  "dev-zyrushiyao/portfolio-v3": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "Shramkoweb/Portfolio": {
+   "ok": true,
+   "url": "https://github.com/Shramkoweb/Portfolio/tree/2a989a432f3027d22ff7c4cb6ef18c5b4241343f",
+   "file": "components/header.tsx",
+   "sha256": "cefabbde8985f8206cbd97284a875dc360740e5a58591514827fbb9f84f816f9"
+  },
+  "heywood-dev/website": {
+   "ok": true,
+   "url": "https://github.com/heywood-dev/website/tree/c6b83e1c5c306265fea3dec22d6f4404ea505de6",
+   "file": "src/components/nav.tsx",
+   "sha256": "5d0909f30dd2a4effce0b7d22562400e102ca03043d6fa25b0af02a0fef93ed2"
+  },
+  "eddedd88/nextjs-template": {
+   "ok": true,
+   "url": "https://github.com/eddedd88/nextjs-template/tree/cee0ee45d1c2f3fe896f7b81eaed0e07e849bfc9",
+   "file": "src/app/(website)/_components/navbar.tsx",
+   "sha256": "67dd1464368116798478e7665953846c8e6037607cba1a096470b3db3cd618d0"
+  },
+  "robertying/thursday": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "okeken/nextjs-saas-landing": {
+   "ok": false,
+   "why": "not a Next.js + React app"
+  },
+  "bulwarkmail/website": {
+   "ok": true,
+   "url": "https://github.com/bulwarkmail/website/tree/cf00cbf22fbfe795731b7b1eaba9262b3f47a8f7",
+   "file": "src/components/navbar.tsx",
+   "sha256": "c37f743a3043c3b333e9fb554d0769fc69d25d97c4ffc66e5dab3fa381eaae1c"
+  },
+  "jhancock532/bristol-social-groups": {
+   "ok": true,
+   "url": "https://github.com/jhancock532/bristol-social-groups/tree/ba688da5058ec3db347f96440a89f0f99eb18bc7",
+   "file": "src/components/Header/Header.tsx",
+   "sha256": "263baeed503046d1e5b85982658f731ded388f355d6429849f103c6c29d45abc"
+  },
+  "DeibydBarragan/portfolio": {
+   "ok": true,
+   "url": "https://github.com/DeibydBarragan/portfolio/tree/377216fa642090e1b27e1164af064024e2b2dcf5",
+   "file": "src/components/navbar/Navbar.tsx",
+   "sha256": "094bc1229a55b60c2c3d457a7b569dfe7c19bb7055d233160d4966c135198e02"
+  },
+  "KaranJayakumar/portfolio": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "Himkush1414/manik-portfolio": {
+   "ok": false,
+   "why": "not a Next.js + React app"
+  },
+  "matteodante/portfolio-cockpit": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "chasecee/chasecee.com": {
+   "ok": false,
+   "why": "not a Next.js + React app"
+  },
+  "pc-Blog/lxpavilion": {
+   "ok": true,
+   "url": "https://github.com/pc-Blog/lxpavilion/tree/1a92c4ae879547b54b1caeb65283805e50bc4118",
+   "file": "app/_components/layout/Header.tsx",
+   "sha256": "e392ec3eafcf9cf063c4499b25e08e32f8d67ae15f182bf7e1e23861bc4a2a0d"
+  },
+  "Harding-Labs/landing-page": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "alirezasafaei-dev/auditsystems": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "sarozpradhan64/React-Next-Portfolio": {
+   "ok": true,
+   "url": "https://github.com/sarozpradhan64/React-Next-Portfolio/tree/0cbc58f1122657ccac29fbc16c25084075f5d962",
+   "file": "src/components/layouts/Navigation.tsx",
+   "sha256": "feaae28535157773ee6c7c44709cafd93e6cc1eaecfa8053b78a012f09fc8bbd"
+  },
+  "hajdu-patrik/3D-Printer-Slicer-Website": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "Dinusha-Fernando/Portfolio-website": {
+   "ok": true,
+   "url": "https://github.com/Dinusha-Fernando/Portfolio-website/tree/caa0144fc00f460ab21f43b1338b653d46190a59",
+   "file": "app/components/Navbar.tsx",
+   "sha256": "adbd8318fb28cd30c2f075ccee0860abf131bc9a47f3cb0f6eb6515e339f7ec9"
+  },
+  "johnrathgeber/website": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "hhimanish/dhruvsatya": {
+   "ok": true,
+   "url": "https://github.com/hhimanish/dhruvsatya/tree/74138b0139641a2d7b2c2a100c10b8d7c0f198a9",
+   "file": "src/components/layout/Navbar.tsx",
+   "sha256": "88ad74d841d35637d728ca4329226f7b6d2ebcc97d6835c3d817d9e658374b84"
+  }
+ }
+}
