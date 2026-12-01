@@ -87,7 +87,40 @@ PROBE = r"""
     const [hi, lo] = [lum(fg), lum(bg)].sort((a, b) => b - a), ratio = (hi + 0.05) / (lo + 0.05);
     if (ratio < 2) lowContrast.push({text: own.slice(0, 40), ratio: Math.round(ratio * 100) / 100});
   }
+  // v10 (Dec 1): is the navbar actually styled? Three signals, each from browser defaults, not tuned on labels:
+  // links in the user-agent default look (blue/purple + underline), raw browser buttons, and utility classes
+  // (Tailwind-style) that are in the markup but not applied (the donor's CSS never reached the page).
+  const isDefaultLink = a => { const s = getComputedStyle(a), c = rgb(s.color);
+    const blue = (c.r === 0 && c.g === 0 && (c.b === 238 || c.b === 255)) || (c.r === 85 && c.g === 26 && c.b === 139);
+    return blue && /underline/.test(s.textDecorationLine || s.textDecoration || ''); };
+  const isDefaultButton = b => { const s = getComputedStyle(b), c = rgb(s.backgroundColor);
+    const grey = [[239, 239, 239], [240, 240, 240], [233, 233, 237], [221, 221, 221]].some(([x, y, z]) => c.r === x && c.g === y && c.b === z && c.a > 0.9);
+    return grey && s.appearance !== 'none' && s.borderTopStyle === 'outset'; };
+  const RESP = /^(sm|md|lg|xl|2xl):(flex|grid|block|hidden|inline-flex|inline-block|inline)$/;
+  const expect = {flex: s => /flex/.test(s.display), 'inline-flex': s => /flex/.test(s.display), grid: s => /grid/.test(s.display),   // inside a flex/grid parent, inline-* computes as its block form
+    hidden: s => s.display === 'none', 'items-center': s => s.alignItems === 'center',
+    'justify-between': s => s.justifyContent === 'space-between', 'justify-center': s => s.justifyContent === 'center',
+    absolute: s => s.position === 'absolute', fixed: s => s.position === 'fixed', sticky: s => s.position === 'sticky',
+    'rounded-full': s => s.borderTopLeftRadius !== '0px', 'font-bold': s => +s.fontWeight >= 700,
+    'font-semibold': s => +s.fontWeight >= 600, uppercase: s => s.textTransform === 'uppercase'};
+  const DISPLAY = new Set(['flex', 'inline-flex', 'grid', 'hidden']);
+  let utilEls = 0, unapplied = 0; const unappliedEx = [];
+  if (bar) for (const el of [bar, ...bar.querySelectorAll('*')]) {
+    const toks = String(el.getAttribute('class') || '').split(/\s+/).filter(Boolean);
+    const resp = toks.some(t => RESP.test(t));
+    const mine = toks.filter(t => expect[t] && !(resp && DISPLAY.has(t)));
+    if (!mine.length) continue;
+    utilEls++;
+    const s = getComputedStyle(el), bad = mine.filter(t => !expect[t](s));
+    if (bad.length) { unapplied++; if (unappliedEx.length < 5) unappliedEx.push(`<${el.tagName.toLowerCase()} class="${bad.join(' ')}">`); }
+  }
+  const visLinks = bar ? [...bar.querySelectorAll('a')].filter(vis) : [];
+  const visButtons = bar ? [...bar.querySelectorAll('button')].filter(vis) : [];
+  const styling = {links: visLinks.length, default_links: visLinks.filter(isDefaultLink).length,
+    buttons: visButtons.length, default_buttons: visButtons.filter(isDefaultButton).length,
+    utility_elements: utilEls, unapplied_utilities: unapplied, unapplied_examples: unappliedEx};
   return {
+    styling,
     low_contrast: lowContrast.slice(0, 10),
     found: !!bar,
     hidden: [...new Set(hidden)].slice(0, 30),
@@ -245,6 +278,21 @@ def problems(result: dict, baseline: dict | None = None, component: str = "navba
             if v.get("found") and low:
                 out.append(f"On {label} the {name}'s text is nearly unreadable against its background: "
                            + ", ".join(f"'{x['text']}' ({x['ratio']}:1)" for x in low[:3]) + " (needs at least 3:1).")
+            st, bst = v.get("styling") or {}, (base_vp_early.get("styling") or {})
+            if v.get("found") and result.get("component") != "footer" and st:
+                why = []
+                if st.get("default_links", 0) >= 2 and st["default_links"] >= 0.5 * max(1, st.get("links", 0)) \
+                        and st["default_links"] > bst.get("default_links", 0):
+                    why.append(f"{st['default_links']} of its {st['links']} links show the browser's default look (blue, underlined)")
+                if st.get("default_buttons", 0) >= 1 and st["default_buttons"] > bst.get("default_buttons", 0):
+                    why.append(f"{st['default_buttons']} button(s) are raw, unstyled browser buttons")
+                if st.get("unapplied_utilities", 0) >= 3 and st["unapplied_utilities"] >= 0.3 * max(1, st.get("utility_elements", 0)) \
+                        and st["unapplied_utilities"] > bst.get("unapplied_utilities", 0):
+                    why.append(f"{st['unapplied_utilities']} of {st['utility_elements']} elements carry utility classes that are not "
+                               f"applied (e.g. {', '.join(st.get('unapplied_examples', [])[:2])}): the donor's CSS (Tailwind?) "
+                               f"is not set up in this site")
+                if why:
+                    out.append(f"On {label} the {name} is unstyled: " + "; ".join(why) + ".")
             if result.get("component") != "footer" and v.get("found") and (v.get("height") or 0) > 160:
                 out.append(f"On {label} the {name} is {v['height']}px tall: it is probably unstyled.")
         base_vp = ((baseline or {}).get("viewports") or {}).get(vp) or {}

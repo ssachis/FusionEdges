@@ -12,9 +12,9 @@ from tests.test_flow import FIX
 
 OK, WHY = browser.available()
 TEXT = "<main><h1>My site</h1><p>" + "Some words about this site. " * 20 + "</p></main>"
-GOOD = ('<!doctype html><html><head><meta name="viewport" content="width=device-width"></head><body>'
+GOOD = ('<!doctype html><html><head><meta name="viewport" content="width=device-width"><style>a{color:#222;text-decoration:none}</style></head><body>'
         '<header class="navbar"><a href="/">Home</a><a href="/about">About</a><a href="/blog">Blog</a></header>' + TEXT + '</body></html>')
-HIDDEN = ('<!doctype html><html><head><meta name="viewport" content="width=device-width"></head><body>'
+HIDDEN = ('<!doctype html><html><head><meta name="viewport" content="width=device-width"><style>a{color:#222;text-decoration:none}</style></head><body>'
           '<header class="navbar"><a href="/">Logo</a><nav style="display:none"><a href="/about">About</a>'
           '<a href="/blog">Blog</a></nav></header>' + TEXT + '</body></html>')
 CRASH = GOOD.replace("</body>", "<script>addEventListener('scroll', () => document.querySelector('.gone').offsetTop)</script>"
@@ -97,7 +97,7 @@ class BrowserProblemsTest(unittest.TestCase):
         self.assertEqual(browser.problems({"skipped": True, "reason": "x"}), [])
 
 
-MENU_ONLY = ('<!doctype html><html><head><meta name="viewport" content="width=device-width"></head><body>'
+MENU_ONLY = ('<!doctype html><html><head><meta name="viewport" content="width=device-width"><style>a{color:#222;text-decoration:none}</style></head><body>'
              '<header class="navbar"><a href="/">~/ Me</a><a href="/gh">Star</a><button>☰</button>'
              '<nav style="display:none"><a href="/">Home</a><a href="/about">About</a><a href="/p">Projects</a></nav></header>'
              + TEXT + '</body></html>')
