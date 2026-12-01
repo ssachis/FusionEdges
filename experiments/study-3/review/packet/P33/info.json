@@ -1,0 +1,33 @@
+{
+ "pair": "P33",
+ "donor_navbar_file": "src/components/layout/Navbar.tsx",
+ "host_texts_that_must_survive": [
+  "Ajay P",
+  "About Me"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg"
+   ]
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": [
+    "B-desktop.jpg",
+    "B-mobile.jpg",
+    "B-desktop-component.jpg",
+    "B-mobile-component.jpg"
+   ]
+  },
+  "C": {
+   "site_built": true,
+   "screenshots": [
+    "C-desktop.jpg",
+    "C-mobile.jpg"
+   ]
+  }
+ }
+}

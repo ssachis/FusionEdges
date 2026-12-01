@@ -1,0 +1,1266 @@
+{
+ "summary": {
+  "checks_version": 9,
+  "errors": 0,
+  "v5_vs_review": {
+   "n": 120,
+   "tp": 30,
+   "fp": 13,
+   "fn": 16,
+   "tn": 61,
+   "precision": 0.698,
+   "recall": 0.652,
+   "kappa": 0.482
+  },
+  "v9_vs_review": {
+   "n": 120,
+   "tp": 25,
+   "fp": 11,
+   "fn": 21,
+   "tn": 63,
+   "precision": 0.694,
+   "recall": 0.543,
+   "kappa": 0.412
+  },
+  "by_arm": {
+   "prompt": {
+    "v5": 16,
+    "v9": 16
+   },
+   "loop": {
+    "v5": 27,
+    "v9": 20
+   }
+  },
+  "lost_passes": [
+   {
+    "run_id": "20261109-092005-loop-w1",
+    "arm": "loop",
+    "newly_failing": [
+     "kept"
+    ],
+    "review": "works"
+   },
+   {
+    "run_id": "20261109-093906-loop-w1",
+    "arm": "loop",
+    "newly_failing": [
+     "kept"
+    ],
+    "review": "works"
+   },
+   {
+    "run_id": "20261109-091619-loop-w2",
+    "arm": "loop",
+    "newly_failing": [
+     "kept"
+    ],
+    "review": "partly"
+   },
+   {
+    "run_id": "20261109-093249-loop-w2",
+    "arm": "loop",
+    "newly_failing": [
+     "kept"
+    ],
+    "review": "works"
+   },
+   {
+    "run_id": "20261109-095208-loop-w2",
+    "arm": "loop",
+    "newly_failing": [
+     "kept"
+    ],
+    "review": "works"
+   },
+   {
+    "run_id": "20261109-091148-loop-w3",
+    "arm": "loop",
+    "newly_failing": [
+     "kept"
+    ],
+    "review": "works"
+   },
+   {
+    "run_id": "20261109-090654-loop-w3",
+    "arm": "loop",
+    "newly_failing": [
+     "kept"
+    ],
+    "review": "partly"
+   }
+  ]
+ },
+ "runs": [
+  {
+   "run_id": "20261109-090857-loop-w1",
+   "arm": "loop",
+   "task": "fabian-gams--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-090839-prompt-w1",
+   "arm": "prompt",
+   "task": "fabian-gams--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-090948-loop-w1",
+   "arm": "loop",
+   "task": "sri-3116--kaganmert",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-091018-prompt-w1",
+   "arm": "prompt",
+   "task": "sri-3116--kaganmert",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-091050-loop-w1",
+   "arm": "loop",
+   "task": "rajharsh03--igorkowalczyk",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-091316-prompt-w1",
+   "arm": "prompt",
+   "task": "rajharsh03--igorkowalczyk",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-091446-loop-w1",
+   "arm": "loop",
+   "task": "mbronstein1--kaganmert",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-091658-prompt-w1",
+   "arm": "prompt",
+   "task": "mbronstein1--kaganmert",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-090527-loop-w1",
+   "arm": "loop",
+   "task": "oliver-sampa--coderx85",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-090451-prompt-w1",
+   "arm": "prompt",
+   "task": "oliver-sampa--coderx85",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-092005-loop-w1",
+   "arm": "loop",
+   "task": "arif596--tejas164321",
+   "v5": true,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-091917-prompt-w1",
+   "arm": "prompt",
+   "task": "arif596--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-092407-loop-w1",
+   "arm": "loop",
+   "task": "technical-club-flux-sati--abjt14",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-092116-prompt-w1",
+   "arm": "prompt",
+   "task": "technical-club-flux-sati--abjt14",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-093015-loop-w1",
+   "arm": "loop",
+   "task": "suryaaxc--ahnafnafee",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-093050-prompt-w1",
+   "arm": "prompt",
+   "task": "suryaaxc--ahnafnafee",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-090642-loop-w1",
+   "arm": "loop",
+   "task": "xshshahab--coderx85",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-090603-prompt-w1",
+   "arm": "prompt",
+   "task": "xshshahab--coderx85",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-090802-loop-w1",
+   "arm": "loop",
+   "task": "darzjohn--shubhamverma1811",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-090728-prompt-w1",
+   "arm": "prompt",
+   "task": "darzjohn--shubhamverma1811",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093729-loop-w1",
+   "arm": "loop",
+   "task": "fabian-gams--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-093700-prompt-w1",
+   "arm": "prompt",
+   "task": "fabian-gams--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-093906-loop-w1",
+   "arm": "loop",
+   "task": "sri-3116--kaganmert",
+   "v5": true,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093828-prompt-w1",
+   "arm": "prompt",
+   "task": "sri-3116--kaganmert",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-093943-loop-w1",
+   "arm": "loop",
+   "task": "rajharsh03--igorkowalczyk",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-094137-prompt-w1",
+   "arm": "prompt",
+   "task": "rajharsh03--igorkowalczyk",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-094443-loop-w1",
+   "arm": "loop",
+   "task": "mbronstein1--kaganmert",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-094256-prompt-w1",
+   "arm": "prompt",
+   "task": "mbronstein1--kaganmert",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093215-loop-w1",
+   "arm": "loop",
+   "task": "oliver-sampa--coderx85",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-093256-prompt-w1",
+   "arm": "prompt",
+   "task": "oliver-sampa--coderx85",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-094545-loop-w1",
+   "arm": "loop",
+   "task": "arif596--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-094639-prompt-w1",
+   "arm": "prompt",
+   "task": "arif596--tejas164321",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-094737-loop-w1",
+   "arm": "loop",
+   "task": "technical-club-flux-sati--abjt14",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-095655-prompt-w1",
+   "arm": "prompt",
+   "task": "technical-club-flux-sati--abjt14",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-100252-loop-w1",
+   "arm": "loop",
+   "task": "suryaaxc--ahnafnafee",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-100144-prompt-w1",
+   "arm": "prompt",
+   "task": "suryaaxc--ahnafnafee",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-093409-loop-w1",
+   "arm": "loop",
+   "task": "xshshahab--coderx85",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093333-prompt-w1",
+   "arm": "prompt",
+   "task": "xshshahab--coderx85",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093616-loop-w1",
+   "arm": "loop",
+   "task": "darzjohn--shubhamverma1811",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093539-prompt-w1",
+   "arm": "prompt",
+   "task": "darzjohn--shubhamverma1811",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-091320-loop-w2",
+   "arm": "loop",
+   "task": "nahidhk--alvin-dennis",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-091201-prompt-w2",
+   "arm": "prompt",
+   "task": "nahidhk--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-091619-loop-w2",
+   "arm": "loop",
+   "task": "sri-3116--aniruddhaadak80",
+   "v5": true,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-091546-prompt-w2",
+   "arm": "prompt",
+   "task": "sri-3116--aniruddhaadak80",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-091705-loop-w2",
+   "arm": "loop",
+   "task": "dineshkumar-mb--abjt14",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-091910-prompt-w2",
+   "arm": "prompt",
+   "task": "dineshkumar-mb--abjt14",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-092137-loop-w2",
+   "arm": "loop",
+   "task": "mbronstein1--tiendat2204",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-092106-prompt-w2",
+   "arm": "prompt",
+   "task": "mbronstein1--tiendat2204",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-092647-loop-w2",
+   "arm": "loop",
+   "task": "axelfhagen--aniruddhaadak80",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-092352-prompt-w2",
+   "arm": "prompt",
+   "task": "axelfhagen--aniruddhaadak80",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-093249-loop-w2",
+   "arm": "loop",
+   "task": "technical-club-flux-sati--alemoraru",
+   "v5": true,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-092942-prompt-w2",
+   "arm": "prompt",
+   "task": "technical-club-flux-sati--alemoraru",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093803-loop-w2",
+   "arm": "loop",
+   "task": "rakib-gazi--memoona-tech",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093721-prompt-w2",
+   "arm": "prompt",
+   "task": "rakib-gazi--memoona-tech",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-090610-loop-w2",
+   "arm": "loop",
+   "task": "oliver-sampa--igorkowalczyk",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-090456-prompt-w2",
+   "arm": "prompt",
+   "task": "oliver-sampa--igorkowalczyk",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-090828-loop-w2",
+   "arm": "loop",
+   "task": "prerna12github--alemoraru",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-090749-prompt-w2",
+   "arm": "prompt",
+   "task": "prerna12github--alemoraru",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-091007-loop-w2",
+   "arm": "loop",
+   "task": "darzjohn--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-090911-prompt-w2",
+   "arm": "prompt",
+   "task": "darzjohn--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-094649-loop-w2",
+   "arm": "loop",
+   "task": "nahidhk--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-094512-prompt-w2",
+   "arm": "prompt",
+   "task": "nahidhk--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-095208-loop-w2",
+   "arm": "loop",
+   "task": "sri-3116--aniruddhaadak80",
+   "v5": true,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-095132-prompt-w2",
+   "arm": "prompt",
+   "task": "sri-3116--aniruddhaadak80",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-095250-loop-w2",
+   "arm": "loop",
+   "task": "dineshkumar-mb--abjt14",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-095549-prompt-w2",
+   "arm": "prompt",
+   "task": "dineshkumar-mb--abjt14",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-095638-loop-w2",
+   "arm": "loop",
+   "task": "mbronstein1--tiendat2204",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-095627-prompt-w2",
+   "arm": "prompt",
+   "task": "mbronstein1--tiendat2204",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-095758-loop-w2",
+   "arm": "loop",
+   "task": "axelfhagen--aniruddhaadak80",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-100309-prompt-w2",
+   "arm": "prompt",
+   "task": "axelfhagen--aniruddhaadak80",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-101838-loop-w2",
+   "arm": "loop",
+   "task": "technical-club-flux-sati--alemoraru",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-101531-prompt-w2",
+   "arm": "prompt",
+   "task": "technical-club-flux-sati--alemoraru",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-102340-loop-w2",
+   "arm": "loop",
+   "task": "rakib-gazi--memoona-tech",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-102255-prompt-w2",
+   "arm": "prompt",
+   "task": "rakib-gazi--memoona-tech",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093958-loop-w2",
+   "arm": "loop",
+   "task": "oliver-sampa--igorkowalczyk",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-093852-prompt-w2",
+   "arm": "prompt",
+   "task": "oliver-sampa--igorkowalczyk",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-094121-loop-w2",
+   "arm": "loop",
+   "task": "prerna12github--alemoraru",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-094041-prompt-w2",
+   "arm": "prompt",
+   "task": "prerna12github--alemoraru",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-094201-loop-w2",
+   "arm": "loop",
+   "task": "darzjohn--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-094419-prompt-w2",
+   "arm": "prompt",
+   "task": "darzjohn--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-091148-loop-w3",
+   "arm": "loop",
+   "task": "nahidhk--akhila-ariyachan",
+   "v5": true,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-091409-prompt-w3",
+   "arm": "prompt",
+   "task": "nahidhk--akhila-ariyachan",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-091539-loop-w3",
+   "arm": "loop",
+   "task": "rajharsh03--shubhamverma1811",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-091634-prompt-w3",
+   "arm": "prompt",
+   "task": "rajharsh03--shubhamverma1811",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-091650-loop-w3",
+   "arm": "loop",
+   "task": "dineshkumar-mb--ahnafnafee",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-091834-prompt-w3",
+   "arm": "prompt",
+   "task": "dineshkumar-mb--ahnafnafee",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-092024-loop-w3",
+   "arm": "loop",
+   "task": "arif596--memoona-tech",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-091941-prompt-w3",
+   "arm": "prompt",
+   "task": "arif596--memoona-tech",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-092315-loop-w3",
+   "arm": "loop",
+   "task": "axelfhagen--divijg19",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-092105-prompt-w3",
+   "arm": "prompt",
+   "task": "axelfhagen--divijg19",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-092707-loop-w3",
+   "arm": "loop",
+   "task": "suryaaxc--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-092528-prompt-w3",
+   "arm": "prompt",
+   "task": "suryaaxc--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-092752-loop-w3",
+   "arm": "loop",
+   "task": "rakib-gazi--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093002-prompt-w3",
+   "arm": "prompt",
+   "task": "rakib-gazi--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-090501-loop-w3",
+   "arm": "loop",
+   "task": "xshshahab--tiendat2204",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-090613-prompt-w3",
+   "arm": "prompt",
+   "task": "xshshahab--tiendat2204",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-090654-loop-w3",
+   "arm": "loop",
+   "task": "prerna12github--divijg19",
+   "v5": true,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-090857-prompt-w3",
+   "arm": "prompt",
+   "task": "prerna12github--divijg19",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-091017-loop-w3",
+   "arm": "loop",
+   "task": "fabian-gams--akhila-ariyachan",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-091104-prompt-w3",
+   "arm": "prompt",
+   "task": "fabian-gams--akhila-ariyachan",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-094001-loop-w3",
+   "arm": "loop",
+   "task": "nahidhk--akhila-ariyachan",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-094301-prompt-w3",
+   "arm": "prompt",
+   "task": "nahidhk--akhila-ariyachan",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-094523-loop-w3",
+   "arm": "loop",
+   "task": "rajharsh03--shubhamverma1811",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-094435-prompt-w3",
+   "arm": "prompt",
+   "task": "rajharsh03--shubhamverma1811",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-094738-loop-w3",
+   "arm": "loop",
+   "task": "dineshkumar-mb--ahnafnafee",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-094547-prompt-w3",
+   "arm": "prompt",
+   "task": "dineshkumar-mb--ahnafnafee",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-095104-loop-w3",
+   "arm": "loop",
+   "task": "arif596--memoona-tech",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-095001-prompt-w3",
+   "arm": "prompt",
+   "task": "arif596--memoona-tech",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-095142-loop-w3",
+   "arm": "loop",
+   "task": "axelfhagen--divijg19",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-095628-prompt-w3",
+   "arm": "prompt",
+   "task": "axelfhagen--divijg19",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-095951-loop-w3",
+   "arm": "loop",
+   "task": "suryaaxc--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-100333-prompt-w3",
+   "arm": "prompt",
+   "task": "suryaaxc--tejas164321",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-100953-loop-w3",
+   "arm": "loop",
+   "task": "rakib-gazi--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-100421-prompt-w3",
+   "arm": "prompt",
+   "task": "rakib-gazi--alvin-dennis",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "works"
+  },
+  {
+   "run_id": "20261109-093114-loop-w3",
+   "arm": "loop",
+   "task": "xshshahab--tiendat2204",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "no-build"
+  },
+  {
+   "run_id": "20261109-093210-prompt-w3",
+   "arm": "prompt",
+   "task": "xshshahab--tiendat2204",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-093530-loop-w3",
+   "arm": "loop",
+   "task": "prerna12github--divijg19",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-093407-prompt-w3",
+   "arm": "prompt",
+   "task": "prerna12github--divijg19",
+   "v5": false,
+   "v9": false,
+   "newly_failing": [
+    "kept"
+   ],
+   "review": "broken"
+  },
+  {
+   "run_id": "20261109-093916-loop-w3",
+   "arm": "loop",
+   "task": "fabian-gams--akhila-ariyachan",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "partly"
+  },
+  {
+   "run_id": "20261109-093829-prompt-w3",
+   "arm": "prompt",
+   "task": "fabian-gams--akhila-ariyachan",
+   "v5": true,
+   "v9": true,
+   "newly_failing": [],
+   "review": "works"
+  }
+ ]
+}

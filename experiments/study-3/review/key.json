@@ -1,0 +1,402 @@
+{
+ "P01": {
+  "task": "mesinkasir--eddedd88",
+  "repeat": 1,
+  "A": "loop-fresh",
+  "A_run": "20261130-132142-loop-fresh-w1",
+  "B": "loop",
+  "B_run": "20261130-132017-loop-w1",
+  "C": "prompt",
+  "C_run": "20261130-132243-prompt-w1"
+ },
+ "P02": {
+  "task": "mesinkasir--eddedd88",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261130-205624-loop-w1",
+  "B": "loop-fresh",
+  "B_run": "20261130-205341-loop-fresh-w1",
+  "C": "prompt",
+  "C_run": "20261130-205542-prompt-w1"
+ },
+ "P03": {
+  "task": "mesinkasir--heywood-dev",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-132319-prompt-w2",
+  "B": "loop-fresh",
+  "B_run": "20261130-132500-loop-fresh-w2",
+  "C": "loop",
+  "C_run": "20261130-132023-loop-w2"
+ },
+ "P04": {
+  "task": "mesinkasir--heywood-dev",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261130-222056-loop-w2",
+  "B": "loop-fresh",
+  "B_run": "20261130-221602-loop-fresh-w2",
+  "C": "prompt",
+  "C_run": "20261130-221920-prompt-w2"
+ },
+ "P05": {
+  "task": "omkarparhad88--heywood-dev",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-132350-prompt-w3",
+  "B": "loop-fresh",
+  "B_run": "20261130-132529-loop-fresh-w3",
+  "C": "loop",
+  "C_run": "20261130-132026-loop-w3"
+ },
+ "P06": {
+  "task": "omkarparhad88--heywood-dev",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261130-205322-loop-w3",
+  "B": "loop-fresh",
+  "B_run": "20261130-205125-loop-fresh-w3",
+  "C": "prompt",
+  "C_run": "20261130-205218-prompt-w3"
+ },
+ "P07": {
+  "task": "omkarparhad88--pc-blog",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261130-132439-loop-w1",
+  "B": "prompt",
+  "B_run": "20261130-132337-prompt-w1",
+  "C": "loop-fresh",
+  "C_run": "20261130-202735-loop-fresh-w1"
+ },
+ "P08": {
+  "task": "omkarparhad88--pc-blog",
+  "repeat": 2,
+  "A": "loop-fresh",
+  "A_run": "20261130-205839-loop-fresh-w1",
+  "B": "prompt",
+  "B_run": "20261130-205950-prompt-w1",
+  "C": "loop",
+  "C_run": "20261130-205753-loop-w1"
+ },
+ "P09": {
+  "task": "shubhradeepp--pc-blog",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-203108-prompt-w2",
+  "B": "loop",
+  "B_run": "20261130-202924-loop-w2",
+  "C": "loop-fresh",
+  "C_run": "20261130-202741-loop-fresh-w2"
+ },
+ "P10": {
+  "task": "shubhradeepp--pc-blog",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261130-222428-loop-w2",
+  "B": "loop-fresh",
+  "B_run": "20261130-222701-loop-fresh-w2",
+  "C": "prompt",
+  "C_run": "20261130-222258-prompt-w2"
+ },
+ "P11": {
+  "task": "shubhradeepp--shramkoweb",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-202747-prompt-w3",
+  "B": "loop-fresh",
+  "B_run": "20261130-202930-loop-fresh-w3",
+  "C": "loop",
+  "C_run": "20261130-220342-loop-w3"
+ },
+ "P12": {
+  "task": "shubhradeepp--shramkoweb",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261130-210011-loop-w3",
+  "B": "prompt",
+  "B_run": "20261130-205841-prompt-w3",
+  "C": "loop-fresh",
+  "C_run": "20261130-205625-loop-fresh-w3"
+ },
+ "P13": {
+  "task": "riizuki--shramkoweb",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261130-202933-loop-w1",
+  "B": "prompt",
+  "B_run": "20261130-203058-prompt-w1",
+  "C": "loop-fresh",
+  "C_run": "20261130-203144-loop-fresh-w1"
+ },
+ "P14": {
+  "task": "riizuki--shramkoweb",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261130-210122-loop-w1",
+  "B": "prompt",
+  "B_run": "20261130-210037-prompt-w1",
+  "C": "loop-fresh",
+  "C_run": "20261130-210215-loop-fresh-w1"
+ },
+ "P15": {
+  "task": "riizuki--bulwarkmail",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-203406-prompt-w2",
+  "B": "loop-fresh",
+  "B_run": "20261130-203323-loop-fresh-w2",
+  "C": "loop",
+  "C_run": "20261130-203238-loop-w2"
+ },
+ "P16": {
+  "task": "riizuki--bulwarkmail",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261130-223209-loop-w2",
+  "B": "loop-fresh",
+  "B_run": "20261130-223124-loop-fresh-w2",
+  "C": "prompt",
+  "C_run": "20261130-222911-prompt-w2"
+ },
+ "P17": {
+  "task": "kareemgamal8--bulwarkmail",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-203228-prompt-w3",
+  "B": "loop",
+  "B_run": "20261130-203346-loop-w3",
+  "C": "loop-fresh",
+  "C_run": "20261130-203059-loop-fresh-w3"
+ },
+ "P18": {
+  "task": "kareemgamal8--bulwarkmail",
+  "repeat": 2,
+  "A": "loop",
+  "A_run": "20261130-210248-loop-w3",
+  "B": "prompt",
+  "B_run": "20261130-210505-prompt-w3",
+  "C": "loop-fresh",
+  "C_run": "20261130-210547-loop-fresh-w3"
+ },
+ "P19": {
+  "task": "kareemgamal8--sarozpradhan64",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261130-203541-loop-w1",
+  "B": "loop-fresh",
+  "B_run": "20261130-203332-loop-fresh-w1",
+  "C": "prompt",
+  "C_run": "20261130-203834-prompt-w1"
+ },
+ "P20": {
+  "task": "kareemgamal8--sarozpradhan64",
+  "repeat": 2,
+  "A": "loop-fresh",
+  "A_run": "20261130-210603-loop-fresh-w1",
+  "B": "prompt",
+  "B_run": "20261130-210323-prompt-w1",
+  "C": "loop",
+  "C_run": "20261130-210439-loop-w1"
+ },
+ "P21": {
+  "task": "sahitya1903--sarozpradhan64",
+  "repeat": 1,
+  "A": "loop-fresh",
+  "A_run": "20261130-203833-loop-fresh-w2",
+  "B": "prompt",
+  "B_run": "20261130-220321-prompt-w2",
+  "C": "loop",
+  "C_run": "20261130-203521-loop-w2"
+ },
+ "P22": {
+  "task": "sahitya1903--sarozpradhan64",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261130-223340-prompt-w2",
+  "B": "loop-fresh",
+  "B_run": "20261130-223254-loop-fresh-w2",
+  "C": "loop",
+  "C_run": "20261130-223501-loop-w2"
+ },
+ "P23": {
+  "task": "sahitya1903--dinusha-fernando",
+  "repeat": 1,
+  "A": "loop-fresh",
+  "A_run": "20261130-203618-loop-fresh-w3",
+  "B": "loop",
+  "B_run": "20261130-204001-loop-w3",
+  "C": "prompt",
+  "C_run": "20261130-203832-prompt-w3"
+ },
+ "P24": {
+  "task": "sahitya1903--dinusha-fernando",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261130-211003-prompt-w3",
+  "B": "loop-fresh",
+  "B_run": "20261130-211134-loop-fresh-w3",
+  "C": "loop",
+  "C_run": "20261130-210728-loop-w3"
+ },
+ "P25": {
+  "task": "radhika2326--dinusha-fernando",
+  "repeat": 1,
+  "A": "loop-fresh",
+  "A_run": "20261130-204130-loop-fresh-w1",
+  "B": "prompt",
+  "B_run": "20261130-204003-prompt-w1",
+  "C": "loop",
+  "C_run": "20261130-204211-loop-w1"
+ },
+ "P26": {
+  "task": "radhika2326--dinusha-fernando",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261130-210933-prompt-w1",
+  "B": "loop-fresh",
+  "B_run": "20261130-211012-loop-fresh-w1",
+  "C": "loop",
+  "C_run": "20261130-210834-loop-w1"
+ },
+ "P27": {
+  "task": "radhika2326--deibydbarragan",
+  "repeat": 1,
+  "A": "loop-fresh",
+  "A_run": "20261130-204058-loop-fresh-w2",
+  "B": "prompt",
+  "B_run": "20261130-220543-prompt-w2",
+  "C": "loop",
+  "C_run": "20261130-220450-loop-w2"
+ },
+ "P28": {
+  "task": "radhika2326--deibydbarragan",
+  "repeat": 2,
+  "A": "loop-fresh",
+  "A_run": "20261130-223819-loop-fresh-w2",
+  "B": "loop",
+  "B_run": "20261130-223722-loop-w2",
+  "C": "prompt",
+  "C_run": "20261130-223904-prompt-w2"
+ },
+ "P29": {
+  "task": "amankwahjohn--deibydbarragan",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-204505-prompt-w3",
+  "B": "loop",
+  "B_run": "20261130-204346-loop-w3",
+  "C": "loop-fresh",
+  "C_run": "20261130-204239-loop-fresh-w3"
+ },
+ "P30": {
+  "task": "amankwahjohn--deibydbarragan",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261130-211518-prompt-w3",
+  "B": "loop-fresh",
+  "B_run": "20261130-211537-loop-fresh-w3",
+  "C": "loop",
+  "C_run": "20261130-211352-loop-w3"
+ },
+ "P31": {
+  "task": "amankwahjohn--hhimanish",
+  "repeat": 1,
+  "A": "loop-fresh",
+  "A_run": "20261130-204257-loop-fresh-w1",
+  "B": "prompt",
+  "B_run": "20261130-204630-prompt-w1",
+  "C": "loop",
+  "C_run": "20261130-204505-loop-w1"
+ },
+ "P32": {
+  "task": "amankwahjohn--hhimanish",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261130-211313-prompt-w1",
+  "B": "loop",
+  "B_run": "20261130-211147-loop-w1",
+  "C": "loop-fresh",
+  "C_run": "20261130-211429-loop-fresh-w1"
+ },
+ "P33": {
+  "task": "ajaykumar-ak1761--hhimanish",
+  "repeat": 1,
+  "A": "loop-fresh",
+  "A_run": "20261130-220833-loop-fresh-w2",
+  "B": "prompt",
+  "B_run": "20261130-221109-prompt-w2",
+  "C": "loop",
+  "C_run": "20261130-220555-loop-w2"
+ },
+ "P34": {
+  "task": "ajaykumar-ak1761--hhimanish",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261130-223918-prompt-w2",
+  "B": "loop-fresh",
+  "B_run": "20261130-224044-loop-fresh-w2",
+  "C": "loop",
+  "C_run": "20261130-224321-loop-w2"
+ },
+ "P35": {
+  "task": "ajaykumar-ak1761--jhancock532",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-205025-prompt-w3",
+  "B": "loop",
+  "B_run": "20261130-204748-loop-w3",
+  "C": "loop-fresh",
+  "C_run": "20261130-204527-loop-fresh-w3"
+ },
+ "P36": {
+  "task": "ajaykumar-ak1761--jhancock532",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261130-211622-prompt-w3",
+  "B": "loop-fresh",
+  "B_run": "20261130-211734-loop-fresh-w3",
+  "C": "loop",
+  "C_run": "20261130-211852-loop-w3"
+ },
+ "P37": {
+  "task": "hk-vk--jhancock532",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261130-205222-prompt-w1",
+  "B": "loop-fresh",
+  "B_run": "20261130-205059-loop-fresh-w1",
+  "C": "loop",
+  "C_run": "20261130-204745-loop-w1"
+ },
+ "P38": {
+  "task": "hk-vk--jhancock532",
+  "repeat": 2,
+  "A": "prompt",
+  "A_run": "20261130-211805-prompt-w1",
+  "B": "loop",
+  "B_run": "20261130-211925-loop-w1",
+  "C": "loop-fresh",
+  "C_run": "20261130-211611-loop-fresh-w1"
+ },
+ "P39": {
+  "task": "hk-vk--eddedd88",
+  "repeat": 1,
+  "A": "loop-fresh",
+  "A_run": "20261130-221231-loop-fresh-w2",
+  "B": "loop",
+  "B_run": "20261130-221402-loop-w2",
+  "C": "prompt",
+  "C_run": "20261130-221515-prompt-w2"
+ },
+ "P40": {
+  "task": "hk-vk--eddedd88",
+  "repeat": 2,
+  "A": "loop-fresh",
+  "A_run": "20261130-224734-loop-fresh-w2",
+  "B": "prompt",
+  "B_run": "20261130-224908-prompt-w2",
+  "C": "loop",
+  "C_run": "20261130-224602-loop-w2"
+ }
+}

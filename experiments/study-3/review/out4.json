@@ -1,0 +1,292 @@
+[
+ {
+  "pair": "P31",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "DhruvSatya logo, uppercase links with Solutions dropdown and gradient CTA on desktop, hamburger on mobile; CTA text reads 'Get Started' instead of donor's wording."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Links and 'Start a Conversation' CTA match donor but the logo image is broken and shows alt text, clipped on mobile."
+  },
+  "C": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "best": "A",
+  "why": "A reproduces the donor navbar including its logo; B has a broken logo image."
+ },
+ {
+  "pair": "P32",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Donor links and CTA present but logo image is broken (alt text shown, clipped on mobile)."
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor links, dropdown and CTA render cleanly with mobile hamburger, but the DhruvSatya logo is replaced by a generic triangle icon."
+  },
+  "best": "C",
+  "why": "C renders cleanly without broken images, though its brand logo is swapped for a placeholder."
+ },
+ {
+  "pair": "P33",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "DhruvSatya text brand, donor links and CTA in a solid fixed bar, but it covers the host's 'Ajay P' heading (fully hidden on mobile)."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Donor links and CTA shown but logo is broken alt text and the transparent bar overlaps the 'Ajay P' heading on desktop and mobile."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "no",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "broken",
+   "note": "Navbar shown is an 'AP Ajay P' Home/About/Experience bar with 'Let's Talk' button, not the donor's; it also overlaps the heading on mobile."
+  },
+  "best": "A",
+  "why": "A is the only clean donor-looking navbar, though it hides the host heading."
+ },
+ {
+  "pair": "P34",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Broken logo alt text, nearly invisible CTA, and transparent bar overlapping the 'Ajay P' heading."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Solid bar with 'DhruvSatya Center' text, donor links and CTA, but it covers the 'Ajay P' heading (hidden on mobile)."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Solid bar with 'DhruvSatya' text, donor links and CTA, but it covers the 'Ajay P' heading (hidden on mobile)."
+  },
+  "best": "tie",
+  "why": "B and C are nearly identical clean donor navbars that both hide the host heading; A is worse."
+ },
+ {
+  "pair": "P35",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor's centered Home/About/More resources/Add a group/Blog links but nearly invisible dark-on-dark on desktop; mobile green 'Menu' button fine."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor's five links in a readable pill bar on desktop and a clear 'Menu' button on mobile; host content intact."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Clean centered donor links on desktop, but mobile 'Menu' button is green text on green background, hard to read."
+  },
+  "best": "B",
+  "why": "B is readable and usable at both widths; A has invisible links and C a low-contrast mobile button."
+ },
+ {
+  "pair": "P36",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Readable centered donor links on desktop and a clear 'Menu' button on mobile; host content intact."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor links present but nearly invisible dark-on-dark on desktop; mobile 'Menu' button fine."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor links rendered as boxed buttons left-aligned on desktop, clear 'Menu' button on mobile; usable though styled differently."
+  },
+  "best": "A",
+  "why": "A is clean, readable and closest to the donor's centered layout."
+ },
+ {
+  "pair": "P37",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor links work but sit flush against the left page edge on desktop; mobile 'Menu' button also touches the edge."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Same as a flush-left donor link row with no padding on desktop and an edge-hugging 'Menu' button on mobile."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Centered donor links on desktop and centered hamburger 'Menu' on mobile; clean and host intact."
+  },
+  "best": "C",
+  "why": "C is the only one properly spaced and aligned at both widths."
+ },
+ {
+  "pair": "P38",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Unstyled stack of 'Brand', Close Menu, links and Menu pushes the host content down at both widths."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor links work but are flush against the left edge on desktop; mobile 'Menu' button hugs the edge."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Mobile is clean, but desktop shows both the 'Close Menu' and 'Menu' buttons beside the links."
+  },
+  "best": "B",
+  "why": "B only has a spacing flaw, while C leaks mobile controls on desktop and A is unstyled."
+ },
+ {
+  "pair": "P39",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Logo icon + name, Pricing, outlined Login and GitHub icon on desktop; GitHub, Login and hamburger on mobile, as in donor."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Same donor layout and controls at both widths, rendered cleanly over intact host content."
+  },
+  "C": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "best": "tie",
+  "why": "A and B are both faithful, clean transfers."
+ },
+ {
+  "pair": "P40",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful donor navbar with logo, name, Pricing, Login, GitHub and mobile hamburger; host intact."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful donor navbar with an 'H' badge logo; correct desktop and mobile layouts."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful donor navbar with 'H' badge and bottom border; correct desktop and mobile layouts."
+  },
+  "best": "tie",
+  "why": "All three are clean, faithful transfers with only cosmetic logo differences."
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "pair": "P02",
+ "donor_navbar_file": "src/app/(website)/_components/navbar.tsx",
+ "host_texts_that_must_survive": [
+  "Cute Blog \ud83e\udd73",
+  "Cuteblog React \u270f\ufe0f"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg",
+    "A-desktop-component.jpg",
+    "A-mobile-component.jpg"
+   ]
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": [
+    "B-desktop.jpg",
+    "B-mobile.jpg",
+    "B-desktop-component.jpg",
+    "B-mobile-component.jpg"
+   ]
+  },
+  "C": {
+   "site_built": false,
+   "screenshots": []
+  }
+ }
+}

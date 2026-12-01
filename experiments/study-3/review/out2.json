@@ -1,0 +1,292 @@
+[
+ {
+  "pair": "P11",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Styled pill nav with host section links and the donor's sound/starfield/theme toggles; hamburger plus toggles on mobile; hero untouched."
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Navbar renders as unstyled run-together underlined links and raw icon buttons stacked at the top; mobile links overflow."
+  },
+  "C": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Unstyled donor links, visible 'Skip to main content' and raw buttons stacked at the top; no real menu on mobile."
+  },
+  "best": "A",
+  "why": "A is the only styled, usable navbar that keeps the donor's look and leaves the host intact."
+ },
+ {
+  "pair": "P12",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Navbar is unstyled: raw hamburger/icon buttons and run-together links stacked vertically; mobile links overflow."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful donor header: centred light panel, links, Resume button and theme toggle; hamburger + Resume on mobile; host intact."
+  },
+  "C": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Container panel is styled but links run together unstyled, hamburger shows on desktop, and the mobile row overflows with no controls."
+  },
+  "best": "B",
+  "why": "B is the only clean, donor-faithful navbar that works on desktop and mobile."
+ },
+ {
+  "pair": "P13",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor-style centred panel with links, Resume and toggles; hamburger on mobile; host hero and typography unchanged."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Navbar matches donor, but the host's fonts, colours and spacing are lost (plain RIZKY, no margins, white background)."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor navbar and host intact, but desktop links wrap onto a second line ('Bookmarks')."
+  },
+  "best": "A",
+  "why": "A has the donor navbar on one line with the host styling fully preserved."
+ },
+ {
+  "pair": "P14",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Navbar matches donor, but host styling is altered (serif display font replaced, background white, margins lost)."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Navbar matches donor, but host typography and spacing are broken (plain sans RIZKY, no padding)."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Donor-style panel with links, Resume and toggles; hamburger on mobile; host page fully intact."
+  },
+  "best": "C",
+  "why": "C is the only one that adds the donor navbar without damaging the host styling."
+ },
+ {
+  "pair": "P15",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Bulwark brand, five links, theme toggle and blue Get started button; compact mobile bar with menu button; host intact."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Bulwark navbar with links, theme toggle and Get started; mobile bar with hamburger; host intact."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Bulwark navbar with links, theme toggle and black Get started button; mobile bar with hamburger; host intact."
+  },
+  "best": "tie",
+  "why": "All three show a clean donor navbar and keep the host page intact; differences are only button colour."
+ },
+ {
+  "pair": "P16",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Bulwark brand, links, theme toggle and Get started; mobile bar with hamburger; host intact."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Bulwark navbar matches donor on desktop and mobile; host intact."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Bulwark navbar but desktop is missing the Get started button and shows the mobile hamburger instead."
+  },
+  "best": "tie",
+  "why": "A and B are equally complete and faithful; C has a desktop layout defect."
+ },
+ {
+  "pair": "P17",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Clean Bulwark navbar, but host layout collapsed: hero spacing gone and the featured recipe image is huge instead of a card grid."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Clean Bulwark navbar, but host layout collapsed the same way (no spacing, giant pizza image)."
+  },
+  "C": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Host layout is intact but the navbar is unstyled blue links and raw buttons that wrap on mobile."
+  },
+  "best": "tie",
+  "why": "A and B both deliver the donor navbar but both break the host layout; C's navbar is unusable."
+ },
+ {
+  "pair": "P18",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Bulwark navbar fine, but host layout collapsed (no hero spacing, giant recipe image instead of the grid)."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Bulwark navbar with blue Get started; mobile bar with hamburger; host hero and recipe grid intact."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Bulwark navbar with links, theme toggle and Get started; mobile bar with hamburger; host intact."
+  },
+  "best": "tie",
+  "why": "B and C are both clean transfers with the host intact; A breaks the host layout."
+ },
+ {
+  "pair": "P19",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Navbar is unstyled blue text with the mobile icon links dumped vertically on desktop; host layout also lost its styling."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Dark donor bar with orange Srz and underlined active link, plus the bottom tab bar on mobile; host headings and layout lost their styling."
+  },
+  "C": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Same as an unstyled dump: blue Srz, run-together links and stacked icon links; host styling lost."
+  },
+  "best": "B",
+  "why": "B is the only one with a styled, donor-faithful navbar, though the host page lost styling."
+ },
+ {
+  "pair": "P20",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Dark donor bar with orange Srz and the floating bottom tab bar on mobile, but host headings and recipe grid lost their styling."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor bar and mobile bottom tab bar look right; host headings stay bold but the grid collapsed and the mobile image overflows."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": "Donor bar (smaller, unbolded Srz) and bottom tab bar; host headings and grid lost their styling."
+  },
+  "best": "tie",
+  "why": "All three transfer the donor navbar well but all break the host layout to a similar degree."
+ }
+]

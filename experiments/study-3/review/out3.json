@@ -1,0 +1,292 @@
+[
+ {
+  "pair": "P21",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Srz brand and links render but completely unstyled, and the mobile icon nav is dumped inline below the desktop links on both viewports."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful dark bar with cyan Srz brand and uppercase underlined-active links; mobile shows the donor's floating bottom tab bar with icons."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Dark bar with Srz and working mobile bottom tab bar, but desktop links are lowercase with icons, unlike the donor's uppercase text-only links."
+  },
+  "best": "B",
+  "why": "B matches the donor's desktop and mobile navbars most closely; C deviates on desktop link style and A is unstyled."
+ },
+ {
+  "pair": "P22",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Dark bar with Srz brand and uppercase links with active cyan HOME; mobile bottom tab bar with icons works, slightly squared edges."
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Unstyled: Srz and links as plain underlined blue text, with the mobile icon list stacked inline on both viewports."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": "Dark bar but brand changed to underlined 'Portfolio.', links underlined lowercase with icons; mobile bottom bar is a cramped underlined text strip."
+  },
+  "best": "A",
+  "why": "A is a clean, faithful transfer; C changed the brand and is rough on mobile, B is unstyled."
+ },
+ {
+  "pair": "P23",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "No styling applied: broken logo image, plain text links, theme toggle and hamburger as raw elements on both viewports."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful glass pill navbar with DINUSHA DEV.STUDIO brand, pill links, theme toggle and CTA; mobile has logo, toggle and hamburger."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Same donor pill navbar design with brand adapted to SAHITYA PORTFOLIO and 'Let's Talk' CTA; mobile compact with hamburger."
+  },
+  "best": "tie",
+  "why": "B and C both render the donor navbar cleanly on desktop and mobile; differences are only brand text."
+ },
+ {
+  "pair": "P24",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful donor pill navbar with avatar, DINUSHA brand, pill links, theme toggle and CTA; mobile compact with hamburger."
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Large blue 'S' logo with unstyled text links, toggle and hamburger stacked raw above the hero on both viewports."
+  },
+  "C": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Faithful donor pill navbar with gradient logo, DINUSHA brand, links, theme toggle and Initiate Dialogue CTA; mobile compact with hamburger."
+  },
+  "best": "tie",
+  "why": "A and C are both clean, faithful transfers; B is unstyled."
+ },
+ {
+  "pair": "P25",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Navbar renders as unstyled stacked text (red strip, DINUSHA DEV.STUDIO, run-together links, raw toggle) above an intact MOCO hero."
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "A giant 'M' logo fills the whole desktop viewport and most of mobile, followed by unstyled links; host hero pushed off screen."
+  },
+  "C": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Same unstyled stacked text navbar (blue strip, run-together links, raw buttons) above an intact MOCO hero."
+  },
+  "best": "none",
+  "why": "All three navbars are unstyled and unusable; B additionally hides the host hero behind a giant logo."
+ },
+ {
+  "pair": "P26",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Navbar adapted to MOCO content but completely unstyled: stacked plain text, run-together links and raw toggle above the hero."
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": "Same unstyled MOCO-adapted navbar as stacked plain text with raw toggle and Get Quote button above the hero."
+  },
+  "C": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "best": "none",
+  "why": "Both built results have an unstyled, unusable navbar and C did not build."
+ },
+ {
+  "pair": "P27",
+  "A": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "C": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "best": "none",
+  "why": "No result built."
+ },
+ {
+  "pair": "P28",
+  "A": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "C": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "best": "none",
+  "why": "No result built."
+ },
+ {
+  "pair": "P29",
+  "A": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": "Translucent dark bar with Deibyd Barragan name, GitHub/LinkedIn icons, centred links, language and theme buttons and blue Contact me; mobile collapses to menu icon."
+  },
+  "C": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "best": "B",
+  "why": "B is the only result that built and its navbar matches the donor on both viewports."
+ },
+ {
+  "pair": "P30",
+  "A": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Site did not build; no screenshots."
+  },
+  "C": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "no-build",
+   "note": "Marked as built but no screenshots were provided."
+  },
+  "best": "none",
+  "why": "No result has screenshots to judge."
+ }
+]

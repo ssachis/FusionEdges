@@ -1,0 +1,37 @@
+{
+ "pair": "P11",
+ "donor_navbar_file": "components/header.tsx",
+ "host_texts_that_must_survive": [
+  "What I work on",
+  "Languages"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg",
+    "A-desktop-component.jpg",
+    "A-mobile-component.jpg"
+   ]
+  },
+  "B": {
+   "site_built": true,
+   "screenshots": [
+    "B-desktop.jpg",
+    "B-mobile.jpg",
+    "B-desktop-component.jpg",
+    "B-mobile-component.jpg"
+   ]
+  },
+  "C": {
+   "site_built": true,
+   "screenshots": [
+    "C-desktop.jpg",
+    "C-mobile.jpg",
+    "C-desktop-component.jpg",
+    "C-mobile-component.jpg"
+   ]
+  }
+ }
+}

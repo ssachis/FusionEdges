@@ -1,0 +1,22 @@
+{
+ "pair": "P30",
+ "donor_navbar_file": "src/components/navbar/Navbar.tsx",
+ "host_texts_that_must_survive": [
+  "Hi, I'm John Adjei Amankwah",
+  "About Me"
+ ],
+ "results": {
+  "A": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "B": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "C": {
+   "site_built": true,
+   "screenshots": []
+  }
+ }
+}

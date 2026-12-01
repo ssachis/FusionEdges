@@ -1,0 +1,22 @@
+{
+ "pair": "P27",
+ "donor_navbar_file": "src/components/navbar/Navbar.tsx",
+ "host_texts_that_must_survive": [
+  "Design Your Dream Modular Kitchen with MOCO",
+  "Where Modularity Meets Modern Living"
+ ],
+ "results": {
+  "A": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "B": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "C": {
+   "site_built": false,
+   "screenshots": []
+  }
+ }
+}

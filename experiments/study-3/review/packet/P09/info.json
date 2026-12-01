@@ -1,0 +1,30 @@
+{
+ "pair": "P09",
+ "donor_navbar_file": "app/_components/layout/Header.tsx",
+ "host_texts_that_must_survive": [
+  "What I work on",
+  "Languages"
+ ],
+ "results": {
+  "A": {
+   "site_built": true,
+   "screenshots": [
+    "A-desktop.jpg",
+    "A-mobile.jpg"
+   ]
+  },
+  "B": {
+   "site_built": false,
+   "screenshots": []
+  },
+  "C": {
+   "site_built": true,
+   "screenshots": [
+    "C-desktop.jpg",
+    "C-mobile.jpg",
+    "C-desktop-component.jpg",
+    "C-mobile-component.jpg"
+   ]
+  }
+ }
+}
