@@ -1,0 +1,158 @@
+{"event": "started", "cell": "r1|t1|loop", "run_id": "20261130-132017-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t1|loop", "run_id": "20261130-132017-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 19642, "seconds": 84.6, "status": "done"}
+{"event": "started", "cell": "r1|t1|loop-fresh", "run_id": "20261130-132142-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r1|t1|loop-fresh", "run_id": "20261130-132142-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 8720, "seconds": 59.9, "status": "done"}
+{"event": "started", "cell": "r1|t1|prompt", "run_id": "20261130-132243-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t1|prompt", "run_id": "20261130-132243-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 9066, "seconds": 52.5, "status": "done"}
+{"event": "started", "cell": "r1|t4|prompt", "run_id": "20261130-132337-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t4|prompt", "run_id": "20261130-132337-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 22553, "seconds": 60.8, "status": "done"}
+{"event": "started", "cell": "r1|t4|loop", "run_id": "20261130-132439-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t4|loop", "run_id": "20261130-132439-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 0, "seconds": 7372.9, "status": "done"}
+{"event": "started", "cell": "r1|t4|loop-fresh", "run_id": "20261130-152732-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r1|t4|loop-fresh", "run_id": "20261130-152732-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download OmkarParhad88/Portfolio-vite-react: fatal: unable to access 'https://github.com/OmkarParhad88/Portfolio-vite-react.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t7|loop", "run_id": "20261130-152734-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r1|t7|loop", "run_id": "20261130-152734-loop-w1", "condition": "loop", "error": "Could not download riizuki/riizuki.github.io: fatal: unable to access 'https://github.com/riizuki/riizuki.github.io.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t7|prompt", "run_id": "20261130-152735-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t7|prompt", "run_id": "20261130-152735-prompt-w1", "condition": "prompt", "error": "Could not download riizuki/riizuki.github.io: fatal: unable to access 'https://github.com/riizuki/riizuki.github.io.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t7|loop-fresh", "run_id": "20261130-152736-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r1|t7|loop-fresh", "run_id": "20261130-152736-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download riizuki/riizuki.github.io: fatal: unable to access 'https://github.com/riizuki/riizuki.github.io.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t10|loop-fresh", "run_id": "20261130-152737-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r1|t10|loop-fresh", "run_id": "20261130-152737-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download KareemGamal8/tastybite-react-website: fatal: unable to access 'https://github.com/KareemGamal8/tastybite-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t10|loop", "run_id": "20261130-152738-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r1|t10|loop", "run_id": "20261130-152738-loop-w1", "condition": "loop", "error": "Could not download KareemGamal8/tastybite-react-website: fatal: unable to access 'https://github.com/KareemGamal8/tastybite-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t10|prompt", "run_id": "20261130-152740-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t10|prompt", "run_id": "20261130-152740-prompt-w1", "condition": "prompt", "error": "Could not download KareemGamal8/tastybite-react-website: fatal: unable to access 'https://github.com/KareemGamal8/tastybite-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t13|prompt", "run_id": "20261130-154513-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t13|prompt", "run_id": "20261130-154513-prompt-w1", "condition": "prompt", "error": "Could not download radhika2326/moco-react-website: fatal: unable to access 'https://github.com/radhika2326/moco-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t13|loop-fresh", "run_id": "20261130-154514-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r1|t13|loop-fresh", "run_id": "20261130-154514-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download radhika2326/moco-react-website: fatal: unable to access 'https://github.com/radhika2326/moco-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t13|loop", "run_id": "20261130-154515-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r1|t13|loop", "run_id": "20261130-154515-loop-w1", "condition": "loop", "error": "Could not download radhika2326/moco-react-website: fatal: unable to access 'https://github.com/radhika2326/moco-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t16|loop-fresh", "run_id": "20261130-154516-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r1|t16|loop-fresh", "run_id": "20261130-154516-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download AmankwahJohn/Portfolio: fatal: unable to access 'https://github.com/AmankwahJohn/Portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t16|loop", "run_id": "20261130-160214-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r1|t16|loop", "run_id": "20261130-160214-loop-w1", "condition": "loop", "error": "Could not download AmankwahJohn/Portfolio: fatal: unable to access 'https://github.com/AmankwahJohn/Portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t16|prompt", "run_id": "20261130-160215-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t16|prompt", "run_id": "20261130-160215-prompt-w1", "condition": "prompt", "error": "Could not download AmankwahJohn/Portfolio: fatal: unable to access 'https://github.com/AmankwahJohn/Portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t19|loop", "run_id": "20261130-160216-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r1|t19|loop", "run_id": "20261130-160216-loop-w1", "condition": "loop", "error": "Could not download hk-vk/portfolio: fatal: unable to access 'https://github.com/hk-vk/portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t19|loop-fresh", "run_id": "20261130-161823-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r1|t19|loop-fresh", "run_id": "20261130-161823-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download hk-vk/portfolio: fatal: unable to access 'https://github.com/hk-vk/portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t19|prompt", "run_id": "20261130-161825-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r1|t19|prompt", "run_id": "20261130-161825-prompt-w1", "condition": "prompt", "error": "Could not download hk-vk/portfolio: fatal: unable to access 'https://github.com/hk-vk/portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t1|loop-fresh", "run_id": "20261130-161826-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r2|t1|loop-fresh", "run_id": "20261130-161826-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download mesinkasir/cuteblogreact: fatal: unable to access 'https://github.com/mesinkasir/cuteblogreact.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t1|prompt", "run_id": "20261130-161827-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r2|t1|prompt", "run_id": "20261130-161827-prompt-w1", "condition": "prompt", "error": "Could not download mesinkasir/cuteblogreact: fatal: unable to access 'https://github.com/mesinkasir/cuteblogreact.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t1|loop", "run_id": "20261130-161828-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r2|t1|loop", "run_id": "20261130-161828-loop-w1", "condition": "loop", "error": "Could not download mesinkasir/cuteblogreact: fatal: unable to access 'https://github.com/mesinkasir/cuteblogreact.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t4|loop", "run_id": "20261130-161829-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r2|t4|loop", "run_id": "20261130-161829-loop-w1", "condition": "loop", "error": "Could not download OmkarParhad88/Portfolio-vite-react: fatal: unable to access 'https://github.com/OmkarParhad88/Portfolio-vite-react.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t4|loop-fresh", "run_id": "20261130-161831-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r2|t4|loop-fresh", "run_id": "20261130-161831-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download OmkarParhad88/Portfolio-vite-react: fatal: unable to access 'https://github.com/OmkarParhad88/Portfolio-vite-react.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t4|prompt", "run_id": "20261130-161832-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r2|t4|prompt", "run_id": "20261130-161832-prompt-w1", "condition": "prompt", "error": "Could not download OmkarParhad88/Portfolio-vite-react: fatal: unable to access 'https://github.com/OmkarParhad88/Portfolio-vite-react.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t7|prompt", "run_id": "20261130-161833-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r2|t7|prompt", "run_id": "20261130-161833-prompt-w1", "condition": "prompt", "error": "Could not download riizuki/riizuki.github.io: fatal: unable to access 'https://github.com/riizuki/riizuki.github.io.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t7|loop", "run_id": "20261130-161834-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r2|t7|loop", "run_id": "20261130-161834-loop-w1", "condition": "loop", "error": "Could not download riizuki/riizuki.github.io: fatal: unable to access 'https://github.com/riizuki/riizuki.github.io.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t7|loop-fresh", "run_id": "20261130-161835-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r2|t7|loop-fresh", "run_id": "20261130-161835-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download riizuki/riizuki.github.io: fatal: unable to access 'https://github.com/riizuki/riizuki.github.io.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t10|prompt", "run_id": "20261130-161836-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r2|t10|prompt", "run_id": "20261130-161836-prompt-w1", "condition": "prompt", "error": "Could not download KareemGamal8/tastybite-react-website: fatal: unable to access 'https://github.com/KareemGamal8/tastybite-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t10|loop", "run_id": "20261130-161838-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r2|t10|loop", "run_id": "20261130-161838-loop-w1", "condition": "loop", "error": "Could not download KareemGamal8/tastybite-react-website: fatal: unable to access 'https://github.com/KareemGamal8/tastybite-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t10|loop-fresh", "run_id": "20261130-162758-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r2|t10|loop-fresh", "run_id": "20261130-162758-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download KareemGamal8/tastybite-react-website: fatal: unable to access 'https://github.com/KareemGamal8/tastybite-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t13|loop", "run_id": "20261130-162759-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r2|t13|loop", "run_id": "20261130-162759-loop-w1", "condition": "loop", "error": "Could not download radhika2326/moco-react-website: fatal: unable to access 'https://github.com/radhika2326/moco-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t13|prompt", "run_id": "20261130-162801-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r2|t13|prompt", "run_id": "20261130-162801-prompt-w1", "condition": "prompt", "error": "Could not download radhika2326/moco-react-website: fatal: unable to access 'https://github.com/radhika2326/moco-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t13|loop-fresh", "run_id": "20261130-162802-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r2|t13|loop-fresh", "run_id": "20261130-162802-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download radhika2326/moco-react-website: fatal: unable to access 'https://github.com/radhika2326/moco-react-website.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t16|loop", "run_id": "20261130-162803-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r2|t16|loop", "run_id": "20261130-162803-loop-w1", "condition": "loop", "error": "Could not download AmankwahJohn/Portfolio: fatal: unable to access 'https://github.com/AmankwahJohn/Portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t16|prompt", "run_id": "20261130-162805-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r2|t16|prompt", "run_id": "20261130-162805-prompt-w1", "condition": "prompt", "error": "Could not download AmankwahJohn/Portfolio: fatal: unable to access 'https://github.com/AmankwahJohn/Portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t16|loop-fresh", "run_id": "20261130-162806-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r2|t16|loop-fresh", "run_id": "20261130-162806-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download AmankwahJohn/Portfolio: fatal: unable to access 'https://github.com/AmankwahJohn/Portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t19|loop-fresh", "run_id": "20261130-162807-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "exception", "cell": "r2|t19|loop-fresh", "run_id": "20261130-162807-loop-fresh-w1", "condition": "loop-fresh", "error": "Could not download hk-vk/portfolio: fatal: unable to access 'https://github.com/hk-vk/portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t19|prompt", "run_id": "20261130-162808-prompt-w1", "condition": "prompt"}
+{"event": "exception", "cell": "r2|t19|prompt", "run_id": "20261130-162808-prompt-w1", "condition": "prompt", "error": "Could not download hk-vk/portfolio: fatal: unable to access 'https://github.com/hk-vk/portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r2|t19|loop", "run_id": "20261130-162810-loop-w1", "condition": "loop"}
+{"event": "exception", "cell": "r2|t19|loop", "run_id": "20261130-162810-loop-w1", "condition": "loop", "error": "Could not download hk-vk/portfolio: fatal: unable to access 'https://github.com/hk-vk/portfolio.git/': Could not resolve host: github.com. Check the link and that the repo is public.", "usage": "inspect saved run record; do not assume zero"}
+{"event": "started", "cell": "r1|t4|loop-fresh", "run_id": "20261130-202735-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r1|t4|loop-fresh", "run_id": "20261130-202735-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 33542, "seconds": 116.6, "status": "done"}
+{"event": "started", "cell": "r1|t7|loop", "run_id": "20261130-202933-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t7|loop", "run_id": "20261130-202933-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 31235, "seconds": 83.7, "status": "done"}
+{"event": "started", "cell": "r1|t7|prompt", "run_id": "20261130-203058-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t7|prompt", "run_id": "20261130-203058-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 10965, "seconds": 45.7, "status": "done"}
+{"event": "started", "cell": "r1|t7|loop-fresh", "run_id": "20261130-203144-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r1|t7|loop-fresh", "run_id": "20261130-203144-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 50681, "seconds": 106.3, "status": "done"}
+{"event": "started", "cell": "r1|t10|loop-fresh", "run_id": "20261130-203332-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r1|t10|loop-fresh", "run_id": "20261130-203332-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 57412, "seconds": 128.5, "status": "done"}
+{"event": "started", "cell": "r1|t10|loop", "run_id": "20261130-203541-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t10|loop", "run_id": "20261130-203541-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 80404, "seconds": 171.8, "status": "done"}
+{"event": "started", "cell": "r1|t10|prompt", "run_id": "20261130-203834-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t10|prompt", "run_id": "20261130-203834-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 52034, "seconds": 87.8, "status": "done"}
+{"event": "started", "cell": "r1|t13|prompt", "run_id": "20261130-204003-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t13|prompt", "run_id": "20261130-204003-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 35355, "seconds": 86.3, "status": "done"}
+{"event": "started", "cell": "r1|t13|loop-fresh", "run_id": "20261130-204130-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r1|t13|loop-fresh", "run_id": "20261130-204130-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 9847, "seconds": 39.3, "status": "done"}
+{"event": "started", "cell": "r1|t13|loop", "run_id": "20261130-204211-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t13|loop", "run_id": "20261130-204211-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 28722, "seconds": 45.8, "status": "done"}
+{"event": "started", "cell": "r1|t16|loop-fresh", "run_id": "20261130-204257-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r1|t16|loop-fresh", "run_id": "20261130-204257-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 69338, "seconds": 126.9, "status": "done"}
+{"event": "started", "cell": "r1|t16|loop", "run_id": "20261130-204505-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t16|loop", "run_id": "20261130-204505-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 81776, "seconds": 83.4, "status": "done"}
+{"event": "started", "cell": "r1|t16|prompt", "run_id": "20261130-204630-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t16|prompt", "run_id": "20261130-204630-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 22291, "seconds": 74.4, "status": "done"}
+{"event": "started", "cell": "r1|t19|loop", "run_id": "20261130-204745-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r1|t19|loop", "run_id": "20261130-204745-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 46352, "seconds": 193.3, "status": "done"}
+{"event": "started", "cell": "r1|t19|loop-fresh", "run_id": "20261130-205059-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r1|t19|loop-fresh", "run_id": "20261130-205059-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 16498, "seconds": 82.0, "status": "done"}
+{"event": "started", "cell": "r1|t19|prompt", "run_id": "20261130-205222-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r1|t19|prompt", "run_id": "20261130-205222-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 23080, "seconds": 78.1, "status": "done"}
+{"event": "started", "cell": "r2|t1|loop-fresh", "run_id": "20261130-205341-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r2|t1|loop-fresh", "run_id": "20261130-205341-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 37249, "seconds": 119.5, "status": "done"}
+{"event": "started", "cell": "r2|t1|prompt", "run_id": "20261130-205542-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t1|prompt", "run_id": "20261130-205542-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 22587, "seconds": 40.6, "status": "done"}
+{"event": "started", "cell": "r2|t1|loop", "run_id": "20261130-205624-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t1|loop", "run_id": "20261130-205624-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 16900, "seconds": 87.9, "status": "done"}
+{"event": "started", "cell": "r2|t4|loop", "run_id": "20261130-205753-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t4|loop", "run_id": "20261130-205753-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 9081, "seconds": 45.0, "status": "done"}
+{"event": "started", "cell": "r2|t4|loop-fresh", "run_id": "20261130-205839-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r2|t4|loop-fresh", "run_id": "20261130-205839-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 19103, "seconds": 70.0, "status": "done"}
+{"event": "started", "cell": "r2|t4|prompt", "run_id": "20261130-205950-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t4|prompt", "run_id": "20261130-205950-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 8746, "seconds": 46.4, "status": "done"}
+{"event": "started", "cell": "r2|t7|prompt", "run_id": "20261130-210037-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t7|prompt", "run_id": "20261130-210037-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 11170, "seconds": 44.0, "status": "done"}
+{"event": "started", "cell": "r2|t7|loop", "run_id": "20261130-210122-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t7|loop", "run_id": "20261130-210122-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 16944, "seconds": 52.0, "status": "done"}
+{"event": "started", "cell": "r2|t7|loop-fresh", "run_id": "20261130-210215-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r2|t7|loop-fresh", "run_id": "20261130-210215-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 31293, "seconds": 67.1, "status": "done"}
+{"event": "started", "cell": "r2|t10|prompt", "run_id": "20261130-210323-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t10|prompt", "run_id": "20261130-210323-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 18079, "seconds": 74.5, "status": "done"}
+{"event": "started", "cell": "r2|t10|loop", "run_id": "20261130-210439-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t10|loop", "run_id": "20261130-210439-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 25369, "seconds": 83.5, "status": "done"}
+{"event": "started", "cell": "r2|t10|loop-fresh", "run_id": "20261130-210603-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r2|t10|loop-fresh", "run_id": "20261130-210603-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 71593, "seconds": 149.9, "status": "done"}
+{"event": "started", "cell": "r2|t13|loop", "run_id": "20261130-210834-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t13|loop", "run_id": "20261130-210834-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 49452, "seconds": 57.7, "status": "done"}
+{"event": "started", "cell": "r2|t13|prompt", "run_id": "20261130-210933-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t13|prompt", "run_id": "20261130-210933-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 20510, "seconds": 38.2, "status": "done"}
+{"event": "started", "cell": "r2|t13|loop-fresh", "run_id": "20261130-211012-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r2|t13|loop-fresh", "run_id": "20261130-211012-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 65164, "seconds": 94.4, "status": "done"}
+{"event": "started", "cell": "r2|t16|loop", "run_id": "20261130-211147-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t16|loop", "run_id": "20261130-211147-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 72064, "seconds": 84.3, "status": "done"}
+{"event": "started", "cell": "r2|t16|prompt", "run_id": "20261130-211313-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t16|prompt", "run_id": "20261130-211313-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 22210, "seconds": 75.5, "status": "done"}
+{"event": "started", "cell": "r2|t16|loop-fresh", "run_id": "20261130-211429-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r2|t16|loop-fresh", "run_id": "20261130-211429-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 70551, "seconds": 100.8, "status": "done"}
+{"event": "started", "cell": "r2|t19|loop-fresh", "run_id": "20261130-211611-loop-fresh-w1", "condition": "loop-fresh"}
+{"event": "recorded", "cell": "r2|t19|loop-fresh", "run_id": "20261130-211611-loop-fresh-w1", "condition": "loop-fresh", "quota_retry": false, "tokens": 47680, "seconds": 112.6, "status": "done"}
+{"event": "started", "cell": "r2|t19|prompt", "run_id": "20261130-211805-prompt-w1", "condition": "prompt"}
+{"event": "recorded", "cell": "r2|t19|prompt", "run_id": "20261130-211805-prompt-w1", "condition": "prompt", "quota_retry": false, "tokens": 21796, "seconds": 79.5, "status": "done"}
+{"event": "started", "cell": "r2|t19|loop", "run_id": "20261130-211925-loop-w1", "condition": "loop"}
+{"event": "recorded", "cell": "r2|t19|loop", "run_id": "20261130-211925-loop-w1", "condition": "loop", "quota_retry": false, "tokens": 28935, "seconds": 68.5, "status": "done"}
