@@ -26,14 +26,16 @@ v11 adds a responsive check: elements whose breakpoint classes (`md:hidden`, `hi
 hidden or shown at this screen width but are not, e.g. the mobile menu button showing on desktop. It removed 3 more
 false passes on Study 3 and changed nothing on Study 2.
 
-Scripts and per-result data: `experiments/study-{2,3}/checker-v10/` and `checker-v11/`. A donor-resemblance rule was
-tried and rejected: `experiments/checker-resemblance/`.
+Scripts and per-result data: `experiments/study-{2,3}/checker-v10/` and `checker-v11/`. Two more checks were
+tried and rejected because they removed working results: a donor-resemblance rule
+(`experiments/checker-resemblance/`) and a host-style rule (`experiments/checker-v12-host-style/`).
 
 ## Known blind spots
 
 - **Polish the browser check cannot see.** Of Study 3's 11 remaining false passes, most look like the donor's navbar
   but the donor's CSS restyled the host page, links sit flush against the edge or wrap, or text is dark on dark.
-  Next: compare the host's preserved headings' font, size and colour with the original site.
+  A CSS-level host-style comparison was tried and rejected (it flags changes people do not see); a screenshot-based
+  comparison of the host's own region is the next candidate.
 - **Late passes.** Passes reached after many repair rounds are much less often real (Study 3, by blind review):
 
   | Pass reached | Passes | Really works |
