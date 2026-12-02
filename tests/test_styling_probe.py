@@ -21,7 +21,12 @@ PAGES = {
               "<header class='navbar'><nav class='flex items-center justify-between'><a class='font-bold uppercase' href='#'>Brand</a>"
               "<div class='flex items-center'><a class='rounded-full inline-flex' href='#'>Home</a><a class='inline-flex' href='#'>About</a>"
               "<a class='inline-flex' href='#'>Blog</a></div><div class='hidden md:flex'><a href='#'>X</a></div></nav></header>",
+    "resp_nocss": "<header class='navbar'><nav style='display:flex'><a href='#' style='color:#333;text-decoration:none'>Home</a>"
+                  "<button class='md:hidden' style='appearance:none;background:#000;color:#fff;border:0'>Menu</button>"
+                  "<div class='hidden md:flex'><a href='#' style='color:#333;text-decoration:none'>About</a></div></nav></header>",
 }
+PAGES["resp_css"] = ("<style>.hidden{display:none}@media(min-width:768px){.md\\:hidden{display:none}.md\\:flex{display:flex}}</style>"
+                     + PAGES["resp_nocss"])
 
 
 @unittest.skipUnless(browser.available()[0], "Playwright/Chromium not available")
@@ -52,6 +57,13 @@ class StylingProbeTest(unittest.TestCase):
     def test_tailwind_with_its_css_passes_incl_inline_flex_in_a_flex_row(self):
         self.assertEqual(self.unstyled("tw_css"), [])
         self.assertEqual(self.res["tw_css"]["viewports"]["desktop"]["styling"]["unapplied_utilities"], 0)
+
+    def test_mobile_menu_shown_on_desktop_without_breakpoint_css_fails(self):
+        msgs = [p for p in browser.problems(self.res["resp_nocss"], None, "navbar") if "wrong layout" in p]
+        self.assertEqual(len(msgs), 2)   # desktop shows the mobile button; phone shows nothing wrong-way too
+
+    def test_breakpoint_css_present_passes(self):
+        self.assertEqual([p for p in browser.problems(self.res["resp_css"], None, "navbar") if "wrong layout" in p], [])
 
     def test_host_that_was_already_unstyled_is_not_blamed(self):
         base = self.res["defaults"]

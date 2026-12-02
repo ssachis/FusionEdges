@@ -114,11 +114,29 @@ PROBE = r"""
     const s = getComputedStyle(el), bad = mine.filter(t => !expect[t](s));
     if (bad.length) { unapplied++; if (unappliedEx.length < 5) unappliedEx.push(`<${el.tagName.toLowerCase()} class="${bad.join(' ')}">`); }
   }
+  // responsive display classes (md:hidden, hidden md:flex, ...) evaluated at this viewport's width: a mobile-only
+  // element shown on desktop, or a desktop-only one shown on a phone, means the breakpoint CSS never applied
+  const BP = {sm: 640, md: 768, lg: 1024, xl: 1280, '2xl': 1536}, W = window.innerWidth;
+  const DISP = /^(?:(sm|md|lg|xl|2xl):)?(flex|grid|block|hidden|inline-flex|inline-block|inline)$/;
+  let respEls = 0, respBad = 0; const respEx = [];
+  if (bar) for (const el of [bar, ...bar.querySelectorAll('*')]) {
+    const toks = String(el.getAttribute('class') || '').split(/\s+/).map(t => t.match(DISP)).filter(Boolean);
+    if (!toks.some(m => m[1])) continue;
+    respEls++;
+    let eff = null, effBp = -1;
+    for (const m of toks) { const bp = m[1] ? BP[m[1]] : 0; if (bp <= W && bp >= effBp) { eff = m[2]; effBp = bp; } }
+    if (!eff) continue;
+    const par = el.parentElement, parShown = !par || getComputedStyle(par).display !== 'none';
+    const shown = getComputedStyle(el).display !== 'none';
+    const bad = (eff === 'hidden' && vis(el)) || (eff !== 'hidden' && !shown && parShown);
+    if (bad) { respBad++; if (respEx.length < 4) respEx.push(`<${el.tagName.toLowerCase()} class="${toks.map(m => m[0]).join(' ')}">`); }
+  }
   const visLinks = bar ? [...bar.querySelectorAll('a')].filter(vis) : [];
   const visButtons = bar ? [...bar.querySelectorAll('button')].filter(vis) : [];
   const styling = {links: visLinks.length, default_links: visLinks.filter(isDefaultLink).length,
     buttons: visButtons.length, default_buttons: visButtons.filter(isDefaultButton).length,
-    utility_elements: utilEls, unapplied_utilities: unapplied, unapplied_examples: unappliedEx};
+    utility_elements: utilEls, unapplied_utilities: unapplied, unapplied_examples: unappliedEx,
+    responsive_elements: respEls, responsive_unapplied: respBad, responsive_examples: respEx};
   return {
     styling,
     low_contrast: lowContrast.slice(0, 10),
@@ -293,6 +311,11 @@ def problems(result: dict, baseline: dict | None = None, component: str = "navba
                                f"is not set up in this site")
                 if why:
                     out.append(f"On {label} the {name} is unstyled: " + "; ".join(why) + ".")
+                if st.get("responsive_unapplied", 0) >= 1 and st["responsive_unapplied"] > bst.get("responsive_unapplied", 0):
+                    out.append(f"On {label} the {name} shows the wrong layout for this screen width: "
+                               f"{st['responsive_unapplied']} element(s) with responsive classes are shown or hidden "
+                               f"against them (e.g. {', '.join(st.get('responsive_examples', [])[:2])}); the breakpoint "
+                               f"CSS (md:, lg:) is not applied.")
             if result.get("component") != "footer" and v.get("found") and (v.get("height") or 0) > 160:
                 out.append(f"On {label} the {name} is {v['height']}px tall: it is probably unstyled.")
         base_vp = ((baseline or {}).get("viewports") or {}).get(vp) or {}

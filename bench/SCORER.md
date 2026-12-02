@@ -11,21 +11,29 @@ navbar source and the host texts that must survive, but not which method made it
 | Data | Scorer | Passes | Really works | Precision | Recall | Cohen's kappa |
 | --- | --- | --- | --- | --- | --- | --- |
 | Study 2 (dev split, 120 results) | as run (checks v5) | 43 | 30 | 0.70 | 0.65 | 0.48 |
-| Study 2 (dev split, 120 results) | **v10** | 34 | 29 | **0.85** | 0.63 | **0.59** |
+| Study 2 (dev split, 120 results) | v10 | 34 | 29 | 0.85 | 0.63 | 0.59 |
+| Study 2 (dev split, 120 results) | **v11** | 34 | 29 | **0.85** | 0.63 | **0.59** |
 | Study 3 (test split, 120 results) | as run (checks v9) | 48 | 21 | 0.44 | 0.55 | 0.21 |
-| Study 3 (test split, 120 results) | **v10** | 35 | 21 | **0.60** | 0.55 | **0.39** |
+| Study 3 (test split, 120 results) | v10 | 35 | 21 | 0.60 | 0.55 | 0.39 |
+| Study 3 (test split, 120 results) | **v11** | 32 | 21 | **0.66** | 0.55 | **0.44** |
 
 v10 adds one browser check, *is the navbar styled?*: links in the browser's default look, raw browser buttons, and
 utility classes (Tailwind-style) in the markup that the page does not apply. It was designed after reading Study 3's
 review, so Study 3 is its development data; **Study 2 is the out-of-sample test**, where it removed 9 passes, 8 of them
 not working.
 
-Scripts and per-result data: `experiments/study-{2,3}/checker-v10/`.
+v11 adds a responsive check: elements whose breakpoint classes (`md:hidden`, `hidden md:flex`...) say they should be
+hidden or shown at this screen width but are not, e.g. the mobile menu button showing on desktop. It removed 3 more
+false passes on Study 3 and changed nothing on Study 2.
+
+Scripts and per-result data: `experiments/study-{2,3}/checker-v10/` and `checker-v11/`. A donor-resemblance rule was
+tried and rejected: `experiments/checker-resemblance/`.
 
 ## Known blind spots
 
-- **Resemblance to the donor.** The scorer checks that the donor's code is used, not that the result looks like the
-  donor's navbar. Most remaining false passes are styled navbars that do not look like the donor's.
+- **Polish the browser check cannot see.** Of Study 3's 11 remaining false passes, most look like the donor's navbar
+  but the donor's CSS restyled the host page, links sit flush against the edge or wrap, or text is dark on dark.
+  Next: compare the host's preserved headings' font, size and colour with the original site.
 - **Late passes.** Passes reached after many repair rounds are much less often real (Study 3, by blind review):
 
   | Pass reached | Passes | Really works |

@@ -1,0 +1,3041 @@
+[
+ {
+  "run_id": "20261109-090857-loop-w1",
+  "arm": "loop",
+  "task": "fabian-gams--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 10,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "About",
+    "Experience",
+    "Projects",
+    "Skills",
+    "Education",
+    "FAQ",
+    "Contact",
+    "Tejas Patil"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-090839-prompt-w1",
+  "arm": "prompt",
+  "task": "fabian-gams--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 10,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "About",
+    "Experience",
+    "Projects",
+    "Skills",
+    "Education",
+    "FAQ",
+    "Contact",
+    "Tejas Patil"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-090948-loop-w1",
+  "arm": "loop",
+  "task": "sri-3116--kaganmert",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Blog",
+    "Work",
+    "Main",
+    "Viewing drafts"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091018-prompt-w1",
+  "arm": "prompt",
+  "task": "sri-3116--kaganmert",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Blog",
+    "Work",
+    "Main",
+    "Viewing drafts"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091050-loop-w1",
+  "arm": "loop",
+  "task": "rajharsh03--igorkowalczyk",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 4 of its 4 links show the browser's default look (blue, underlined); 3 button(s) are raw, unstyled browser buttons; 7 of 8 elements carry utility classes that are not applied (e.g. <a class=\"font-bold flex items-center\">, <div class=\"items-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 4 of its 4 links show the browser's default look (blue, underlined); 3 button(s) are raw, unstyled browser buttons; 7 of 8 elements carry utility classes that are not applied (e.g. <a class=\"font-bold flex items-center\">, <div class=\"items-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 3,
+   "recall": 0.375,
+   "missing": [
+    "Menu",
+    "My work",
+    "Blog",
+    "My Github Profile",
+    "Contact Me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-091316-prompt-w1",
+  "arm": "prompt",
+  "task": "rajharsh03--igorkowalczyk",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 4 of its 4 links show the browser's default look (blue, underlined); 3 button(s) are raw, unstyled browser buttons; 9 of 9 elements carry utility classes that are not applied (e.g. <nav class=\"justify-center\">, <button class=\"items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 4 of its 4 links show the browser's default look (blue, underlined); 3 button(s) are raw, unstyled browser buttons; 9 of 9 elements carry utility classes that are not applied (e.g. <nav class=\"justify-center\">, <button class=\"items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 5,
+   "recall": 0.625,
+   "missing": [
+    "Menu",
+    "My Github Profile",
+    "Contact Me"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-091446-loop-w1",
+  "arm": "loop",
+  "task": "mbronstein1--kaganmert",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 1,
+   "recall": 0.25,
+   "missing": [
+    "Blog",
+    "Main",
+    "Viewing drafts"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091658-prompt-w1",
+  "arm": "prompt",
+  "task": "mbronstein1--kaganmert",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 1,
+   "recall": 0.25,
+   "missing": [
+    "Blog",
+    "Main",
+    "Viewing drafts"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-090527-loop-w1",
+  "arm": "loop",
+  "task": "oliver-sampa--coderx85",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 14 of 14 elements carry utility classes that are not applied (e.g. <nav class=\"sticky\">, <div class=\"flex justify-between items-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 14 of 14 elements carry utility classes that are not applied (e.g. <nav class=\"sticky\">, <div class=\"flex justify-between items-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 1,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Priyanshu"
+   ],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-090451-prompt-w1",
+  "arm": "prompt",
+  "task": "oliver-sampa--coderx85",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 14 of 14 elements carry utility classes that are not applied (e.g. <nav class=\"sticky\">, <div class=\"flex justify-between items-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 14 of 14 elements carry utility classes that are not applied (e.g. <nav class=\"sticky\">, <div class=\"flex justify-between items-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 1,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Priyanshu"
+   ],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-092005-loop-w1",
+  "arm": "loop",
+  "task": "arif596--tejas164321",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 10,
+   "found": 8,
+   "recall": 0.8,
+   "missing": [
+    "Toggle Menu",
+    "Navigation Menu"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091917-prompt-w1",
+  "arm": "prompt",
+  "task": "arif596--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 10,
+   "found": 8,
+   "recall": 0.8,
+   "missing": [
+    "Toggle Menu",
+    "Navigation Menu"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-092407-loop-w1",
+  "arm": "loop",
+  "task": "technical-club-flux-sati--abjt14",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Lab",
+    "About",
+    "consumingStars"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-092116-prompt-w1",
+  "arm": "prompt",
+  "task": "technical-club-flux-sati--abjt14",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Lab",
+    "About",
+    "consumingStars"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-093015-loop-w1",
+  "arm": "loop",
+  "task": "suryaaxc--ahnafnafee",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 9,
+   "found": 2,
+   "recall": 0.222,
+   "missing": [
+    "Research",
+    "Blog",
+    "Portfolio",
+    "Resume",
+    "About",
+    "Privacy Policy",
+    "Security Policy"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-093050-prompt-w1",
+  "arm": "prompt",
+  "task": "suryaaxc--ahnafnafee",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 9,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Research",
+    "Blog",
+    "Portfolio",
+    "Resume",
+    "About",
+    "Contact",
+    "Privacy Policy"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-090642-loop-w1",
+  "arm": "loop",
+  "task": "xshshahab--coderx85",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "pass": null
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-090603-prompt-w1",
+  "arm": "prompt",
+  "task": "xshshahab--coderx85",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-090802-loop-w1",
+  "arm": "loop",
+  "task": "darzjohn--shubhamverma1811",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-090728-prompt-w1",
+  "arm": "prompt",
+  "task": "darzjohn--shubhamverma1811",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093729-loop-w1",
+  "arm": "loop",
+  "task": "fabian-gams--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 10,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "About",
+    "Experience",
+    "Projects",
+    "Skills",
+    "Education",
+    "FAQ",
+    "Contact",
+    "Tejas Patil"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-093700-prompt-w1",
+  "arm": "prompt",
+  "task": "fabian-gams--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 10,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "About",
+    "Experience",
+    "Projects",
+    "Skills",
+    "Education",
+    "FAQ",
+    "Contact",
+    "Tejas Patil"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-093906-loop-w1",
+  "arm": "loop",
+  "task": "sri-3116--kaganmert",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Blog",
+    "Work",
+    "Main",
+    "Viewing drafts"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093828-prompt-w1",
+  "arm": "prompt",
+  "task": "sri-3116--kaganmert",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Blog",
+    "Work",
+    "Main",
+    "Viewing drafts"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093943-loop-w1",
+  "arm": "loop",
+  "task": "rajharsh03--igorkowalczyk",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Menu",
+    "IK",
+    "Home",
+    "My work",
+    "Blog",
+    "More",
+    "My Github Profile",
+    "Contact Me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-094137-prompt-w1",
+  "arm": "prompt",
+  "task": "rajharsh03--igorkowalczyk",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Menu",
+    "IK",
+    "Home",
+    "My work",
+    "Blog",
+    "More",
+    "My Github Profile",
+    "Contact Me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-094443-loop-w1",
+  "arm": "loop",
+  "task": "mbronstein1--kaganmert",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 2,
+   "recall": 0.5,
+   "missing": [
+    "Main",
+    "Viewing drafts"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-094256-prompt-w1",
+  "arm": "prompt",
+  "task": "mbronstein1--kaganmert",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 1,
+   "recall": 0.25,
+   "missing": [
+    "Blog",
+    "Main",
+    "Viewing drafts"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093215-loop-w1",
+  "arm": "loop",
+  "task": "oliver-sampa--coderx85",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 14 of 14 elements carry utility classes that are not applied (e.g. <nav class=\"sticky\">, <div class=\"flex justify-between items-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 14 of 14 elements carry utility classes that are not applied (e.g. <nav class=\"sticky\">, <div class=\"flex justify-between items-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 1,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Priyanshu"
+   ],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-093256-prompt-w1",
+  "arm": "prompt",
+  "task": "oliver-sampa--coderx85",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 14 of 14 elements carry utility classes that are not applied (e.g. <nav class=\"sticky\">, <div class=\"flex justify-between items-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 14 of 14 elements carry utility classes that are not applied (e.g. <nav class=\"sticky\">, <div class=\"flex justify-between items-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-094545-loop-w1",
+  "arm": "loop",
+  "task": "arif596--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 10,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "About",
+    "Experience",
+    "Projects",
+    "Skills",
+    "Education",
+    "FAQ",
+    "Contact",
+    "Tejas Patil"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-094639-prompt-w1",
+  "arm": "prompt",
+  "task": "arif596--tejas164321",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 10,
+   "found": 8,
+   "recall": 0.8,
+   "missing": [
+    "Toggle Menu",
+    "Navigation Menu"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-094737-loop-w1",
+  "arm": "loop",
+  "task": "technical-club-flux-sati--abjt14",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Lab",
+    "About",
+    "consumingStars"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-095655-prompt-w1",
+  "arm": "prompt",
+  "task": "technical-club-flux-sati--abjt14",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Lab",
+    "About",
+    "consumingStars"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-100252-loop-w1",
+  "arm": "loop",
+  "task": "suryaaxc--ahnafnafee",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 9,
+   "found": 2,
+   "recall": 0.222,
+   "missing": [
+    "Research",
+    "Blog",
+    "Portfolio",
+    "Resume",
+    "About",
+    "Privacy Policy",
+    "Security Policy"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-100144-prompt-w1",
+  "arm": "prompt",
+  "task": "suryaaxc--ahnafnafee",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 9,
+   "found": 2,
+   "recall": 0.222,
+   "missing": [
+    "Research",
+    "Blog",
+    "Portfolio",
+    "Resume",
+    "About",
+    "Privacy Policy",
+    "Security Policy"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-093409-loop-w1",
+  "arm": "loop",
+  "task": "xshshahab--coderx85",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "pass": null
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093333-prompt-w1",
+  "arm": "prompt",
+  "task": "xshshahab--coderx85",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "pass": null
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093616-loop-w1",
+  "arm": "loop",
+  "task": "darzjohn--shubhamverma1811",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093539-prompt-w1",
+  "arm": "prompt",
+  "task": "darzjohn--shubhamverma1811",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091320-loop-w2",
+  "arm": "loop",
+  "task": "nahidhk--alvin-dennis",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 8 of 8 elements carry utility classes that are not applied (e.g. <nav class=\"fixed\">, <div class=\"flex items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 8 of 8 elements carry utility classes that are not applied (e.g. <nav class=\"fixed\">, <div class=\"flex items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-091201-prompt-w2",
+  "arm": "prompt",
+  "task": "nahidhk--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 7 of 7 elements carry utility classes that are not applied (e.g. <nav class=\"fixed\">, <div class=\"flex items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 7 of 7 elements carry utility classes that are not applied (e.g. <nav class=\"fixed\">, <div class=\"flex items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-091619-loop-w2",
+  "arm": "loop",
+  "task": "sri-3116--aniruddhaadak80",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 6,
+   "recall": 0.15,
+   "missing": [
+    "Star on GitHub",
+    "Aniruddha Adak",
+    "GitHub",
+    "LinkedIn",
+    "DEV",
+    "Email",
+    "See my work",
+    "About me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091546-prompt-w2",
+  "arm": "prompt",
+  "task": "sri-3116--aniruddhaadak80",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 6,
+   "recall": 0.15,
+   "missing": [
+    "Star on GitHub",
+    "Aniruddha Adak",
+    "GitHub",
+    "LinkedIn",
+    "DEV",
+    "Email",
+    "See my work",
+    "About me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091705-loop-w2",
+  "arm": "loop",
+  "task": "dineshkumar-mb--abjt14",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 2,
+   "recall": 0.5,
+   "missing": [
+    "Lab",
+    "consumingStars"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-091910-prompt-w2",
+  "arm": "prompt",
+  "task": "dineshkumar-mb--abjt14",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Lab",
+    "About",
+    "consumingStars"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-092137-loop-w2",
+  "arm": "loop",
+  "task": "mbronstein1--tiendat2204",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 40,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "about",
+    "skills",
+    "experience",
+    "projects",
+    "awards",
+    "articles",
+    "Search the site\u2026",
+    "Resume"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-092106-prompt-w2",
+  "arm": "prompt",
+  "task": "mbronstein1--tiendat2204",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 40,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "about",
+    "skills",
+    "experience",
+    "projects",
+    "awards",
+    "articles",
+    "Search the site\u2026",
+    "Resume"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-092647-loop-w2",
+  "arm": "loop",
+  "task": "axelfhagen--aniruddhaadak80",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 5 of 5 elements carry utility classes that are not applied (e.g. <span class=\"font-semibold\">, <button class=\"flex items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 5 of 5 elements carry utility classes that are not applied (e.g. <span class=\"font-semibold\">, <button class=\"flex items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 3,
+   "recall": 0.075,
+   "missing": [
+    "Star on GitHub",
+    "Aniruddha Adak",
+    "GitHub",
+    "LinkedIn",
+    "DEV",
+    "Email",
+    "See my work",
+    "About me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-092352-prompt-w2",
+  "arm": "prompt",
+  "task": "axelfhagen--aniruddhaadak80",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 17 of 17 elements carry utility classes that are not applied (e.g. <header class=\"sticky\">, <div class=\"flex items-center justify-between\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 17 of 17 elements carry utility classes that are not applied (e.g. <header class=\"sticky\">, <div class=\"flex items-center justify-between\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 4,
+   "recall": 0.1,
+   "missing": [
+    "Star on GitHub",
+    "Aniruddha Adak",
+    "GitHub",
+    "LinkedIn",
+    "DEV",
+    "Email",
+    "See my work",
+    "About me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-093249-loop-w2",
+  "arm": "loop",
+  "task": "technical-club-flux-sati--alemoraru",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Work",
+    "Projects",
+    "Blog"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-092942-prompt-w2",
+  "arm": "prompt",
+  "task": "technical-club-flux-sati--alemoraru",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Work",
+    "Projects",
+    "Blog"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093803-loop-w2",
+  "arm": "loop",
+  "task": "rakib-gazi--memoona-tech",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 11,
+   "found": 6,
+   "recall": 0.545,
+   "missing": [
+    "Google AI Essentials",
+    "AI Replacing Coding Worshop",
+    "Year(s) of Experience",
+    "Projects Completed",
+    "Technologies mastered"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093721-prompt-w2",
+  "arm": "prompt",
+  "task": "rakib-gazi--memoona-tech",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 11,
+   "found": 6,
+   "recall": 0.545,
+   "missing": [
+    "Google AI Essentials",
+    "AI Replacing Coding Worshop",
+    "Year(s) of Experience",
+    "Projects Completed",
+    "Technologies mastered"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-090610-loop-w2",
+  "arm": "loop",
+  "task": "oliver-sampa--igorkowalczyk",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Menu",
+    "IK",
+    "Home",
+    "My work",
+    "Blog",
+    "More",
+    "My Github Profile",
+    "Contact Me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-090456-prompt-w2",
+  "arm": "prompt",
+  "task": "oliver-sampa--igorkowalczyk",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 10 of 10 elements carry utility classes that are not applied (e.g. <nav class=\"justify-center flex items-center\">, <button class=\"items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 10 of 10 elements carry utility classes that are not applied (e.g. <nav class=\"justify-center flex items-center\">, <button class=\"items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 3,
+   "recall": 0.375,
+   "missing": [
+    "Menu",
+    "My work",
+    "Blog",
+    "My Github Profile",
+    "Contact Me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-090828-loop-w2",
+  "arm": "loop",
+  "task": "prerna12github--alemoraru",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 1,
+   "recall": 0.25,
+   "missing": [
+    "Home",
+    "Work",
+    "Blog"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-090749-prompt-w2",
+  "arm": "prompt",
+  "task": "prerna12github--alemoraru",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 3,
+   "recall": 0.75,
+   "missing": [
+    "Home"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091007-loop-w2",
+  "arm": "loop",
+  "task": "darzjohn--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-090911-prompt-w2",
+  "arm": "prompt",
+  "task": "darzjohn--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-094649-loop-w2",
+  "arm": "loop",
+  "task": "nahidhk--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-094512-prompt-w2",
+  "arm": "prompt",
+  "task": "nahidhk--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 7 of 7 elements carry utility classes that are not applied (e.g. <nav class=\"fixed\">, <div class=\"flex items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 7 of 7 elements carry utility classes that are not applied (e.g. <nav class=\"fixed\">, <div class=\"flex items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-095208-loop-w2",
+  "arm": "loop",
+  "task": "sri-3116--aniruddhaadak80",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 6,
+   "recall": 0.15,
+   "missing": [
+    "Star on GitHub",
+    "Aniruddha Adak",
+    "GitHub",
+    "LinkedIn",
+    "DEV",
+    "Email",
+    "See my work",
+    "About me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-095132-prompt-w2",
+  "arm": "prompt",
+  "task": "sri-3116--aniruddhaadak80",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 6,
+   "recall": 0.15,
+   "missing": [
+    "Star on GitHub",
+    "Aniruddha Adak",
+    "GitHub",
+    "LinkedIn",
+    "DEV",
+    "Email",
+    "See my work",
+    "About me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-095250-loop-w2",
+  "arm": "loop",
+  "task": "dineshkumar-mb--abjt14",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 2,
+   "recall": 0.5,
+   "missing": [
+    "Lab",
+    "consumingStars"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-095549-prompt-w2",
+  "arm": "prompt",
+  "task": "dineshkumar-mb--abjt14",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Lab",
+    "About",
+    "consumingStars"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-095638-loop-w2",
+  "arm": "loop",
+  "task": "mbronstein1--tiendat2204",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 40,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "about",
+    "skills",
+    "experience",
+    "projects",
+    "awards",
+    "articles",
+    "Search the site\u2026",
+    "Resume"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-095627-prompt-w2",
+  "arm": "prompt",
+  "task": "mbronstein1--tiendat2204",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 40,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "about",
+    "skills",
+    "experience",
+    "projects",
+    "awards",
+    "articles",
+    "Search the site\u2026",
+    "Resume"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-095758-loop-w2",
+  "arm": "loop",
+  "task": "axelfhagen--aniruddhaadak80",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 15 of 15 elements carry utility classes that are not applied (e.g. <header class=\"sticky\">, <div class=\"flex items-center justify-between\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 15 of 15 elements carry utility classes that are not applied (e.g. <header class=\"sticky\">, <div class=\"flex items-center justify-between\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 3,
+   "recall": 0.075,
+   "missing": [
+    "Star on GitHub",
+    "Aniruddha Adak",
+    "GitHub",
+    "LinkedIn",
+    "DEV",
+    "Email",
+    "See my work",
+    "About me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-100309-prompt-w2",
+  "arm": "prompt",
+  "task": "axelfhagen--aniruddhaadak80",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 15 of 15 elements carry utility classes that are not applied (e.g. <header class=\"sticky\">, <div class=\"flex items-center justify-between\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 15 of 15 elements carry utility classes that are not applied (e.g. <header class=\"sticky\">, <div class=\"flex items-center justify-between\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 3,
+   "recall": 0.075,
+   "missing": [
+    "Star on GitHub",
+    "Aniruddha Adak",
+    "GitHub",
+    "LinkedIn",
+    "DEV",
+    "Email",
+    "See my work",
+    "About me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-101838-loop-w2",
+  "arm": "loop",
+  "task": "technical-club-flux-sati--alemoraru",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Work",
+    "Projects",
+    "Blog"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-101531-prompt-w2",
+  "arm": "prompt",
+  "task": "technical-club-flux-sati--alemoraru",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Work",
+    "Projects",
+    "Blog"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-102340-loop-w2",
+  "arm": "loop",
+  "task": "rakib-gazi--memoona-tech",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 11,
+   "found": 6,
+   "recall": 0.545,
+   "missing": [
+    "Google AI Essentials",
+    "AI Replacing Coding Worshop",
+    "Year(s) of Experience",
+    "Projects Completed",
+    "Technologies mastered"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-102255-prompt-w2",
+  "arm": "prompt",
+  "task": "rakib-gazi--memoona-tech",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 11,
+   "found": 6,
+   "recall": 0.545,
+   "missing": [
+    "Google AI Essentials",
+    "AI Replacing Coding Worshop",
+    "Year(s) of Experience",
+    "Projects Completed",
+    "Technologies mastered"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093958-loop-w2",
+  "arm": "loop",
+  "task": "oliver-sampa--igorkowalczyk",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 8,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Menu",
+    "IK",
+    "Home",
+    "My work",
+    "Blog",
+    "More",
+    "My Github Profile",
+    "Contact Me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-093852-prompt-w2",
+  "arm": "prompt",
+  "task": "oliver-sampa--igorkowalczyk",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 10 of 10 elements carry utility classes that are not applied (e.g. <nav class=\"justify-center flex items-center\">, <button class=\"items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 3 button(s) are raw, unstyled browser buttons; 10 of 10 elements carry utility classes that are not applied (e.g. <nav class=\"justify-center flex items-center\">, <button class=\"items-center justify-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 3,
+   "recall": 0.375,
+   "missing": [
+    "Menu",
+    "My work",
+    "Blog",
+    "My Github Profile",
+    "Contact Me"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-094121-loop-w2",
+  "arm": "loop",
+  "task": "prerna12github--alemoraru",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 1,
+   "recall": 0.25,
+   "missing": [
+    "Home",
+    "Work",
+    "Blog"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-094041-prompt-w2",
+  "arm": "prompt",
+  "task": "prerna12github--alemoraru",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 4,
+   "found": 1,
+   "recall": 0.25,
+   "missing": [
+    "Home",
+    "Work",
+    "Blog"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-094201-loop-w2",
+  "arm": "loop",
+  "task": "darzjohn--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-094419-prompt-w2",
+  "arm": "prompt",
+  "task": "darzjohn--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091148-loop-w3",
+  "arm": "loop",
+  "task": "nahidhk--akhila-ariyachan",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 3,
+   "found": 2,
+   "recall": 0.667,
+   "missing": [
+    "Theme toggle"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091409-prompt-w3",
+  "arm": "prompt",
+  "task": "nahidhk--akhila-ariyachan",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 1 button(s) are raw, unstyled browser buttons; 5 of 5 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <nav class=\"flex items-center font-semibold\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 1 button(s) are raw, unstyled browser buttons; 5 of 5 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <nav class=\"flex items-center font-semibold\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 3,
+   "found": 2,
+   "recall": 0.667,
+   "missing": [
+    "Theme toggle"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-091539-loop-w3",
+  "arm": "loop",
+  "task": "rajharsh03--shubhamverma1811",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-091634-prompt-w3",
+  "arm": "prompt",
+  "task": "rajharsh03--shubhamverma1811",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-091650-loop-w3",
+  "arm": "loop",
+  "task": "dineshkumar-mb--ahnafnafee",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 9,
+   "found": 4,
+   "recall": 0.444,
+   "missing": [
+    "Research",
+    "Portfolio",
+    "Resume",
+    "Privacy Policy",
+    "Security Policy"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091834-prompt-w3",
+  "arm": "prompt",
+  "task": "dineshkumar-mb--ahnafnafee",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 9,
+   "found": 2,
+   "recall": 0.222,
+   "missing": [
+    "Research",
+    "Portfolio",
+    "Resume",
+    "About",
+    "Contact",
+    "Privacy Policy",
+    "Security Policy"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-092024-loop-w3",
+  "arm": "loop",
+  "task": "arif596--memoona-tech",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 11,
+   "found": 6,
+   "recall": 0.545,
+   "missing": [
+    "Google AI Essentials",
+    "AI Replacing Coding Worshop",
+    "Year(s) of Experience",
+    "Projects Completed",
+    "Technologies mastered"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091941-prompt-w3",
+  "arm": "prompt",
+  "task": "arif596--memoona-tech",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 11,
+   "found": 6,
+   "recall": 0.545,
+   "missing": [
+    "Google AI Essentials",
+    "AI Replacing Coding Worshop",
+    "Year(s) of Experience",
+    "Projects Completed",
+    "Technologies mastered"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-092315-loop-w3",
+  "arm": "loop",
+  "task": "axelfhagen--divijg19",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 8,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "placeholder",
+    "Lys",
+    "Site navigation",
+    "Home",
+    "About",
+    "Projects",
+    "Blog",
+    "Contact"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-092105-prompt-w3",
+  "arm": "prompt",
+  "task": "axelfhagen--divijg19",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 8,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "placeholder",
+    "Lys",
+    "Site navigation",
+    "Home",
+    "About",
+    "Projects",
+    "Blog",
+    "Contact"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-092707-loop-w3",
+  "arm": "loop",
+  "task": "suryaaxc--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 10,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "About",
+    "Experience",
+    "Projects",
+    "Skills",
+    "Education",
+    "FAQ",
+    "Contact",
+    "Tejas Patil"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-092528-prompt-w3",
+  "arm": "prompt",
+  "task": "suryaaxc--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 10,
+   "found": 8,
+   "recall": 0.8,
+   "missing": [
+    "Toggle Menu",
+    "Navigation Menu"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-092752-loop-w3",
+  "arm": "loop",
+  "task": "rakib-gazi--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093002-prompt-w3",
+  "arm": "prompt",
+  "task": "rakib-gazi--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-090501-loop-w3",
+  "arm": "loop",
+  "task": "xshshahab--tiendat2204",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 40,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "about",
+    "skills",
+    "experience",
+    "projects",
+    "awards",
+    "articles",
+    "Search the site\u2026",
+    "Resume"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-090613-prompt-w3",
+  "arm": "prompt",
+  "task": "xshshahab--tiendat2204",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 40,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "about",
+    "skills",
+    "experience",
+    "projects",
+    "awards",
+    "articles",
+    "Search the site\u2026",
+    "Resume"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-090654-loop-w3",
+  "arm": "loop",
+  "task": "prerna12github--divijg19",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 3,
+   "recall": 0.375,
+   "missing": [
+    "placeholder",
+    "Lys",
+    "Site navigation",
+    "Home",
+    "Blog"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-090857-prompt-w3",
+  "arm": "prompt",
+  "task": "prerna12github--divijg19",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 5,
+   "recall": 0.625,
+   "missing": [
+    "placeholder",
+    "Site navigation",
+    "Blog"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-091017-loop-w3",
+  "arm": "loop",
+  "task": "fabian-gams--akhila-ariyachan",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 5 of 5 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <nav class=\"flex items-center font-semibold\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 5 of 5 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <nav class=\"flex items-center font-semibold\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 3,
+   "found": 2,
+   "recall": 0.667,
+   "missing": [
+    "Theme toggle"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-091104-prompt-w3",
+  "arm": "prompt",
+  "task": "fabian-gams--akhila-ariyachan",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 5 of 5 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <nav class=\"flex items-center font-semibold\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 5 of 5 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <nav class=\"flex items-center font-semibold\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 3,
+   "found": 2,
+   "recall": 0.667,
+   "missing": [
+    "Theme toggle"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-094001-loop-w3",
+  "arm": "loop",
+  "task": "nahidhk--akhila-ariyachan",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 3,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Home",
+    "Blog",
+    "Theme toggle"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-094301-prompt-w3",
+  "arm": "prompt",
+  "task": "nahidhk--akhila-ariyachan",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 1 button(s) are raw, unstyled browser buttons; 6 of 6 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <div class=\"flex items-center\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 1 button(s) are raw, unstyled browser buttons; 6 of 6 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <div class=\"flex items-center\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 3,
+   "found": 2,
+   "recall": 0.667,
+   "missing": [
+    "Theme toggle"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-094523-loop-w3",
+  "arm": "loop",
+  "task": "rajharsh03--shubhamverma1811",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-094435-prompt-w3",
+  "arm": "prompt",
+  "task": "rajharsh03--shubhamverma1811",
+  "v9": false,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 2 of its 4 links show the browser's default look (blue, underlined); 1 button(s) are raw, unstyled browser buttons; 4 of 4 elements carry utility classes that are not applied (e.g. <nav class=\"flex items-center\">, <a class=\"font-bold\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 2 of its 4 links show the browser's default look (blue, underlined); 1 button(s) are raw, unstyled browser buttons; 4 of 4 elements carry utility classes that are not applied (e.g. <nav class=\"flex items-center\">, <a class=\"font-bold\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-094738-loop-w3",
+  "arm": "loop",
+  "task": "dineshkumar-mb--ahnafnafee",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 9,
+   "found": 2,
+   "recall": 0.222,
+   "missing": [
+    "Research",
+    "Portfolio",
+    "Resume",
+    "About",
+    "Contact",
+    "Privacy Policy",
+    "Security Policy"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-094547-prompt-w3",
+  "arm": "prompt",
+  "task": "dineshkumar-mb--ahnafnafee",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 9,
+   "found": 3,
+   "recall": 0.333,
+   "missing": [
+    "Research",
+    "Blog",
+    "Portfolio",
+    "Resume",
+    "Privacy Policy",
+    "Security Policy"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-095104-loop-w3",
+  "arm": "loop",
+  "task": "arif596--memoona-tech",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 11,
+   "found": 6,
+   "recall": 0.545,
+   "missing": [
+    "Google AI Essentials",
+    "AI Replacing Coding Worshop",
+    "Year(s) of Experience",
+    "Projects Completed",
+    "Technologies mastered"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-095001-prompt-w3",
+  "arm": "prompt",
+  "task": "arif596--memoona-tech",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 11,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "Hire Me",
+    "Home",
+    "Resume",
+    "Projects",
+    "Certifications",
+    "Contact",
+    "Google AI Essentials",
+    "AI Replacing Coding Worshop"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-095142-loop-w3",
+  "arm": "loop",
+  "task": "axelfhagen--divijg19",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 2,
+   "recall": 0.25,
+   "missing": [
+    "placeholder",
+    "Site navigation",
+    "About",
+    "Projects",
+    "Blog",
+    "Contact"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-095628-prompt-w3",
+  "arm": "prompt",
+  "task": "axelfhagen--divijg19",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 3,
+   "recall": 0.375,
+   "missing": [
+    "placeholder",
+    "Site navigation",
+    "About",
+    "Blog",
+    "Contact"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-095951-loop-w3",
+  "arm": "loop",
+  "task": "suryaaxc--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 10,
+   "found": 8,
+   "recall": 0.8,
+   "missing": [
+    "Toggle Menu",
+    "Navigation Menu"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-100333-prompt-w3",
+  "arm": "prompt",
+  "task": "suryaaxc--tejas164321",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": true,
+  "res": {
+   "labels": 10,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "About",
+    "Experience",
+    "Projects",
+    "Skills",
+    "Education",
+    "FAQ",
+    "Contact",
+    "Tejas Patil"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-100953-loop-w3",
+  "arm": "loop",
+  "task": "rakib-gazi--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-100421-prompt-w3",
+  "arm": "prompt",
+  "task": "rakib-gazi--alvin-dennis",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 0,
+   "found": 0,
+   "recall": null,
+   "missing": [],
+   "pass": null
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093114-loop-w3",
+  "arm": "loop",
+  "task": "xshshahab--tiendat2204",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "no-build",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "about",
+    "skills",
+    "experience",
+    "projects",
+    "awards",
+    "articles",
+    "Search the site\u2026",
+    "Resume"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "na"
+ },
+ {
+  "run_id": "20261109-093210-prompt-w3",
+  "arm": "prompt",
+  "task": "xshshahab--tiendat2204",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 40,
+   "found": 2,
+   "recall": 0.05,
+   "missing": [
+    "about",
+    "projects",
+    "awards",
+    "articles",
+    "Search the site\u2026",
+    "Resume",
+    "tiendat.work",
+    "Tien Dat"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-093530-loop-w3",
+  "arm": "loop",
+  "task": "prerna12github--divijg19",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 5,
+   "recall": 0.625,
+   "missing": [
+    "placeholder",
+    "Site navigation",
+    "Blog"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "yes"
+ },
+ {
+  "run_id": "20261109-093407-prompt-w3",
+  "arm": "prompt",
+  "task": "prerna12github--divijg19",
+  "v9": false,
+  "v10": false,
+  "unstyled": [],
+  "review": "broken",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 8,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "placeholder",
+    "Lys",
+    "Site navigation",
+    "Home",
+    "About",
+    "Projects",
+    "Blog",
+    "Contact"
+   ],
+   "pass": false
+  },
+  "v11": false,
+  "donor_rating": "no"
+ },
+ {
+  "run_id": "20261109-093916-loop-w3",
+  "arm": "loop",
+  "task": "fabian-gams--akhila-ariyachan",
+  "v9": true,
+  "v10": false,
+  "unstyled": [
+   "On desktop (1280px) the navbar is unstyled: 5 of 5 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <nav class=\"flex items-center font-semibold\">): the donor's CSS (Tailwind?) is not set up in this site.",
+   "On phone (390px) the navbar is unstyled: 5 of 5 elements carry utility classes that are not applied (e.g. <div class=\"flex items-center justify-between\">, <nav class=\"flex items-center font-semibold\">): the donor's CSS (Tailwind?) is not set up in this site."
+  ],
+  "review": "partly",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 3,
+   "found": 2,
+   "recall": 0.667,
+   "missing": [
+    "Theme toggle"
+   ],
+   "pass": true
+  },
+  "v11": false,
+  "donor_rating": "partly"
+ },
+ {
+  "run_id": "20261109-093829-prompt-w3",
+  "arm": "prompt",
+  "task": "fabian-gams--akhila-ariyachan",
+  "v9": true,
+  "v10": true,
+  "unstyled": [],
+  "review": "works",
+  "probe_skipped": false,
+  "no_site": false,
+  "res": {
+   "labels": 3,
+   "found": 2,
+   "recall": 0.667,
+   "missing": [
+    "Theme toggle"
+   ],
+   "pass": true
+  },
+  "v11": true,
+  "donor_rating": "yes"
+ }
+]

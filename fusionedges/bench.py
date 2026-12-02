@@ -12,7 +12,7 @@ An external agent is any shell command. It runs inside WORKDIR/host with these e
 It may write FE_TASK_DIR/usage.json = {"tokens": int, "requests": int} so cost is reported with the score.
 
 A task passes when the edited host builds, every applicable check passes, and the browser check passes at both widths
-(the `strict_success` definition of FusionEdges Studies 1-3). Scorer version = checks.CHECKS_VERSION + browser probe v10.
+(the `strict_success` definition of FusionEdges Studies 1-3). Scorer version = checks.CHECKS_VERSION + browser probe v11.
 """
 from __future__ import annotations
 
@@ -29,7 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TASKS = ROOT / "bench" / "tasks.jsonl"
-SCORER_VERSION = "checks-v{checks}+browser-v10"
+SCORER_VERSION = "checks-v{checks}+browser-v11"
 COMPONENT = "navbar"
 
 
