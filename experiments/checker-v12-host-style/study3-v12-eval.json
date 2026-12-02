@@ -1,0 +1,1316 @@
+{
+ "v11": {
+  "passes": 32,
+  "tp": 21,
+  "fp": 11,
+  "precision": 0.656,
+  "recall": 0.553,
+  "kappa": 0.437
+ },
+ "v12": {
+  "passes": 30,
+  "tp": 21,
+  "fp": 9,
+  "precision": 0.7,
+  "recall": 0.553,
+  "kappa": 0.469
+ },
+ "removed_by_host_check": {
+  "partly": 2
+ },
+ "flagged_any": {
+  "broken": 4,
+  "partly": 12
+ },
+ "runs_without_base": 12,
+ "by_arm": {
+  "loop": {
+   "v11": {
+    "passes": 12,
+    "tp": 8,
+    "fp": 4,
+    "precision": 0.667,
+    "recall": 0.533,
+    "kappa": 0.389
+   },
+   "v12": {
+    "passes": 10,
+    "tp": 8,
+    "fp": 2,
+    "precision": 0.8,
+    "recall": 0.533,
+    "kappa": 0.486
+   }
+  },
+  "loop-fresh": {
+   "v11": {
+    "passes": 11,
+    "tp": 7,
+    "fp": 4,
+    "precision": 0.636,
+    "recall": 0.875,
+    "kappa": 0.658
+   },
+   "v12": {
+    "passes": 11,
+    "tp": 7,
+    "fp": 4,
+    "precision": 0.636,
+    "recall": 0.875,
+    "kappa": 0.658
+   }
+  },
+  "prompt": {
+   "v11": {
+    "passes": 9,
+    "tp": 6,
+    "fp": 3,
+    "precision": 0.667,
+    "recall": 0.4,
+    "kappa": 0.304
+   },
+   "v12": {
+    "passes": 9,
+    "tp": 6,
+    "fp": 3,
+    "precision": 0.667,
+    "recall": 0.4,
+    "kappa": 0.304
+   }
+  }
+ },
+ "rows": [
+  {
+   "run_id": "20261130-203541-loop-w1",
+   "arm": "loop",
+   "task": "kareemgamal8--sarozpradhan64",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-203332-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "kareemgamal8--sarozpradhan64",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-203834-prompt-w1",
+   "arm": "prompt",
+   "task": "kareemgamal8--sarozpradhan64",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-204211-loop-w1",
+   "arm": "loop",
+   "task": "radhika2326--dinusha-fernando",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204130-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "radhika2326--dinusha-fernando",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204003-prompt-w1",
+   "arm": "prompt",
+   "task": "radhika2326--dinusha-fernando",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204505-loop-w1",
+   "arm": "loop",
+   "task": "amankwahjohn--hhimanish",
+   "review": "no-build",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204257-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "amankwahjohn--hhimanish",
+   "review": "works",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204630-prompt-w1",
+   "arm": "prompt",
+   "task": "amankwahjohn--hhimanish",
+   "review": "partly",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204745-loop-w1",
+   "arm": "loop",
+   "task": "hk-vk--jhancock532",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205059-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "hk-vk--jhancock532",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205222-prompt-w1",
+   "arm": "prompt",
+   "task": "hk-vk--jhancock532",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132017-loop-w1",
+   "arm": "loop",
+   "task": "mesinkasir--eddedd88",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132142-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "mesinkasir--eddedd88",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132243-prompt-w1",
+   "arm": "prompt",
+   "task": "mesinkasir--eddedd88",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132023-loop-w2",
+   "arm": "loop",
+   "task": "mesinkasir--heywood-dev",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132500-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "mesinkasir--heywood-dev",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132319-prompt-w2",
+   "arm": "prompt",
+   "task": "mesinkasir--heywood-dev",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132026-loop-w3",
+   "arm": "loop",
+   "task": "omkarparhad88--heywood-dev",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132529-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "omkarparhad88--heywood-dev",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132350-prompt-w3",
+   "arm": "prompt",
+   "task": "omkarparhad88--heywood-dev",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132439-loop-w1",
+   "arm": "loop",
+   "task": "omkarparhad88--pc-blog",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): page font inter -> times new roman; 'omkarparhad' (size 100px -> 80px); 'my skills' (size 52px -> 42px); 'sap technologies' (size 14px -> 11px)."
+   ]
+  },
+  {
+   "run_id": "20261130-202735-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "omkarparhad88--pc-blog",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-132337-prompt-w1",
+   "arm": "prompt",
+   "task": "omkarparhad88--pc-blog",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-202933-loop-w1",
+   "arm": "loop",
+   "task": "riizuki--shramkoweb",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203144-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "riizuki--shramkoweb",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203058-prompt-w1",
+   "arm": "prompt",
+   "task": "riizuki--shramkoweb",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): page font instrument sans -> ui-sans-serif; 'rizky al farid hafizh \u2014 softwa' (font instrument sans -> ui-sans-serif); 'not whatthe code says.what the' (font instrument sans -> ui-sans-serif); 'selected work' (font instrument sans -> ui-sans-serif)."
+   ]
+  },
+  {
+   "run_id": "20261130-210439-loop-w1",
+   "arm": "loop",
+   "task": "kareemgamal8--sarozpradhan64",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-210603-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "kareemgamal8--sarozpradhan64",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-210323-prompt-w1",
+   "arm": "prompt",
+   "task": "kareemgamal8--sarozpradhan64",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-210834-loop-w1",
+   "arm": "loop",
+   "task": "radhika2326--dinusha-fernando",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211012-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "radhika2326--dinusha-fernando",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-210933-prompt-w1",
+   "arm": "prompt",
+   "task": "radhika2326--dinusha-fernando",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211147-loop-w1",
+   "arm": "loop",
+   "task": "amankwahjohn--hhimanish",
+   "review": "no-build",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211429-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "amankwahjohn--hhimanish",
+   "review": "partly",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211313-prompt-w1",
+   "arm": "prompt",
+   "task": "amankwahjohn--hhimanish",
+   "review": "partly",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211925-loop-w1",
+   "arm": "loop",
+   "task": "hk-vk--jhancock532",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211611-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "hk-vk--jhancock532",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211805-prompt-w1",
+   "arm": "prompt",
+   "task": "hk-vk--jhancock532",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205624-loop-w1",
+   "arm": "loop",
+   "task": "mesinkasir--eddedd88",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): page font grape nuts -> -apple-system; page background rgb(244, 164, 96) -> rgb(255, 255, 255); 'cute blog \ud83e\udd73' (font grape nuts -> -apple-system, size 60px -> 40px, colour rgb(0, 0, 0) -> rgb(13, 110, 253)); 'new and free template download' (font grape nuts -> -apple-system, size 50px -> 32px); 'cuteblog react \u270f\ufe0f' (font grape nuts -> -apple-system, size 40px -> 28px, colour rgb(0, 0, 0) -> rgb(13, 110, 253))."
+   ]
+  },
+  {
+   "run_id": "20261130-205341-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "mesinkasir--eddedd88",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): page font grape nuts -> -apple-system; page background rgb(244, 164, 96) -> rgb(249, 249, 249); 'cute blog \ud83e\udd73' (font grape nuts -> -apple-system, size 60px -> 40px, colour rgb(0, 0, 0) -> rgb(13, 110, 253)); 'new and free template download' (font grape nuts -> -apple-system, size 50px -> 32px); 'cuteblog react \u270f\ufe0f' (font grape nuts -> -apple-system, size 40px -> 28px, colour rgb(0, 0, 0) -> rgb(13, 110, 253))."
+   ]
+  },
+  {
+   "run_id": "20261130-205542-prompt-w1",
+   "arm": "prompt",
+   "task": "mesinkasir--eddedd88",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205753-loop-w1",
+   "arm": "loop",
+   "task": "omkarparhad88--pc-blog",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205839-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "omkarparhad88--pc-blog",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205950-prompt-w1",
+   "arm": "prompt",
+   "task": "omkarparhad88--pc-blog",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-210122-loop-w1",
+   "arm": "loop",
+   "task": "riizuki--shramkoweb",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): page font instrument sans -> ui-sans-serif; 'rizky al farid hafizh \u2014 softwa' (font instrument sans -> ui-sans-serif); 'not whatthe code says.what the' (font instrument sans -> ui-sans-serif); 'selected work' (font instrument sans -> ui-sans-serif)."
+   ]
+  },
+  {
+   "run_id": "20261130-210215-loop-fresh-w1",
+   "arm": "loop-fresh",
+   "task": "riizuki--shramkoweb",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-210037-prompt-w1",
+   "arm": "prompt",
+   "task": "riizuki--shramkoweb",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): page font instrument sans -> ui-sans-serif; 'rizky al farid hafizh \u2014 softwa' (font instrument sans -> ui-sans-serif); 'not whatthe code says.what the' (font instrument sans -> ui-sans-serif); 'selected work' (font instrument sans -> ui-sans-serif)."
+   ]
+  },
+  {
+   "run_id": "20261130-203521-loop-w2",
+   "arm": "loop",
+   "task": "sahitya1903--sarozpradhan64",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203833-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "sahitya1903--sarozpradhan64",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-220321-prompt-w2",
+   "arm": "prompt",
+   "task": "sahitya1903--sarozpradhan64",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204001-loop-w3",
+   "arm": "loop",
+   "task": "sahitya1903--dinusha-fernando",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203618-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "sahitya1903--dinusha-fernando",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203832-prompt-w3",
+   "arm": "prompt",
+   "task": "sahitya1903--dinusha-fernando",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-220450-loop-w2",
+   "arm": "loop",
+   "task": "radhika2326--deibydbarragan",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204058-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "radhika2326--deibydbarragan",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-220543-prompt-w2",
+   "arm": "prompt",
+   "task": "radhika2326--deibydbarragan",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204346-loop-w3",
+   "arm": "loop",
+   "task": "amankwahjohn--deibydbarragan",
+   "review": "works",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204239-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "amankwahjohn--deibydbarragan",
+   "review": "no-build",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204505-prompt-w3",
+   "arm": "prompt",
+   "task": "amankwahjohn--deibydbarragan",
+   "review": "no-build",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-220555-loop-w2",
+   "arm": "loop",
+   "task": "ajaykumar-ak1761--hhimanish",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-220833-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "ajaykumar-ak1761--hhimanish",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-221109-prompt-w2",
+   "arm": "prompt",
+   "task": "ajaykumar-ak1761--hhimanish",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204748-loop-w3",
+   "arm": "loop",
+   "task": "ajaykumar-ak1761--jhancock532",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-204527-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "ajaykumar-ak1761--jhancock532",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205025-prompt-w3",
+   "arm": "prompt",
+   "task": "ajaykumar-ak1761--jhancock532",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-221402-loop-w2",
+   "arm": "loop",
+   "task": "hk-vk--eddedd88",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-221231-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "hk-vk--eddedd88",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-221515-prompt-w2",
+   "arm": "prompt",
+   "task": "hk-vk--eddedd88",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-202924-loop-w2",
+   "arm": "loop",
+   "task": "shubhradeepp--pc-blog",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-202741-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "shubhradeepp--pc-blog",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203108-prompt-w2",
+   "arm": "prompt",
+   "task": "shubhradeepp--pc-blog",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-202930-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "shubhradeepp--shramkoweb",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-202747-prompt-w3",
+   "arm": "prompt",
+   "task": "shubhradeepp--shramkoweb",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203238-loop-w2",
+   "arm": "loop",
+   "task": "riizuki--bulwarkmail",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203323-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "riizuki--bulwarkmail",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203406-prompt-w2",
+   "arm": "prompt",
+   "task": "riizuki--bulwarkmail",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203346-loop-w3",
+   "arm": "loop",
+   "task": "kareemgamal8--bulwarkmail",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-203059-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "kareemgamal8--bulwarkmail",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-203228-prompt-w3",
+   "arm": "prompt",
+   "task": "kareemgamal8--bulwarkmail",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-223501-loop-w2",
+   "arm": "loop",
+   "task": "sahitya1903--sarozpradhan64",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-223254-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "sahitya1903--sarozpradhan64",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-223340-prompt-w2",
+   "arm": "prompt",
+   "task": "sahitya1903--sarozpradhan64",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-210728-loop-w3",
+   "arm": "loop",
+   "task": "sahitya1903--dinusha-fernando",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211134-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "sahitya1903--dinusha-fernando",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211003-prompt-w3",
+   "arm": "prompt",
+   "task": "sahitya1903--dinusha-fernando",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-223722-loop-w2",
+   "arm": "loop",
+   "task": "radhika2326--deibydbarragan",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-223819-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "radhika2326--deibydbarragan",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-223904-prompt-w2",
+   "arm": "prompt",
+   "task": "radhika2326--deibydbarragan",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211352-loop-w3",
+   "arm": "loop",
+   "task": "amankwahjohn--deibydbarragan",
+   "review": "no-build",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211537-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "amankwahjohn--deibydbarragan",
+   "review": "no-build",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211518-prompt-w3",
+   "arm": "prompt",
+   "task": "amankwahjohn--deibydbarragan",
+   "review": "no-build",
+   "has_base": false,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-224321-loop-w2",
+   "arm": "loop",
+   "task": "ajaykumar-ak1761--hhimanish",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-224044-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "ajaykumar-ak1761--hhimanish",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-223918-prompt-w2",
+   "arm": "prompt",
+   "task": "ajaykumar-ak1761--hhimanish",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211852-loop-w3",
+   "arm": "loop",
+   "task": "ajaykumar-ak1761--jhancock532",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211734-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "ajaykumar-ak1761--jhancock532",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-211622-prompt-w3",
+   "arm": "prompt",
+   "task": "ajaykumar-ak1761--jhancock532",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-224602-loop-w2",
+   "arm": "loop",
+   "task": "hk-vk--eddedd88",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-224734-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "hk-vk--eddedd88",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-224908-prompt-w2",
+   "arm": "prompt",
+   "task": "hk-vk--eddedd88",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-222056-loop-w2",
+   "arm": "loop",
+   "task": "mesinkasir--heywood-dev",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): page font grape nuts -> -apple-system; page background rgb(244, 164, 96) -> rgb(255, 241, 242); 'cute blog \ud83e\udd73' (font grape nuts -> -apple-system, size 60px -> 40px, colour rgb(0, 0, 0) -> rgb(13, 110, 253)); 'new and free template download' (font grape nuts -> -apple-system, size 50px -> 32px); 'cuteblog react \u270f\ufe0f' (font grape nuts -> -apple-system, size 40px -> 28px, colour rgb(0, 0, 0) -> rgb(13, 110, 253))."
+   ]
+  },
+  {
+   "run_id": "20261130-221602-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "mesinkasir--heywood-dev",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-221920-prompt-w2",
+   "arm": "prompt",
+   "task": "mesinkasir--heywood-dev",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205322-loop-w3",
+   "arm": "loop",
+   "task": "omkarparhad88--heywood-dev",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205125-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "omkarparhad88--heywood-dev",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205218-prompt-w3",
+   "arm": "prompt",
+   "task": "omkarparhad88--heywood-dev",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-222428-loop-w2",
+   "arm": "loop",
+   "task": "shubhradeepp--pc-blog",
+   "review": "works",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-222701-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "shubhradeepp--pc-blog",
+   "review": "no-build",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-222258-prompt-w2",
+   "arm": "prompt",
+   "task": "shubhradeepp--pc-blog",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-210011-loop-w3",
+   "arm": "loop",
+   "task": "shubhradeepp--shramkoweb",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205625-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "shubhradeepp--shramkoweb",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-205841-prompt-w3",
+   "arm": "prompt",
+   "task": "shubhradeepp--shramkoweb",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-223209-loop-w2",
+   "arm": "loop",
+   "task": "riizuki--bulwarkmail",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-223124-loop-fresh-w2",
+   "arm": "loop-fresh",
+   "task": "riizuki--bulwarkmail",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-222911-prompt-w2",
+   "arm": "prompt",
+   "task": "riizuki--bulwarkmail",
+   "review": "partly",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-210248-loop-w3",
+   "arm": "loop",
+   "task": "kareemgamal8--bulwarkmail",
+   "review": "partly",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": [
+    "On desktop (1280px) the transfer restyled the host page itself (donor CSS leaking?): 'find your next favorite meal' (size 52px -> 32px); 'featured recipes' (size 32px -> 19px)."
+   ]
+  },
+  {
+   "run_id": "20261130-210547-loop-fresh-w3",
+   "arm": "loop-fresh",
+   "task": "kareemgamal8--bulwarkmail",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-210505-prompt-w3",
+   "arm": "prompt",
+   "task": "kareemgamal8--bulwarkmail",
+   "review": "works",
+   "has_base": true,
+   "v11": true,
+   "v12": true,
+   "host_restyled": []
+  },
+  {
+   "run_id": "20261130-220342-loop-w3",
+   "arm": "loop",
+   "task": "shubhradeepp--shramkoweb",
+   "review": "broken",
+   "has_base": true,
+   "v11": false,
+   "v12": false,
+   "host_restyled": []
+  }
+ ]
+}

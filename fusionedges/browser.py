@@ -18,6 +18,7 @@ import functools
 import hashlib
 import http.server
 import json
+import os
 import shutil
 import socketserver
 import tempfile
@@ -328,8 +329,11 @@ def problems(result: dict, baseline: dict | None = None, component: str = "navba
                                f"{st['responsive_unapplied']} element(s) with responsive classes are shown or hidden "
                                f"against them (e.g. {', '.join(st.get('responsive_examples', [])[:2])}); the breakpoint "
                                f"CSS (md:, lg:) is not applied.")
+            # host-style check: recorded always, a failure only with FUSIONEDGES_HOST_STYLE_CHECK=1. Rejected as a gate
+            # (Dec 2): on Study 2 it flagged 8 results reviewers judged working (CSS changes people do not see:
+            # one sans font for another, body vs container background). See experiments/checker-v12-host-style/.
             pl, bpl = v.get("page_look") or {}, base_vp_early.get("page_look") or {}
-            if pl and bpl:
+            if pl and bpl and os.environ.get("FUSIONEDGES_HOST_STYLE_CHECK") == "1":
                 changed = []
                 for t, hb in (bpl.get("headings") or {}).items():
                     ha = (pl.get("headings") or {}).get(t)

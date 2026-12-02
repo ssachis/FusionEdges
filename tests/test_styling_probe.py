@@ -1,6 +1,7 @@
 """Browser check v10: is the navbar actually styled? (browser defaults, raw buttons, utility classes not applied)"""
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 from fusionedges import browser
@@ -77,8 +78,10 @@ class StylingProbeTest(unittest.TestCase):
             (self.tmp / name / "index.html").write_text(f"<!doctype html><html><body>{html}</body></html>")
             res[name] = browser.inspect(self.tmp / name, "navbar", wait_ms=200)
         restyled = lambda r: [p for p in browser.problems(r, res["orig"], "navbar") if "restyled the host" in p]
-        self.assertEqual(restyled(res["clean"]), [])
-        self.assertEqual(len(restyled(res["leak"])), 2)
+        self.assertEqual(restyled(res["leak"]), [])          # off by default (rejected as a gate, Dec 2)
+        with mock.patch.dict("os.environ", {"FUSIONEDGES_HOST_STYLE_CHECK": "1"}):
+            self.assertEqual(restyled(res["clean"]), [])
+            self.assertEqual(len(restyled(res["leak"])), 2)
 
     def test_host_that_was_already_unstyled_is_not_blamed(self):
         base = self.res["defaults"]
