@@ -1,0 +1,212 @@
+[
+ {
+  "pair": "P15",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": ""
+  },
+  "better": "A",
+  "why": ""
+ },
+ {
+  "pair": "P18",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "partly",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "better": "B",
+  "why": ""
+ },
+ {
+  "pair": "P38",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "yes",
+   "host_intact": "partly",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "better": "A",
+  "why": ""
+ },
+ {
+  "pair": "P27",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "partly",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": ""
+  },
+  "better": "A",
+  "why": ""
+ },
+ {
+  "pair": "P45",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": ""
+  },
+  "better": "A",
+  "why": ""
+ },
+ {
+  "pair": "P46",
+  "A": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": ""
+  },
+  "better": "neither",
+  "why": ""
+ },
+ {
+  "pair": "P41",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "better": "tie",
+  "why": ""
+ },
+ {
+  "pair": "P59",
+  "A": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "partly",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "no",
+   "donor_recognisable": "no",
+   "host_intact": "no",
+   "mobile_ok": "no",
+   "verdict": "broken",
+   "note": ""
+  },
+  "better": "A",
+  "why": ""
+ },
+ {
+  "pair": "P26",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "yes",
+   "donor_recognisable": "yes",
+   "host_intact": "yes",
+   "mobile_ok": "yes",
+   "verdict": "works",
+   "note": ""
+  },
+  "better": "B",
+  "why": ""
+ },
+ {
+  "pair": "P17",
+  "A": {
+   "navbar_present": "partly",
+   "donor_recognisable": "partly",
+   "host_intact": "partly",
+   "mobile_ok": "partly",
+   "verdict": "partly",
+   "note": ""
+  },
+  "B": {
+   "navbar_present": "partly",
+   "donor_recognisable": "no",
+   "host_intact": "partly",
+   "mobile_ok": "no",
+   "verdict": "partly",
+   "note": ""
+  },
+  "better": "neither",
+  "why": ""
+ }
+]

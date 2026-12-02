@@ -1,0 +1,386 @@
+[
+ {
+  "run_id": "20261130-203332-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 5,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-204211-loop-w1",
+  "arm": "loop",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-204130-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-205059-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-205222-prompt-w1",
+  "arm": "prompt",
+  "pass_round": 3,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-132017-loop-w1",
+  "arm": "loop",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-132142-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-132243-prompt-w1",
+  "arm": "prompt",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-202735-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 4,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-202933-loop-w1",
+  "arm": "loop",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-203144-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 4,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-210439-loop-w1",
+  "arm": "loop",
+  "pass_round": 3,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-211012-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 3,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-211925-loop-w1",
+  "arm": "loop",
+  "pass_round": 4,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-211611-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 6,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-205624-loop-w1",
+  "arm": "loop",
+  "pass_round": 3,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-205341-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 5,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-205753-loop-w1",
+  "arm": "loop",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-205839-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-205950-prompt-w1",
+  "arm": "prompt",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-210122-loop-w1",
+  "arm": "loop",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-210215-loop-fresh-w1",
+  "arm": "loop-fresh",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-203618-loop-fresh-w3",
+  "arm": "loop-fresh",
+  "pass_round": 4,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-204748-loop-w3",
+  "arm": "loop",
+  "pass_round": 6,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-205025-prompt-w3",
+  "arm": "prompt",
+  "pass_round": 3,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-221402-loop-w2",
+  "arm": "loop",
+  "pass_round": 3,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-221231-loop-fresh-w2",
+  "arm": "loop-fresh",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-202741-loop-fresh-w2",
+  "arm": "loop-fresh",
+  "pass_round": 3,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-202747-prompt-w3",
+  "arm": "prompt",
+  "pass_round": 5,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-203238-loop-w2",
+  "arm": "loop",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-203323-loop-fresh-w2",
+  "arm": "loop-fresh",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-203406-prompt-w2",
+  "arm": "prompt",
+  "pass_round": 5,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-203059-loop-fresh-w3",
+  "arm": "loop-fresh",
+  "pass_round": 3,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-223501-loop-w2",
+  "arm": "loop",
+  "pass_round": 5,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-223254-loop-fresh-w2",
+  "arm": "loop-fresh",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ },
+ {
+  "run_id": "20261130-211852-loop-w3",
+  "arm": "loop",
+  "pass_round": 5,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-211734-loop-fresh-w3",
+  "arm": "loop-fresh",
+  "pass_round": 3,
+  "after_restart": true,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-224602-loop-w2",
+  "arm": "loop",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-224734-loop-fresh-w2",
+  "arm": "loop-fresh",
+  "pass_round": 3,
+  "after_restart": true,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-224908-prompt-w2",
+  "arm": "prompt",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-205125-loop-fresh-w3",
+  "arm": "loop-fresh",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-205841-prompt-w3",
+  "arm": "prompt",
+  "pass_round": 5,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-223209-loop-w2",
+  "arm": "loop",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-223124-loop-fresh-w2",
+  "arm": "loop-fresh",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-222911-prompt-w2",
+  "arm": "prompt",
+  "pass_round": 9,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-210547-loop-fresh-w3",
+  "arm": "loop-fresh",
+  "pass_round": 3,
+  "after_restart": true,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-210505-prompt-w3",
+  "arm": "prompt",
+  "pass_round": 2,
+  "after_restart": false,
+  "review_works": true,
+  "v10_pass": true
+ },
+ {
+  "run_id": "20261130-220342-loop-w3",
+  "arm": "loop",
+  "pass_round": 1,
+  "after_restart": false,
+  "review_works": false,
+  "v10_pass": false
+ }
+]

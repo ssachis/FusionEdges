@@ -11,3 +11,4 @@ __pycache__/
 .github-workspaces/
 .env
 .env.local
+bench/runs/
