@@ -137,7 +137,19 @@ PROBE = r"""
     buttons: visButtons.length, default_buttons: visButtons.filter(isDefaultButton).length,
     utility_elements: utilEls, unapplied_utilities: unapplied, unapplied_examples: unappliedEx,
     responsive_elements: respEls, responsive_unapplied: respBad, responsive_examples: respEx};
+  // v12: the host page's own look, to compare with the original site (donor CSS that leaks restyles the host)
+  const look = el => { const s = getComputedStyle(el);
+    return {font: (s.fontFamily || '').split(',')[0].replace(/["']/g, '').trim().toLowerCase(), size: parseFloat(s.fontSize) || 0,
+            weight: +s.fontWeight || 400, color: s.color, background: s.backgroundColor}; };
+  const pageLook = {body: look(document.body), html_bg: getComputedStyle(document.documentElement).backgroundColor, headings: {}};
+  for (const h of document.querySelectorAll('h1,h2,h3')) {
+    if (h.closest('nav,header,footer') || (bar && bar.contains(h)) || !vis(h)) continue;
+    const t = (h.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase().slice(0, 60);
+    if (t.length >= 3 && !(t in pageLook.headings)) pageLook.headings[t] = look(h);
+    if (Object.keys(pageLook.headings).length >= 8) break;
+  }
   return {
+    page_look: pageLook,
     styling,
     low_contrast: lowContrast.slice(0, 10),
     found: !!bar,
@@ -316,6 +328,34 @@ def problems(result: dict, baseline: dict | None = None, component: str = "navba
                                f"{st['responsive_unapplied']} element(s) with responsive classes are shown or hidden "
                                f"against them (e.g. {', '.join(st.get('responsive_examples', [])[:2])}); the breakpoint "
                                f"CSS (md:, lg:) is not applied.")
+            pl, bpl = v.get("page_look") or {}, base_vp_early.get("page_look") or {}
+            if pl and bpl:
+                changed = []
+                for t, hb in (bpl.get("headings") or {}).items():
+                    ha = (pl.get("headings") or {}).get(t)
+                    if not ha:
+                        continue
+                    why_h = []
+                    if hb.get("font") and ha.get("font") != hb.get("font"):
+                        why_h.append(f"font {hb['font']} -> {ha.get('font')}")
+                    if hb.get("size") and abs((ha.get("size") or 0) - hb["size"]) > 0.15 * hb["size"]:
+                        why_h.append(f"size {hb['size']:.0f}px -> {ha.get('size', 0):.0f}px")
+                    if abs((ha.get("weight") or 400) - (hb.get("weight") or 400)) >= 200:
+                        why_h.append(f"weight {hb.get('weight')} -> {ha.get('weight')}")
+                    if _cdist(ha.get("color"), hb.get("color")) > 60:
+                        why_h.append(f"colour {hb.get('color')} -> {ha.get('color')}")
+                    if why_h:
+                        changed.append(f"'{t[:30]}' ({', '.join(why_h)})")
+                matched = sum(1 for t in (bpl.get("headings") or {}) if t in (pl.get("headings") or {}))
+                body = []
+                bb, ab = bpl.get("body") or {}, pl.get("body") or {}
+                if bb.get("font") and ab.get("font") != bb.get("font"):
+                    body.append(f"page font {bb['font']} -> {ab.get('font')}")
+                if _cdist(_page_bg(pl), _page_bg(bpl)) > 60:
+                    body.append(f"page background {_page_bg(bpl)} -> {_page_bg(pl)}")
+                if len(changed) >= 2 or (matched == 1 and changed) or body:
+                    out.append(f"On {label} the transfer restyled the host page itself (donor CSS leaking?): "
+                               + "; ".join(body + changed[:3]) + ".")
             if result.get("component") != "footer" and v.get("found") and (v.get("height") or 0) > 160:
                 out.append(f"On {label} the {name} is {v['height']}px tall: it is probably unstyled.")
         base_vp = ((baseline or {}).get("viewports") or {}).get(vp) or {}
@@ -338,6 +378,35 @@ def problems(result: dict, baseline: dict | None = None, component: str = "navba
     return uniq
 
 
+def _rgba(c):
+    import re as _re
+    m = _re.match(r"rgba?\(([^)]+)\)", c or "")
+    if not m:
+        return None
+    v = [float(x) for x in _re.split(r"[ ,/]+", m.group(1).strip()) if x]
+    return (v + [1.0])[:4] if len(v) >= 3 else None
+
+
+def _cdist(a, b) -> float:
+    """Largest channel difference between two CSS rgb() colours; 0 when either is unknown or transparent."""
+    x, y = _rgba(a), _rgba(b)
+    if not x or not y or x[3] < 0.5 or y[3] < 0.5:
+        return 0.0
+    return max(abs(x[i] - y[i]) for i in range(3))
+
+
+def _page_bg(look: dict) -> str | None:
+    """The page's visible background: body's if opaque, else html's, else white."""
+    b = (look.get("body") or {}).get("background")
+    if _rgba(b) and _rgba(b)[3] >= 0.5:
+        return b
+    h = look.get("html_bg")
+    return h if _rgba(h) and _rgba(h)[3] >= 0.5 else "rgb(255, 255, 255)"
+
+
+BASELINE_VERSION = "b12"   # bump when the probe records something new, so cached originals are re-rendered
+
+
 def baseline(repo: dict, component: str, log=print) -> dict | None:
     """Browser result for the ORIGINAL site at the run's commit, built once and cached in examples/.browser/."""
     from . import paths
@@ -345,7 +414,7 @@ def baseline(repo: dict, component: str, log=print) -> dict | None:
     commit = repo.get("commit") or ""
     if not commit:
         return None
-    cache = paths.EXAMPLES / ".browser" / f"{(repo.get('label') or 'site').replace('/', '__')}-{commit[:12]}-{component}.json"
+    cache = paths.EXAMPLES / ".browser" / f"{(repo.get('label') or 'site').replace('/', '__')}-{commit[:12]}-{component}-{BASELINE_VERSION}.json"
     if cache.exists():
         try:
             return json.loads(cache.read_text())

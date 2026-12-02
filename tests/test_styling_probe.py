@@ -65,6 +65,21 @@ class StylingProbeTest(unittest.TestCase):
     def test_breakpoint_css_present_passes(self):
         self.assertEqual([p for p in browser.problems(self.res["resp_css"], None, "navbar") if "wrong layout" in p], [])
 
+    def test_donor_css_that_restyles_the_host_page_fails_and_a_clean_transfer_passes(self):
+        host = "<style>body{font-family:Georgia,serif;background:#fdf6e3}h1{font-size:44px;color:#8a2be2}h2{font-size:30px}</style>"
+        nav = PAGES["styled"]
+        leak = "<style>h1,h2{font-size:inherit;font-weight:inherit;color:inherit}body{font-family:system-ui;background:#fff}</style>"
+        body = "<h1>Welcome home</h1><h2>Our work</h2><h2>Contact us</h2>"
+        res = {}
+        for name, html in (("orig", host + "<nav><a href='#'>Old</a></nav>" + body), ("clean", host + nav + body),
+                           ("leak", host + nav + leak + body)):
+            (self.tmp / name).mkdir()
+            (self.tmp / name / "index.html").write_text(f"<!doctype html><html><body>{html}</body></html>")
+            res[name] = browser.inspect(self.tmp / name, "navbar", wait_ms=200)
+        restyled = lambda r: [p for p in browser.problems(r, res["orig"], "navbar") if "restyled the host" in p]
+        self.assertEqual(restyled(res["clean"]), [])
+        self.assertEqual(len(restyled(res["leak"])), 2)
+
     def test_host_that_was_already_unstyled_is_not_blamed(self):
         base = self.res["defaults"]
         self.assertEqual([p for p in browser.problems(self.res["defaults"], base, "navbar") if "is unstyled" in p], [])
