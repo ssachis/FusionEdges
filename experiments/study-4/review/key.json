@@ -1,0 +1,202 @@
+{
+ "P01": {
+  "task": "mrakmondal6612--ff21coliving",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-190419-prompt-w1",
+  "B": "loop-hidden",
+  "B_run": "20261206-190254-loop-hidden-w1",
+  "C": "loop",
+  "C_run": "20261206-190655-loop-w1"
+ },
+ "P02": {
+  "task": "mrakmondal6612--code0-tech",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-190259-prompt-w2",
+  "B": "loop",
+  "B_run": "20261206-190852-loop-w2",
+  "C": "loop-hidden",
+  "C_run": "20261206-190531-loop-hidden-w2"
+ },
+ "P03": {
+  "task": "demberson--code0-tech",
+  "repeat": 1,
+  "A": "loop-hidden",
+  "A_run": "20261206-190305-loop-hidden-w3",
+  "B": "prompt",
+  "B_run": "20261206-190408-prompt-w3",
+  "C": "loop",
+  "C_run": "20261206-190440-loop-w3"
+ },
+ "P04": {
+  "task": "demberson--ichwalm",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261206-191021-loop-w1",
+  "B": "loop-hidden",
+  "B_run": "20261206-191433-loop-hidden-w1",
+  "C": "prompt",
+  "C_run": "20261206-191305-prompt-w1"
+ },
+ "P05": {
+  "task": "1967cooder--ichwalm",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-191328-prompt-w2",
+  "B": "loop",
+  "B_run": "20261206-192352-loop-w2",
+  "C": "loop-hidden",
+  "C_run": "20261206-191925-loop-hidden-w2"
+ },
+ "P06": {
+  "task": "1967cooder--zephyrgraphic",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261206-190556-loop-w3",
+  "B": "loop-hidden",
+  "B_run": "20261206-191431-loop-hidden-w3",
+  "C": "prompt",
+  "C_run": "20261206-191133-prompt-w3"
+ },
+ "P07": {
+  "task": "sat-duel--zephyrgraphic",
+  "repeat": 1,
+  "A": "loop-hidden",
+  "A_run": "20261206-191701-loop-hidden-w1",
+  "B": "loop",
+  "B_run": "20261206-191745-loop-w1",
+  "C": "prompt",
+  "C_run": "20261206-191538-prompt-w1"
+ },
+ "P08": {
+  "task": "sat-duel--adarshaacharya",
+  "repeat": 1,
+  "A": "loop-hidden",
+  "A_run": "20261206-193543-loop-hidden-w2",
+  "B": "prompt",
+  "B_run": "20261206-193406-prompt-w2",
+  "C": "loop",
+  "C_run": "20261206-193457-loop-w2"
+ },
+ "P09": {
+  "task": "dharshini10242007-web--adarshaacharya",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-191825-prompt-w3",
+  "B": "loop-hidden",
+  "B_run": "20261206-191728-loop-hidden-w3",
+  "C": "loop",
+  "C_run": "20261206-191903-loop-w3"
+ },
+ "P10": {
+  "task": "dharshini10242007-web--loveautogroup",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261206-191850-loop-w1",
+  "B": "prompt",
+  "B_run": "20261206-191955-prompt-w1",
+  "C": "loop-hidden",
+  "C_run": "20261206-192110-loop-hidden-w1"
+ },
+ "P11": {
+  "task": "codewithganeshhh--loveautogroup",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-193736-prompt-w2",
+  "B": "loop-hidden",
+  "B_run": "20261206-193839-loop-hidden-w2",
+  "C": "loop",
+  "C_run": "20261206-193630-loop-w2"
+ },
+ "P12": {
+  "task": "codewithganeshhh--ganimaulana3",
+  "repeat": 1,
+  "A": "loop-hidden",
+  "A_run": "20261206-192030-loop-hidden-w3",
+  "B": "prompt",
+  "B_run": "20261206-192216-prompt-w3",
+  "C": "loop",
+  "C_run": "20261206-192347-loop-w3"
+ },
+ "P13": {
+  "task": "allanhenriqued--ganimaulana3",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-192324-prompt-w1",
+  "B": "loop",
+  "B_run": "20261206-192437-loop-w1",
+  "C": "loop-hidden",
+  "C_run": "20261206-192146-loop-hidden-w1"
+ },
+ "P14": {
+  "task": "allanhenriqued--tanxsh",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261206-194029-loop-w2",
+  "B": "loop-hidden",
+  "B_run": "20261206-193948-loop-hidden-w2",
+  "C": "prompt",
+  "C_run": "20261206-194329-prompt-w2"
+ },
+ "P15": {
+  "task": "zihad868--tanxsh",
+  "repeat": 1,
+  "A": "loop-hidden",
+  "A_run": "20261206-193053-loop-hidden-w3",
+  "B": "prompt",
+  "B_run": "20261206-192702-prompt-w3",
+  "C": "loop",
+  "C_run": "20261206-192857-loop-w3"
+ },
+ "P16": {
+  "task": "zihad868--sakelog",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-193327-prompt-w1",
+  "B": "loop-hidden",
+  "B_run": "20261206-193131-loop-hidden-w1",
+  "C": "loop",
+  "C_run": "20261206-192620-loop-w1"
+ },
+ "P17": {
+  "task": "hassansheikh1033--sakelog",
+  "repeat": 1,
+  "A": "loop",
+  "A_run": "20261206-194527-loop-w2",
+  "B": "loop-hidden",
+  "B_run": "20261206-195124-loop-hidden-w2",
+  "C": "prompt",
+  "C_run": "20261206-194928-prompt-w2"
+ },
+ "P18": {
+  "task": "hassansheikh1033--wnr-group",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-193827-prompt-w3",
+  "B": "loop",
+  "B_run": "20261206-193210-loop-w3",
+  "C": "loop-hidden",
+  "C_run": "20261206-193659-loop-hidden-w3"
+ },
+ "P19": {
+  "task": "noxcoredev--wnr-group",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-193555-prompt-w1",
+  "B": "loop",
+  "B_run": "20261206-193701-loop-w1",
+  "C": "loop-hidden",
+  "C_run": "20261206-202026-loop-hidden-w1"
+ },
+ "P20": {
+  "task": "noxcoredev--ff21coliving",
+  "repeat": 1,
+  "A": "prompt",
+  "A_run": "20261206-195419-prompt-w2",
+  "B": "loop-hidden",
+  "B_run": "20261206-195335-loop-hidden-w2",
+  "C": "loop",
+  "C_run": "20261206-195500-loop-w2"
+ }
+}
