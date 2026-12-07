@@ -4,6 +4,7 @@ Selectors and behavior are frozen before running. Assertions test presence/conte
 visual donor fidelity still requires a separate blinded review.
 """
 from __future__ import annotations
+import os
 
 
 def validate(contract):
@@ -31,7 +32,12 @@ def evaluate(page, contract, shots=None):
         if loc.count()!=1:
             return f"expected exactly one {item['selector']}; found {loc.count()}"
         want=item.get('visible',True)
-        if loc.is_visible()!=want:
+        seen=loc.is_visible()
+        if not seen and want and os.environ.get('FUSIONEDGES_MARKER_DESCENDANTS')=='1':
+            # candidate v13: a marker wrapper around a position:fixed/absolute navbar has a 0px box, so Playwright calls
+            # it hidden although the navbar inside is on screen. Count the marker visible when something inside it is.
+            seen=loc.locator('*:visible').count()>0
+        if seen!=want:
             return f"unexpected visibility: {item['selector']}"
         if item.get('text') and ' '.join(item['text'].split()) not in ' '.join((loc.text_content() or '').split()):
             return f"expected content missing: {item['selector']}"
@@ -45,6 +51,19 @@ def evaluate(page, contract, shots=None):
         except Exception as e:problems.append(f"assertion could not run: {type(e).__name__}")
     if page.locator(contract['selector']).count() != 1:
         return problems  # missing component: do not wait on impossible interaction targets
+    if os.environ.get('FUSIONEDGES_OVERLAP_CHECK')=='1':
+        # candidate v14: a fixed/sticky navbar laid over the host page hides host text (reviewers: "covers the
+        # heading"). For each host-preservation element, hit-test the centres of its first lines of text: if the
+        # topmost element there belongs to the transferred component, that host text is covered.
+        for item in contract.get('preserve',[]):
+            try:
+                host=page.locator(item['selector'])
+                if host.count()!=1:continue  # missing host content is already reported above
+                comp=page.locator(contract['selector']).element_handle()
+                hit=page.evaluate(_COVERED, [comp, host.element_handle()])
+                if hit and hit['covered']:
+                    problems.append(f"host content covered by component: {item['selector']}")
+            except Exception as e:problems.append(f"overlap check could not run: {type(e).__name__}")
     for action_index, action in enumerate(contract.get('actions',[]), 1):
         try:
             loc=page.locator(action['selector'])
@@ -67,3 +86,24 @@ def evaluate(page, contract, shots=None):
             if bad:problems.append('after interaction: '+bad)
         except Exception as e:problems.append(f"host preservation check failed: {type(e).__name__}")
     return problems
+
+
+# v14 hit test: centres of up to 3 text lines of the host element, only those inside the viewport.
+_COVERED = """([c, el]) => {
+  if (!c || !el || c.contains(el)) return null;
+  const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {acceptNode: n => n.textContent.trim() ?
+    NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT});
+  let checked = 0, covered = 0, n;
+  while ((n = w.nextNode()) && checked < 3) {
+    const r = document.createRange(); r.selectNodeContents(n);
+    for (const b of r.getClientRects()) {
+      if (checked >= 3) break;
+      const x = b.left + b.width / 2, y = b.top + b.height / 2;
+      if (b.width < 1 || b.height < 1 || x < 0 || y < 0 || x >= innerWidth || y >= innerHeight) continue;
+      checked++;
+      const t = document.elementFromPoint(x, y);
+      if (t && c.contains(t) && !el.contains(t)) covered++;
+    }
+  }
+  return {checked, covered};
+}"""

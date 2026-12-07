@@ -31,10 +31,10 @@ def validate_spec(spec, conditions=None, repeats=None, build=True):
     tasks = spec.get('tasks')
     if not isinstance(tasks, list) or not tasks:
         raise ValueError('Explicit nonempty tasks required')
-    if not build or (repeats or spec.get('repeats', 0)) < 2:
-        raise ValueError('Evidence runs require builds and at least two repeats')
-    if set(conds) - {'prompt', 'port-ai', 'port-report', 'port-report-memory', 'adaptive', 'loop', 'loop-fresh', 'parallel'} or 'prompt' not in conds:
-        raise ValueError('Use prompt, port-ai, port-report, port-report-memory, adaptive, loop, loop-fresh, parallel')
+    if not build or (repeats or spec.get('repeats', 0)) < (1 if spec.get('single_repeat_reason') else 2):
+        raise ValueError('Evidence runs require builds and at least two repeats (or a recorded single_repeat_reason)')
+    if set(conds) - {'prompt', 'port-ai', 'port-report', 'port-report-memory', 'adaptive', 'loop', 'loop-fresh', 'loop-hidden', 'parallel'} or 'prompt' not in conds:
+        raise ValueError('Use prompt, port-ai, port-report, port-report-memory, adaptive, loop, loop-fresh, loop-hidden, parallel')
     env = spec.get('env', {})
     if env.get('FUSIONEDGES_PROVIDERS') != 'gemini' or not env.get('FUSIONEDGES_GEMINI_MODEL') or ',' in env['FUSIONEDGES_GEMINI_MODEL']:
         raise ValueError('Pin exactly one Gemini model; no provider/model fallback')

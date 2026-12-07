@@ -24,13 +24,13 @@ NAMES = {"adaptive": "AD adaptive rules/report/agent", "prompt": "A agent alone"
          "agent": "A2 multi-step agent alone", "agent+report": "D2 multi-step agent + report",
          "port": "M deterministic port, no AI", "port-ai": "MA deterministic port + AI only on failure", "port-report": "MR rules + report + AI",
          "port-report-memory": "MRM rules + report + frozen memory + AI",
-         "loop": "L agent + checker feedback loop", "loop-fresh": "LF loop + fresh start when stuck", "parallel": "P parallel agents + checker feedback"}
+         "loop": "L agent + checker feedback loop", "loop-fresh": "LF loop + fresh start when stuck", "loop-hidden": "LH loop, browser checks hidden from the agent", "parallel": "P parallel agents + checker feedback"}
 # condition -> (pipeline mode, edit mode). Each treated condition is compared with the baseline of the same harness.
 CONDITIONS = {"adaptive": ("adaptive", "oneshot"), "prompt": ("prompt", "oneshot"), "report": ("report", "oneshot"), "history": ("history", "oneshot"),
               "agent": ("prompt", "agent"), "agent+report": ("report", "agent"),
               "port": ("port", "oneshot"), "port-ai": ("port-ai", "oneshot"), "port-report": ("port-report", "oneshot"),
               "port-report-memory": ("port-report-memory", "oneshot"),
-              "loop": ("prompt", "loop"), "loop-fresh": ("prompt", "loop-fresh"), "parallel": ("prompt", "parallel")}
+              "loop": ("prompt", "loop"), "loop-fresh": ("prompt", "loop-fresh"), "loop-hidden": ("prompt", "loop-hidden"), "parallel": ("prompt", "parallel")}
 PAIRS = [("prompt", "adaptive", " [adaptive]"), ("prompt", "report", ""), ("prompt", "history", ""), ("agent", "agent+report", " [multi-step]"),
          ("prompt", "port", " [deterministic]"), ("prompt", "port-ai", " [deterministic + AI]"),
          ("prompt", "port-report-memory", " [full stack]"), ("port-ai", "port-report", " [report ablation]"),

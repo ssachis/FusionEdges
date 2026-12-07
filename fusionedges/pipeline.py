@@ -376,7 +376,7 @@ def run(params: dict, log=print, stage=lambda *a: None, run_id: str | None = Non
                 agent = port.no_ai(port_rec)
             elif port_rec is not None:
                 agent = port.finish_with_ai(prompt, port_rec, project, component, can_build, log, after_build=after_build, report=report)
-            elif opts["edit"] in ("loop", "loop-fresh", "parallel") and component:
+            elif opts["edit"] in ("loop", "loop-fresh", "loop-hidden", "parallel") and component:
                 from . import checker, loop as feedback_loop
 
                 def loop_verify(out, shots):

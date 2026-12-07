@@ -1,0 +1,76 @@
+{
+ "tried": {
+  "tanxsh/portfolio-website": {
+   "ok": true,
+   "url": "https://github.com/tanxsh/portfolio-website/tree/36829272797ea6d5892bfed43ff905f44e09c3ff",
+   "file": "src/components/Navbar.tsx",
+   "sha256": "a5ebadb79ad24816c0cb65ce075739a5041639737a63f14ca85a67b73f097f5d"
+  },
+  "sakelog/portfolio": {
+   "ok": true,
+   "url": "https://github.com/sakelog/portfolio/tree/a0c0e63d3c976c593327bed54d710a0ce41aefb0",
+   "file": "src/layout/Header.tsx",
+   "sha256": "7accb37e71aa7a00180850b40f317bf3457170b20eb63303aa8a17f23443702d"
+  },
+  "dimah-kz/dimah-portfolio": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "ichwalM/Main-Portfolio-NextJs": {
+   "ok": true,
+   "url": "https://github.com/ichwalM/Main-Portfolio-NextJs/tree/d6398373e90458ecaef71cb81559740357383fec",
+   "file": "components/layout/Header.tsx",
+   "sha256": "09b63bbc2617405961038ddf269dc9be36e1b18bf8fc6b0facc588f380cb1010"
+  },
+  "Natnsis/portfolio": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "kadirtutenn/portfolio": {
+   "ok": false,
+   "why": "no navbar-like component file (600 B - 20 KB, exported)"
+  },
+  "loveautogroup/love-auto-website": {
+   "ok": true,
+   "url": "https://github.com/loveautogroup/love-auto-website/tree/f5d93f82adcbc0803d0c3314a9f9efaa3013c8e5",
+   "file": "src/components/Header.tsx",
+   "sha256": "f0f853e2e54e084881ec7241cac2b1dd7ce94d16db0d1b77b6483ee568f3545d"
+  },
+  "adarshaacharya/adarsha.dev": {
+   "ok": true,
+   "url": "https://github.com/adarshaacharya/adarsha.dev/tree/d457bd1ae6787d199e8ca478ad77cd03c0098a8f",
+   "file": "src/components/header.tsx",
+   "sha256": "b65892c379f7ea46a850f23a202ff092f230e39551e6bcf1b60df2954a0577fa"
+  },
+  "FF21Coliving/ff21-web": {
+   "ok": true,
+   "url": "https://github.com/FF21Coliving/ff21-web/tree/8c988cf5dadd4bf681d5c1bc64571b490527a412",
+   "file": "src/components/site-header.tsx",
+   "sha256": "7f412c1ad22d0b5330112d0a6faafc53d35960d16db35a08ea1c7f0d589978ad"
+  },
+  "ganimaulana3/personal-website": {
+   "ok": true,
+   "url": "https://github.com/ganimaulana3/personal-website/tree/ae22a42736d14fff499a87bb6c69c3c523f0c334",
+   "file": "components/global/Navbar.tsx",
+   "sha256": "c25ca807babcb67711c5e3ba0140e6a05cfa7b15442ff2212892d22ec00dd375"
+  },
+  "ZephyrGraphic/sakinah-kitchen": {
+   "ok": true,
+   "url": "https://github.com/ZephyrGraphic/sakinah-kitchen/tree/8fa83b7721a91bb3a93f566020c00f6769d4332f",
+   "file": "components/Navbar.tsx",
+   "sha256": "73ae9b251eb5becbfa5f27456d1efe51c613375bfa385805a9323731c30a0ebf"
+  },
+  "code0-tech/cygnus": {
+   "ok": true,
+   "url": "https://github.com/code0-tech/cygnus/tree/823ed19361319b7e17ae2274134af0d5967f3650",
+   "file": "src/components/navigation/Navigation.tsx",
+   "sha256": "0a3bc10c1dcd68ccd82bf01084eab3f7c3e692e0ef3fcbe31021099502c0e143"
+  },
+  "wnr-group/wnr-website": {
+   "ok": true,
+   "url": "https://github.com/wnr-group/wnr-website/tree/0ed854f18ca2a6f90bc75771e4e7c603b27ea0a9",
+   "file": "components/layout/Header.tsx",
+   "sha256": "40bbd4cc965b998beb1b9d784524805a5c9ddc137e8885cd7b4235f8bdff0e9b"
+  }
+ }
+}

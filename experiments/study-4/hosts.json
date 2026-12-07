@@ -1,0 +1,276 @@
+{
+ "tried": {
+  "mrakmondal6612/react-portfolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/mrakmondal6612/react-portfolio/tree/92d1aae196fdc5a15a30e37b0342f68d5309bcdc",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Mr. AK\")",
+      "text": "Mr. AK"
+     },
+     {
+      "selector": "h1:has-text(\"Ajay Mondal\")",
+      "text": "Ajay Mondal"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "demberson/portfolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/demberson/portfolio/tree/368748278411dcf2086fa0b1c965b0c0b59ec8d5",
+   "build": "vite",
+   "nav_file": "src/components/Header.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h2:has-text(\"About Me\")",
+      "text": "About Me"
+     },
+     {
+      "selector": "h2:has-text(\"Skills\")",
+      "text": "Skills"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "wasiqtanveer/Paper-Vault": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "1967cooder/portfolio-react": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/1967cooder/portfolio-react/tree/9d13998baa3484e25fd32b5490c14576c7aa6377",
+   "build": "vite",
+   "nav_file": "src/Components/Header.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h2:has-text(\"Welcome to my Portfolio\")",
+      "text": "Welcome to my Portfolio"
+     },
+     {
+      "selector": "h2:has-text(\"Turn the Ball\")",
+      "text": "Turn the Ball"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "SAT-Duel/satduel_react": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/SAT-Duel/satduel_react/tree/9f186c96b2f1a268fc8c7fd711d6846f62635317",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Turn Digital SAT practice into a duel.\")",
+      "text": "Turn Digital SAT practice into a duel."
+     },
+     {
+      "selector": "h2:has-text(\"Try one round.\")",
+      "text": "Try one round."
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "dharshini10242007-web/react-portfolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/dharshini10242007-web/react-portfolio/tree/3baa92e2b95c06a81acc9dab6e5dfec16c9d4def",
+   "build": "vite",
+   "nav_file": "src/components/Header.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Hi, I'm Your Name\")",
+      "text": "Hi, I'm Your Name"
+     },
+     {
+      "selector": "h2:has-text(\"Aspiring Web Developer\")",
+      "text": "Aspiring Web Developer"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "Ramdani-Yousra/portfolio": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "codewithganeshhh/react-portfolio": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/codewithganeshhh/react-portfolio/tree/476797232bb5385422631d50d240ac8c51683897",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Hi, I'm Ganesh Kumar\")",
+      "text": "Hi, I'm Ganesh Kumar"
+     },
+     {
+      "selector": "h2:has-text(\"Engineering with Purpose & Precision.\")",
+      "text": "Engineering with Purpose & Precision."
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "Lomray-Software/vite-template": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "RohitPoul/Person-3-Reload-Potfolio": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "Kian205/ParSU-LMS-WEBSITE": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "Galen-65/portfolio": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "HassanSheikh1033/Iphone_Website-React-ThreeJs-Project": {
+   "ok": false,
+   "why": "no package.json at the root"
+  },
+  "ZaraKhan24/youtube-clone": {
+   "ok": false,
+   "why": "first page shows 0 usable headings (need 2)",
+   "built": true
+  },
+  "choiIsabelle/V1_Website": {
+   "ok": false,
+   "why": "first page shows 0 usable headings (need 2)",
+   "built": true
+  },
+  "Allanhenriqued/portfolio-react": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/Allanhenriqued/portfolio-react/tree/58b13adba7668f861b52aa7937e83c52bc9aa034",
+   "build": "vite",
+   "nav_file": "src/components/Header.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Allan\")",
+      "text": "Allan"
+     },
+     {
+      "selector": "h2:has-text(\"Estudante de An\u00e1lise e Desenvolvimento de Sistemas\")",
+      "text": "Estudante de An\u00e1lise e Desenvolvimento de Sistemas"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "zihad868/Portfolio-React": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/zihad868/Portfolio-React/tree/a4b1b0c89818a4f883aad6fcf9915d7cfc6b56a4",
+   "build": "vite",
+   "nav_file": "src/components/Navbar/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h3:has-text(\"Hi! I am Md. Zihad\")",
+      "text": "Hi! I am Md. Zihad"
+     },
+     {
+      "selector": "h2:has-text(\"frontend developer\")",
+      "text": "frontend developer"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "jpaniaguarosales/ejercicio-react": {
+   "ok": false,
+   "why": "no navbar/nav/header file in src/"
+  },
+  "HassanSheikh1033/Modern-BookStore-Website-React-Project": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/HassanSheikh1033/Modern-BookStore-Website-React-Project/tree/2842b4353247f02e11135be2b92a13f885830c45",
+   "build": "vite",
+   "nav_file": "src/components/Navbar/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h2:has-text(\"Featured Books\")",
+      "text": "Featured Books"
+     },
+     {
+      "selector": "h2:has-text(\"Best Selling Books\")",
+      "text": "Best Selling Books"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  },
+  "NoxCoreDev/NoxCoreDev-profile": {
+   "ok": true,
+   "built": true,
+   "url": "https://github.com/NoxCoreDev/NoxCoreDev-profile/tree/979642efc11f8590c3a24aabf47d6e94c6fa232f",
+   "build": "vite",
+   "nav_file": "src/components/Navbar.jsx",
+   "acceptance": {
+    "selector": "[data-fe-transfer=\"study1-navbar\"]",
+    "preserve": [
+     {
+      "selector": "h1:has-text(\"Hi, I'm Othmanalso known as NoxCoreDev.\")",
+      "text": "Hi, I'm Othmanalso known as NoxCoreDev."
+     },
+     {
+      "selector": "h2:has-text(\"My Journey\")",
+      "text": "My Journey"
+     }
+    ],
+    "assertions": [],
+    "interactive": false,
+    "actions": []
+   }
+  }
+ }
+}

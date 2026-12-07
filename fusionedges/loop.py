@@ -78,7 +78,7 @@ def _ask(s: Session, msgs: list, log) -> str:
 def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log, verify, component: str = "",
              started_from: str = "source", rounds: int = 6, budget_chars: int | None = None, images: bool = True,
              stop: threading.Event | None = None, label: str = "loop", rounds_dir: Path | None = None,
-             report: dict | None = None, fresh_after: int = 0) -> dict:
+             report: dict | None = None, fresh_after: int = 0, hidden: tuple = ()) -> dict:
     """`verify(output, shots_dir)` -> checker.verify(...) result. Returns the usual agent totals plus "loop"."""
     output = Path(output)
     s = Session(label, log)
@@ -149,13 +149,18 @@ def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log
                 + "\n\nYou did not output any <<<FILE ...>>> blocks. Output the files now in the required format, then <<<DONE>>>.")}]
             continue
         v = verify(output, (Path(rounds_dir) / f"round-{r}") if rounds_dir else None)
+        hidden_keys = [f["key"] for f in v["failures"] if f["key"] in hidden]
+        if hidden:   # loop-hidden: the agent is told about (and stops on) only the visible checks; scoring stays full
+            v = {**v, "failures": [f for f in v["failures"] if f["key"] not in hidden]}
+            v["pass"] = not v["failures"]
         last = v
         if not v["build"].get("skipped"):
             builds += 1
             build_failures += v["build"].get("ok") is False
         keys = [f["key"] for f in v["failures"]]
         rounds_log.append({"round": r, "pass": v["pass"], "failures": keys, "files": got["written"],
-                           "build_ok": v["build"].get("ok"), "attempt": fresh_starts + 1})
+                           "build_ok": v["build"].get("ok"), "attempt": fresh_starts + 1,
+                           **({"hidden_failures": hidden_keys} if hidden else {})})
         log(f"[{label}] round {r}/{rounds}: " + ("PASSES every check" if v["pass"] else "failing: " + ", ".join(keys)))
         if v["pass"]:
             passed = True
@@ -197,7 +202,7 @@ def run_loop(task: str, source: Path, donor: Path, output: Path, scan: dict, log
               "apply_errors": applied["errors"], "tool_calls": 0, "context": context_info,
               "loop": {"label": label, "max_rounds": rounds, "rounds_used": r, "passed": passed,
                        "stopped_by_other": stopped_by_other, "rounds": rounds_log,
-                       "fresh_after": fresh_after, "fresh_starts": fresh_starts,
+                       "fresh_after": fresh_after, "fresh_starts": fresh_starts, "hidden_checks": list(hidden),
                        "last_failures": [f["key"] for f in (last or {}).get("failures", [])] if last else ["not-checked"],
                        "last_build_ok": (last or {}).get("build", {}).get("ok") if last else None}})
     if run_error:
@@ -320,7 +325,14 @@ def run_for_pipeline(edit: str, task: str, source: Path, donor: Path, project: P
         return run_parallel(task, source, donor, project, scan, log, verify, component, started_from,
                             cfg["parallel"], cfg["parallel_rounds"], budget_chars, cfg["images"])
     fresh = cfg["fresh_after"] if edit == "loop-fresh" else 0
+    # loop-hidden (Study 4): the browser checks (rendered visibility, contract, responsive, unstyled, overlap) are run
+    # and scored but never shown to the agent, as SWE-bench holds back its tests. Feedback = build + static checks.
+    hidden = tuple(k for k in os.environ.get("FUSIONEDGES_LOOP_HIDDEN", "browser").split(",") if k) \
+        if edit == "loop-hidden" else ()
+    if hidden:
+        log(f"[loop-hidden] checks hidden from the agent: {', '.join(hidden)}")
     log(f"[loop] one agent, up to {cfg['loop_rounds']} rounds; it stops at the first round that passes every check"
         + (f"; fresh start after {fresh} rounds with the same failing checks" if fresh else ""))
     return run_loop(task, source, donor, project, scan, log, verify, component, started_from, cfg["loop_rounds"],
-                    budget_chars, cfg["images"], rounds_dir=project.parent / "rounds", fresh_after=fresh)
+                    budget_chars, cfg["images"], rounds_dir=project.parent / "rounds", fresh_after=fresh,
+                    hidden=hidden)
