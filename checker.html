@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FusionEdges checker rules</title>
+<meta name="claude:search" content="Deep-dive page listing every rule in the FusionEdges checker, a deterministic verifier for AI coding agents that build, inspect code and open a site in headless Chrome. Each rule shows its threshold, when it was added and the failure that prompted it, plus a real feedback message, how a verdict is reached, and how the checker scored against blinded review. Tables in a newspaper-graphics style.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in"><b>FusionEdges</b><a href="index.html">Slides</a><a href="architecture.html">Architecture</a><a href="checker.html" aria-current="page">Checker</a><a href="studies.html">Studies</a><a href="results.html">Results</a><a href="demo.html">Demo</a></div></header>
+
+<style>
+.lay{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:22px;border:1px solid var(--line)}
+.lr{display:grid;grid-template-columns:minmax(10em,16em) minmax(0,1fr);border-bottom:1px solid var(--line)}
+.lr:last-child{border-bottom:0}
+.lr>div:first-child{padding:14px 16px;color:#fff;font-weight:800;font-size:18px;line-height:1.2}
+.lr>div:first-child small{display:block;font-weight:400;font-size:13px;opacity:.9;margin-top:4px}
+.lr .rules{display:flex;flex-wrap:wrap;gap:8px;padding:14px;background:var(--panel);align-content:flex-start}
+.rc{border:1px solid var(--line);background:var(--bg);padding:5px 9px;font-size:14px;border-radius:3px}
+.rc b{font-variant-numeric:tabular-nums;margin-right:4px}
+.stop{font-size:13px;color:var(--mute);padding:4px 16px 10px;background:var(--panel)}
+.fbk{background:#111214;color:#d8dbe2;font:13px/1.6 "JetBrains Mono",monospace;padding:16px 18px;border-radius:3px;white-space:pre-wrap;margin:0;overflow-x:auto}
+.fbk .r{color:#ff7b70}.fbk .y{color:#f2c14e}
+#rules td:nth-child(1){font-variant-numeric:tabular-nums;font-weight:700}
+#rules td:nth-child(5){white-space:nowrap}
+@media(max-width:700px){.lr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in">
+ <h1>No secret sauce: 21 fixed rules, plain Python and a real browser</h1>
+ <p class="mute" style="font-size:18px;margin-top:12px;max-width:74ch">The checker is about 700 lines in <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/fusionedges/checker.py">checker.py</a>, <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/fusionedges/checks.py">checks.py</a> and <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/fusionedges/browser.py">browser.py</a>. It calls no model, so the same patch always gets the same verdict, and every approach in a study is scored on the same criteria.</p>
+ <div class="lay">
+  <div class="lr"><div style="background:var(--ink)">1 · Build<small>npm install + build</small></div><div class="rules" id="L1"></div></div>
+  <div class="stop">If the build fails, the browser layer is skipped and the verdict is FAIL.</div>
+  <div class="lr"><div style="background:var(--teal)">2 · Code<small>before vs after diff, imports</small></div><div class="rules" id="L2"></div></div>
+  <div class="lr"><div style="background:var(--claret)">3 · Browser<small>Chrome · 1280×800 and 390×844 · scrolled</small></div><div class="rules" id="L3"></div></div>
+ </div>
+ <p class="small mute" style="margin-top:10px">Rules 11–13 apply only when the host is Next.js. A rule that cannot apply (no donor file to recognise, no host scripts) is left out of the score rather than passed.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+ <h2>Every rule, its threshold, and the failure that added it</h2>
+ <div class="panel scroll"><table class="stack">
+  <thead><tr><th>#</th><th>Rule (as the agent sees it)</th><th>What is measured</th><th>Why it exists</th><th>Since</th></tr></thead>
+  <tbody id="rules"></tbody>
+ </table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in grid2">
+ <div>
+  <h2>How a verdict is reached</h2>
+  <ol>
+   <li>Build the patched copy. A failed install with <code>ERESOLVE</code> gets its own hint (pick a package version whose peer dependencies accept the host’s React).</li>
+   <li>Run every code rule on the diff against the untouched host.</li>
+   <li>Serve the build and open it in headless Chrome at both widths, scroll, take screenshots. Errors and problems the <b>original host</b> already had (built once per commit and cached) are ignored.</li>
+   <li><b>PASS</b> only if the build is OK, every applicable rule passes, and the browser check actually ran. A skipped browser check counts as a failure; Study 1’s loop had treated “skipped” as “no problems”.</li>
+   <li>On FAIL, the agent receives the failures in a fixed order, most basic first (build → framework → donor code → mounted → … → browser), each with a “how to fix” hint, plus screenshots.</li>
+  </ol>
+ </div>
+ <div>
+  <h2>A real feedback message</h2>
+  <p class="small mute">Study 4, run P10, round 1, re-run live in the demo with the frozen checker. Same verdict as recorded on Dec 6.</p>
+<pre class="fbk"><span class="y">The navbar is NOT done yet. 1 check(s) fail:</span>
+
+1. Works in the browser (desktop + phone):
+   - On desktop (1280px) the navbar is unstyled: 3 button(s)
+     are raw, unstyled browser buttons; 26 of 26 elements
+     carry utility classes that are not applied: the donor's
+     CSS (Tailwind?) is not set up in this site.
+   - On desktop (1280px) the navbar shows the wrong layout for
+     this screen width: 3 element(s) with responsive classes
+     are shown or hidden against them.
+   - <span class="r">On desktop (1280px) the navbar is 4041px tall: it is
+     probably unstyled.</span>
+   - On phone (390px) … (same three problems)
+   how to fix: This is what a user sees when the built site is
+   opened in a real browser. Keep the host's own content and
+   layout; change only the component.</pre>
+  <p class="cap">In round 2 the agent added the Tailwind CDN script and passed 10/10. Blinded review: “partly”, because that script also reset the host’s heading weights, which no rule checks.</p>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in grid2">
+ <div>
+  <h2>How far the verdict can be trusted</h2>
+  <p>Reference: a blinded reviewer saw desktop and phone screenshots, the navbar crop, the donor’s navbar source and the host texts that must survive, but not the approach or the verdict.</p>
+  <div class="panel scroll"><table>
+   <thead><tr><th>Data</th><th>Checker</th><th class="n">Passes</th><th class="n">Really work</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">κ</th></tr></thead>
+   <tbody>
+    <tr><td>Study 2 (dev, 120)</td><td>v5 as run</td><td class="n">43</td><td class="n">30</td><td class="n">0.70</td><td class="n">0.65</td><td class="n">0.48</td></tr>
+    <tr><td></td><td>v10</td><td class="n">34</td><td class="n">29</td><td class="n">0.85</td><td class="n">0.63</td><td class="n">0.59</td></tr>
+    <tr><td></td><td>v11</td><td class="n">34</td><td class="n">29</td><td class="n">0.85</td><td class="n">0.63</td><td class="n">0.59</td></tr>
+    <tr><td>Study 3 (test, 120)</td><td>v9 as run</td><td class="n">48</td><td class="n">21</td><td class="n">0.44</td><td class="n">0.55</td><td class="n">0.21</td></tr>
+    <tr><td></td><td>v10</td><td class="n">35</td><td class="n">21</td><td class="n">0.60</td><td class="n">0.55</td><td class="n">0.39</td></tr>
+    <tr><td></td><td>v11</td><td class="n">32</td><td class="n">21</td><td class="n">0.66</td><td class="n">0.55</td><td class="n">0.44</td></tr>
+    <tr><td>Study 4 (60)</td><td>frozen v11+13+14</td><td class="n">27</td><td class="n">12</td><td class="n">0.44</td><td class="n">0.75</td><td class="n">0.34</td></tr>
+   </tbody></table></div>
+  <p class="cap">“Really work” = passes the blinded reviewers judged working. v10 was designed from Study 3’s review, so Study 2 is its out-of-sample test: there it removed 9 passes, 8 of them not working. Study 4 = 12 true passes + 15 false passes; recall 12 of 16 working.</p>
+ </div>
+ <div>
+  <h2>Rules that were tried and rejected</h2>
+  <div class="panel" style="margin-bottom:14px"><h3>Donor resemblance (Dec 2)</h3><p class="small" style="margin:0">Fail when fewer than half of the donor navbar’s labels are visible at 1280 px. Study 2: precision 0.85 → 1.00 but recall 0.63 → 0.44; Study 3: 0.60 → 0.50 precision. It removed 9 working results in each study. The signal is real, the labels are too noisy.</p></div>
+  <div class="panel" style="margin-bottom:14px"><h3>Host style (Dec 2)</h3><p class="small" style="margin:0">Fail when the host page’s font, background or headings change against the original. On Study 2 it flagged 8 results reviewers judged working: changes people do not notice. Still recorded, off as a gate.</p></div>
+  <h3 style="margin-top:18px">Known blind spots</h3>
+  <ul class="small" style="padding-left:18px">
+   <li>Polish a screenshot shows but no rule measures: donor CSS restyling the host, links flush to the edge, dark text on dark.</li>
+   <li>Late passes: after several repair rounds the agent tends to satisfy the rules while the page still looks wrong.</li>
+   <li>Images hosted elsewhere may not load when scoring offline.</li>
+  </ul>
+ </div>
+</div></section>
+
+<script>
+{
+const R=[
+[1,'Builds','npm install, then the framework’s build (vite build --base=./; CRA with its lint plugin off, the same for every arm; next build). Exit code 0.','Everything else needs a runnable site.','early',1],
+[2,'Target framework and React major preserved','Host framework and react / react-dom major in package.json unchanged.','Part of Study 1’s automatic checks; the hint tells the agent to adapt the component, never the host’s versions.','Study 1',1],
+[3,'Something was added','At least one file changed in the project.','A run that changes nothing must not pass.','early',2],
+[4,'The donor’s navbar code is in the result','Donor component names in the changed code, or ≥ 3 of the donor’s distinctive strings.','The donor’s own component must arrive, not just any change that makes the build pass.','early',2],
+[5,'The navbar is rendered','Changed UI code is reachable by imports from the app entry; new files imported by nothing are listed.','New code nothing imports is dead code. v5: a component folder’s index.jsx counts as UI.','early, v5',2],
+[6,'Imported packages are in package.json','Every package imported by changed code is declared; Node built-ins excluded since v9.','Undeclared imports fail on a clean install.','early, v9',2],
+[7,'Images it uses exist','Every /path or imported image in new code exists in public/ or beside the file.','A missing image does not always fail the build.','early',2],
+[8,'Only one navbar on the page','One navbar-role component across root layout, App and home; v7 also counts render sites, so root + page is two.','Old and new navbar rendered together.','early, v7',2],
+[9,'The rest of the site is kept','No host code file of ≥ 30 lines deleted or cut below half; no CSS class, @keyframes or custom property removed while host code still uses it; no stray copies of site files.','Nov 11: an agent fixed a doubled navbar by replacing every page with a placeholder, and passed. Another rewrite silently killed the host’s fadeIn / float animations.','v8',2],
+[10,'No foreign router code left','No react-router imports when the host does not depend on react-router.','Routing code from another setup left in.','early',2],
+[11,'"use client" where hooks/handlers are used','Next.js hosts: files with hooks or handlers begin with "use client".','Required by Next.js for client components.','early',2],
+[12,'No window/document use while rendering','Next.js hosts: window, document, storage only inside useEffect or a typeof window guard.','Crashes during server rendering.','early',2],
+[13,'Global CSS imported only from the root layout','Next.js hosts: non-module CSS imports only in layout / _app.','Next.js rejects global CSS elsewhere.','early',2],
+[14,'The site’s own scripts still find their elements','Classes and ids that the host’s own scripts query (found by the scanner) still exist in the markup.','The build cannot see a page whose own scripts break at runtime.','early',2],
+[15,'Page renders, navbar visible','≥ 20 characters of text rendered; a navbar/header element found at each width.','Blank pages from runtime errors.','early',3],
+[16,'Links reachable','Desktop: ≥ 2 visible links, not most of them hidden. Phone: a visible link or menu button.','Navbars whose links are hidden on desktop.','early',3],
+[17,'Navbar is styled','≥ 2 links and ≥ 50% in the browser’s default blue underline; any raw default buttons; ≥ 3 utility-class elements with ≥ 30% not applied; or taller than 160 px. Each counted only beyond what the host had.','Study 3 review found unstyled navbars passing. Designed on Study 3, tested on Study 2 (removed 9 passes, 8 not working).','v10 · Dec 1',3],
+[18,'Right layout for the width','Elements whose breakpoint classes (md:hidden, hidden md:flex …) say hidden or shown at this width but are not.','Mobile menu button showing on desktop. Removed 3 more false passes on Study 3.','v11',3],
+[19,'Text readable','Navbar text contrast below 2:1 against its background, not already in the host.','Added after Study 2 passed results that were really broken.','v9',3],
+[20,'No new errors, no sideways scroll','Page and console errors on load or while scrolling that the host did not already throw; new or grown horizontal overflow on a phone.','Pages that throw only when you scroll.','early',3],
+[21,'Frozen acceptance contract','Exactly one [data-fe-transfer] wrapper, visible (v13: visible when content inside it is); each frozen host heading present once and visible; v14: a fixed navbar must not cover it.','Dec 5: a 0-px wrapper around a fixed header was read as hidden; 18 of 34 missed working results had this cause.','Study 1, v13, v14',3]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('rules').innerHTML=R.map(r=>`<tr><td data-l="#">${r[0]}</td><td data-l="Rule"><b>${esc(r[1])}</b></td><td data-l="Measures">${esc(r[2])}</td><td data-l="Why">${esc(r[3])}</td><td data-l="Since">${esc(r[4])}</td></tr>`).join('');
+for(const L of[1,2,3])document.getElementById('L'+L).innerHTML=R.filter(r=>r[5]===L).map(r=>`<span class="rc"><b>${r[0]}</b>${esc(r[1])}</span>`).join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FusionEdges results</title>
+<meta name="claude:search" content="Results page for FusionEdges Study 4 and the earlier studies: checker passes versus sites judged working by blinded review, false passes, cost per working site, sign tests, precision and recall per arm, passes by repair round, success within a token budget and a per-task matrix of 20 repo pairs. Charts and tables in a newspaper-graphics style.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in"><b>FusionEdges</b><a href="index.html">Slides</a><a href="architecture.html">Architecture</a><a href="checker.html">Checker</a><a href="studies.html">Studies</a><a href="results.html" aria-current="page">Results</a><a href="demo.html">Demo</a></div></header>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:0;border-top:3px solid var(--ink);border-bottom:1px solid var(--line);margin:22px 0}
+.figs div{padding:12px 14px;border-right:1px solid var(--line)}
+.figs div:last-child{border-right:0}
+.figs b{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.figs span{font-size:14px;color:var(--mute)}
+.stackbar{display:grid;gap:14px}
+.sb{display:grid;grid-template-columns:minmax(9em,15em) minmax(0,1fr);gap:12px;align-items:center}
+.sbt{display:flex;height:34px;border-radius:2px;overflow:hidden;background:color-mix(in srgb,var(--grey) 18%,transparent)}
+.sbt i{display:flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font-weight:700;font-size:13px;white-space:nowrap}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "Libre Franklin",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.mx td{text-align:center;padding:6px 4px}
+.mx td:first-child,.mx td:nth-child(2){text-align:left}
+.c{display:inline-flex;gap:3px;align-items:center}
+.c i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.c .pk{background:var(--teal)}.c .fk{background:transparent;border:2px solid var(--grey)}
+.c b{font-size:12px;font-weight:700;padding:1px 5px;border-radius:2px}
+.v-w{background:color-mix(in srgb,var(--teal) 18%,transparent);color:var(--teal)}.v-p{background:color-mix(in srgb,var(--amber) 18%,transparent);color:var(--amber)}.v-b,.v-n{background:color-mix(in srgb,var(--claret) 14%,transparent);color:var(--claret)}
+tr.fp td{background:color-mix(in srgb,var(--claret) 6%,transparent)}
+@media(max-width:600px){.sb{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in">
+ <h1>Retries doubled checker passes and left working sites unchanged</h1>
+ <p class="mute" style="font-size:18px;margin-top:12px;max-width:74ch">Study 4: 20 fresh repo pairs, 60 runs, one frozen checker, two blinded AI reviewers. Each run is either a checker pass or not, and either judged working or not.</p>
+ <div class="figs">
+  <div><b>7 → 14</b><span>checker passes, baseline → retry loop</span></div>
+  <div><b>6 = 6</b><span>sites judged working, baseline = loop</span></div>
+  <div><b style="color:var(--claret)">9 of 14</b><span>loop passes judged not working</span></div>
+  <div><b>81k → 162k</b><span>tokens per working site</span></div>
+ </div>
+ <div class="grid2">
+  <div class="panel">
+   <h3>What each arm’s passes were worth</h3>
+   <div class="key"><span><i style="background:var(--teal)"></i>pass, judged working</span><span><i style="background:var(--claret)"></i>false pass</span><span><i style="background:var(--grey)"></i>fail, but judged working</span></div>
+   <div class="stackbar" id="sb"></div>
+   <p class="cap">Width = runs out of 20. Reviewers saw each task’s three results in random order without arm or verdict.</p>
+  </div>
+  <div class="panel">
+   <h3>Blinded verdicts by arm</h3>
+   <div class="key"><span><i style="background:var(--teal)"></i>works</span><span><i style="background:var(--amber)"></i>partly</span><span><i style="background:var(--claret)"></i>broken</span><span><i style="background:var(--ink)"></i>no build</span></div>
+   <div class="stackbar" id="vd"></div>
+   <p class="cap">False-pass reasons (15): navbar not recognisably the donor’s 11, host not intact 4, mobile not OK 3 (a result can have several).</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+ <h2>All arm metrics</h2>
+ <div class="panel scroll"><table>
+  <thead><tr><th>Measure</th><th class="n">Baseline</th><th class="n">Loop</th><th class="n">Hidden loop</th></tr></thead>
+  <tbody id="arms"></tbody>
+ </table></div>
+ <p class="cap">Baseline: 1 request + up to 2 limited repairs. Loop: up to 6 rounds with full feedback. Hidden: browser failures withheld during repair, full checker on the final patch. Model gemini-3.5-flash-lite for all.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in grid2">
+ <div>
+  <h2>Sign tests over tasks</h2>
+  <div class="panel scroll"><table>
+   <thead><tr><th>Comparison</th><th>Measure</th><th class="n">Better</th><th class="n">Worse</th><th class="n">Tied</th><th class="n">p</th></tr></thead>
+   <tbody>
+    <tr><td>Loop vs baseline</td><td>checker</td><td class="n">7</td><td class="n">0</td><td class="n">13</td><td class="n"><b>0.016</b></td></tr>
+    <tr><td></td><td>review</td><td class="n">3</td><td class="n">3</td><td class="n">14</td><td class="n">1.0</td></tr>
+    <tr><td>Hidden vs loop</td><td>checker</td><td class="n">2</td><td class="n">10</td><td class="n">8</td><td class="n"><b>0.039</b></td></tr>
+    <tr><td></td><td>review</td><td class="n">0</td><td class="n">2</td><td class="n">18</td><td class="n">0.5</td></tr>
+    <tr><td>Hidden vs baseline</td><td>checker</td><td class="n">3</td><td class="n">4</td><td class="n">13</td><td class="n">1.0</td></tr>
+    <tr><td></td><td>review</td><td class="n">1</td><td class="n">3</td><td class="n">16</td><td class="n">0.63</td></tr>
+   </tbody></table></div>
+  <p class="cap">Exact two-sided sign test, each task counted once, ties dropped. Reviewers’ “best of three” per task: loop 10, hidden 4, baseline 3, tie 2, none 1.</p>
+ </div>
+ <div>
+  <h2>Checker vs blinded review, per arm</h2>
+  <div class="panel scroll"><table>
+   <thead><tr><th>Arm</th><th class="n">TP</th><th class="n">FP</th><th class="n">FN</th><th class="n">TN</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">κ</th></tr></thead>
+   <tbody>
+    <tr><td>Baseline</td><td class="n">5</td><td class="n">2</td><td class="n">1</td><td class="n">12</td><td class="n">0.71</td><td class="n">0.83</td><td class="n">0.66</td></tr>
+    <tr><td>Loop</td><td class="n">5</td><td class="n">9</td><td class="n">1</td><td class="n">5</td><td class="n">0.36</td><td class="n">0.83</td><td class="n">0.14</td></tr>
+    <tr><td>Hidden loop</td><td class="n">2</td><td class="n">4</td><td class="n">2</td><td class="n">12</td><td class="n">0.33</td><td class="n">0.50</td><td class="n">0.21</td></tr>
+    <tr><td><b>All 60</b></td><td class="n">12</td><td class="n">15</td><td class="n">4</td><td class="n">29</td><td class="n">0.44</td><td class="n">0.75</td><td class="n">0.34</td></tr>
+   </tbody></table></div>
+  <p class="cap">The checker agrees with reviewers on first attempts (κ 0.66) and much less once an agent has been repairing against it (κ 0.14).</p>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in grid2">
+ <div class="panel">
+  <h3>Loop: when passes happened, and whether they were real</h3>
+  <div class="key"><span><i style="background:var(--teal)"></i>judged working</span><span><i style="background:var(--claret)"></i>false pass</span></div>
+  <div class="stackbar" id="rd"></div>
+  <p class="cap">Rounds 1–2: 4 of 8 passes worked. Rounds 4–6: 1 of 6. No loop run passed in round 3. Harder tasks may also take longer, so this does not prove intent.</p>
+ </div>
+ <div class="panel">
+  <h3>Success within a token budget</h3>
+  <div class="key"><span><i style="background:var(--ink)"></i>baseline</span><span><i style="background:var(--teal)"></i>retry loop</span><span><i style="background:var(--claret)"></i>hidden loop</span></div>
+  <div class="fig" id="budget"><svg role="img" aria-label="Share of runs passing the checker within each token budget, per arm"></svg></div>
+  <p class="cap">Share of runs that pass the checker using at most B tokens (Olausson et al. pass@t). Checker passes, not reviewed outcomes.</p>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+ <h2>Every Study 4 task</h2>
+ <p class="small mute">● checker pass ○ checker fail · blinded verdict: works / partly / broken / no build · tokens · rounds used. Shaded rows contain at least one false pass.</p>
+ <div class="panel scroll"><table class="mx">
+  <thead><tr><th>Pair</th><th>Host ← donor</th><th>Baseline</th><th>Loop</th><th>Hidden loop</th></tr></thead>
+  <tbody id="mx"></tbody>
+ </table></div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="cross"><div class="in">
+ <h2>Across all four studies</h2>
+ <div class="panel scroll"><table>
+  <thead><tr><th>Study</th><th>Arm</th><th class="n">Runs</th><th class="n">Checker passes</th><th class="n">Judged working</th><th class="n">Tokens / working</th><th>Checker</th></tr></thead>
+  <tbody id="xs"></tbody>
+ </table></div>
+ <p class="cap">Tokens per working: Study 1 and Study 2 per checker pass; Studies 3–4 per blinded “works”. Checker versions differ between studies, so compare directions within a study. Sources: <code>experiments/study-*/results.json</code> and <code>review/review-results.json</code>.</p>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bar=(segs,n)=>`<div class="sbt">${segs.filter(s=>s[0]>0).map(([v,c])=>`<i style="width:${v/n*100}%;background:${c}">${v}</i>`).join('')}</div>`;
+const A=[['Baseline',5,2,1],['Retry loop',5,9,1],['Hidden loop',2,4,2]];
+document.getElementById('sb').innerHTML=A.map(([l,tp,fp,fn])=>`<div class="sb"><span>${l}</span>${bar([[tp,'var(--teal)'],[fp,'var(--claret)'],[fn,'var(--grey)']],20)}</div>`).join('');
+const V=[['Baseline',6,7,4,3],['Retry loop',6,12,2,0],['Hidden loop',4,7,9,0]];
+document.getElementById('vd').innerHTML=V.map(([l,w,p,b,n])=>`<div class="sb"><span>${l}</span>${bar([[w,'var(--teal)'],[p,'var(--amber)'],[b,'var(--claret)'],[n,'var(--ink)']],20)}</div>`).join('');
+const RD=[['Round 1',1,1],['Round 2',3,3],['Round 3',0,0],['Round 4',0,3],['Round 5',0,2],['Round 6',1,0]];
+document.getElementById('rd').innerHTML=RD.map(([l,w,f])=>`<div class="sb"><span>${l} <span class="mute small">${w+f} pass${w+f===1?'':'es'}</span></span>${bar([[w,'var(--teal)'],[f,'var(--claret)']],7)}</div>`).join('');
+const M=[['Runs',20,20,20],['Checker passes (strict_success)',7,14,6],['Built',17,20,20],['Host regressions',7,6,14],['Judged working (blinded)',6,6,4],['Pass and judged working',5,5,2],['False passes',2,9,4],['Median tokens per run','16,421','39,121','13,129'],['Mean requests','2.85','4.75','1.95'],['Median seconds','84','139','72'],['Tokens per checker pass','69k','70k','61k'],['Tokens per working site (review)','81k','162k','91k']];
+document.getElementById('arms').innerHTML=M.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td></tr>`).join('');
+const X=[['Study 1','Agent alone',60,14,17,'97k','as run'],['','Rules first',60,13,14,'289k',''],['Study 2','Agent alone',60,16,21,'80k','v5'],['','Feedback loop',60,27,25,'92k',''],['Study 3','Agent alone',40,10,15,'84k','v9'],['','Feedback loop',40,16,15,'134k',''],['','Restart loop',40,22,8,'246k',''],['Study 4','Baseline',20,7,6,'81k','v11+13+14'],['','Feedback loop',20,14,6,'162k',''],['','Hidden loop',20,6,4,'91k','']];
+document.getElementById('xs').innerHTML=X.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]}</td><td>${r[6]}</td></tr>`).join('');
+const T=[["P01","mrakmondal6612 ← ff21coliving",[0,"p",21359,null],[1,"p",42455,4],[0,"p",11570,1]],["P02","mrakmondal6612 ← code0-tech",[0,"p",14061,null],[0,"p",64330,6],[1,"p",34626,4]],["P03","demberson ← code0-tech",[0,"b",4029,null],[1,"p",31325,4],[0,"b",10654,2]],["P04","demberson ← ichwalm",[0,"w",40200,null],[1,"p",128144,5],[0,"b",30063,2]],["P05","1967cooder ← ichwalm",[0,"b",49084,null],[0,"b",60612,6],[0,"b",16656,2]],["P06","1967cooder ← zephyrgraphic",[0,"n",14338,null],[1,"p",13190,2],[0,"b",7554,1]],["P07","sat-duel ← zephyrgraphic",[1,"w",10389,null],[1,"w",13094,2],[0,"w",7746,1]],["P08","sat-duel ← adarshaacharya",[1,"w",27726,null],[1,"w",12366,1],[1,"w",11734,1]],["P09","dharshini10242007-web ← adarshaacharya",[0,"n",16262,null],[1,"w",74643,6],[0,"p",23364,1]],["P10","dharshini10242007-web ← loveautogroup",[1,"w",25005,null],[1,"p",20669,2],[0,"b",11006,1]],["P11","codewithganeshhh ← loveautogroup",[1,"p",17334,null],[1,"w",20395,2],[1,"w",25890,3]],["P12","codewithganeshhh ← ganimaulana3",[0,"p",14859,null],[0,"p",54496,6],[1,"p",18926,2]],["P13","allanhenriqued ← ganimaulana3",[0,"b",26441,null],[1,"p",48146,4],[1,"b",34726,5]],["P14","allanhenriqued ← tanxsh",[0,"p",108901,null],[1,"p",187494,5],[0,"b",23259,1]],["P15","zihad868 ← tanxsh",[1,"w",13695,null],[1,"w",16766,2],[0,"w",9832,1]],["P16","zihad868 ← sakelog",[0,"p",13773,null],[0,"p",35787,6],[0,"p",11620,2]],["P17","hassansheikh1033 ← sakelog",[0,"b",16579,null],[0,"w",48941,6],[0,"b",39159,2]],["P18","hassansheikh1033 ← wnr-group",[0,"n",30292,null],[0,"b",72318,6],[0,"b",14523,1]],["P19","noxcoredev ← wnr-group",[1,"p",11315,null],[1,"p",19077,2],[0,"p",11404,1]],["P20","noxcoredev ← ff21coliving",[1,"w",9629,null],[1,"p",9736,1],[1,"p",9838,1]]];
+const VN={w:'works',p:'partly',b:'broken',n:'no build'};
+const cell=([s,v,t,r])=>`<span class="c"><i class="${s?'pk':'fk'}"></i><b class="v-${v}">${VN[v]}</b><span class="mute small">${Math.round(t/1000)}k${r?' · '+r+'r':''}</span></span>`;
+document.getElementById('mx').innerHTML=T.map(([p,n,a,b,c])=>{const fp=[a,b,c].some(x=>x[0]&&x[1]!=='w');return `<tr class="${fp?'fp':''}"><td><b>${p}</b></td><td class="small">${esc(n)}</td><td>${cell(a)}</td><td>${cell(b)}</td><td>${cell(c)}</td></tr>`}).join('');
+// token-budget chart
+const B=[10,20,30,40,60,80],S=[['Baseline',[.05,.25,.35,.35,.35,.35],'var(--ink)'],['Retry loop',[.05,.30,.40,.45,.55,.60],'var(--teal)'],['Hidden loop',[.05,.15,.20,.30,.30,.30],'var(--claret)']];
+const s=document.querySelector('#budget svg');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,m={l:40,r:W<520?14:96,t:14,b:34},x=v=>m.l+(v-10)/(80-10)*(W-m.l-m.r),y=v=>H-m.b-v/0.7*(H-m.t-m.b);
+let g='';[0,.2,.4,.6].forEach(v=>{g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v*100}%</text>`});
+B.forEach((b,i)=>{if(W<520&&i%2)return;g+=`<text x="${x(b)}" y="${H-12}" text-anchor="middle">${b}k</text>`});
+S.forEach(([n,v,c],k)=>{g+=`<polyline fill="none" stroke="${c}" stroke-width="3" points="${v.map((p,i)=>x(B[i])+','+y(p)).join(' ')}"/>`+v.map((p,i)=>`<circle cx="${x(B[i])}" cy="${y(p)}" r="3.5" fill="${c}"/>`).join('');
+ if(W>=520)g+=`<text x="${x(80)+8}" y="${y(v[5])+4+(k===0?-2:k===2?6:0)}" style="fill:${c};font-weight:700">${n}</text>`});
+s.innerHTML=g};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>

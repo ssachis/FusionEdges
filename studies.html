@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FusionEdges studies</title>
+<meta name="claude:search" content="Deep-dive page describing four frozen studies of AI coding agents moving a navbar from Next.js into React sites: rules-first pipeline, checker feedback loop, restart loop on fresh tasks, and hidden browser feedback. Each study lists its question, arms, tasks, controls, results and what it led to, with a timeline and methods section in a newspaper-graphics style.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in"><b>FusionEdges</b><a href="index.html">Slides</a><a href="architecture.html">Architecture</a><a href="checker.html">Checker</a><a href="studies.html" aria-current="page">Studies</a><a href="results.html">Results</a><a href="demo.html">Demo</a></div></header>
+
+<style>
+.time{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:22px;border-top:3px solid var(--ink)}
+.time a{display:block;padding:12px 14px 14px;border-right:1px solid var(--line);color:var(--ink);text-decoration:none}
+.time a:last-child{border-right:0}
+.time a:hover{background:var(--panel)}
+.time .d{font-size:13px;color:var(--mute)}
+.time .q{font-weight:800;font-size:18px;margin:2px 0 8px;line-height:1.2}
+.time .r{font-size:14px}
+.mini{display:grid;gap:5px;margin-top:8px}
+.mini div{display:grid;grid-template-columns:5.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:12.5px}
+.mini span:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.study{border-top:1px solid var(--line)}
+.study .meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.verdict{border-left:4px solid var(--claret);padding:6px 0 6px 14px;font-size:17px;font-weight:600;margin:14px 0}
+.led td:first-child{white-space:nowrap}
+.refs li{break-inside:avoid;margin-bottom:12px}
+@media(max-width:820px){.time{grid-template-columns:repeat(2,minmax(0,1fr))}.time a{border-bottom:1px solid var(--line)}}
+@media(max-width:480px){.time{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in">
+ <h1>Four studies, each frozen before it ran</h1>
+ <p class="mute" style="font-size:18px;margin-top:12px;max-width:74ch">Every study fixed its code hash, tasks, model and analysis before the first run. Each one tested the idea the previous one suggested, and two of the four ideas did not hold up under blinded review.</p>
+ <div class="time" id="time"></div>
+ <div class="key" style="margin-top:12px"><span><i style="background:var(--teal)"></i>checker passes (strict_success)</span><span><i style="background:var(--ink)"></i>judged working by blinded review</span></div>
+</div></section>
+
+<section class="band study" id="study1"><div class="in grid2">
+ <div>
+  <h2>Study 1 · Does a rules-first pipeline beat a plain agent?</h2>
+  <div class="meta"><span class="tag t-grey">Nov 6, 2026</span><span class="tag t-grey">30 fresh tasks · 120 runs</span><span class="tag t-grey">2 repeats</span><span class="tag t-grey">gemini-3.5-flash-lite</span></div>
+  <p><b>Arms.</b> Agent alone (1 request + up to 2 repairs) vs FusionEdges adaptive: deterministic port → verify → compatibility report → one local AI edit → bounded agent (8 steps), stopping at the first stage that passes.</p>
+  <p><b>Tasks.</b> 15 React hosts (Vite or CRA) × 2 Next.js donors, found by a recorded GitHub search (seed 261103), every repo pinned to a commit and every donor navbar file to a sha256. 8 of 15 hosts failed a readiness check and were replaced by a fixed rule.</p>
+  <p><b>Contract.</b> Navbar inside one <code>[data-fe-transfer="study1-navbar"]</code> wrapper; 1–2 host headings must survive, visible once.</p>
+ </div>
+ <div>
+  <div class="panel scroll"><table>
+   <thead><tr><th>Measure</th><th class="n">Agent alone</th><th class="n">Rules first</th></tr></thead>
+   <tbody>
+    <tr><td>strict_success (of 60)</td><td class="n">14</td><td class="n">13</td></tr>
+    <tr><td>Tasks where this arm did better</td><td class="n">7</td><td class="n">5</td></tr>
+    <tr><td>Blinded “works” (of 60)</td><td class="n">17</td><td class="n">14</td></tr>
+    <tr><td>Built</td><td class="n">41</td><td class="n">44</td></tr>
+    <tr><td>Median tokens per run</td><td class="n">18.8k</td><td class="n">72.4k</td></tr>
+    <tr><td>Tokens per working result</td><td class="n">97k</td><td class="n">289k</td></tr>
+    <tr><td>Median seconds</td><td class="n">44</td><td class="n">88</td></tr>
+   </tbody></table><p class="cap">Sign test over tasks: p = 0.77 (18 ties).</p></div>
+  <p class="verdict">Rules did not help, and cost about 3× the tokens per working result.</p>
+  <p class="small"><b>What it led to.</b> Of the agent’s 46 failed runs, 19 stopped while a check it had never been told about still failed. Its repair loop saw only the build and the browser. → Study 2.</p>
+ </div>
+</div></section>
+
+<section class="band study" id="study2"><div class="in grid2">
+ <div>
+  <h2>Study 2 · If the agent hears the full verdict, does it succeed?</h2>
+  <div class="meta"><span class="tag t-grey">Nov 9, 2026</span><span class="tag t-grey">Study 1’s 30 tasks · 120 runs</span><span class="tag t-grey">checker v5</span></div>
+  <p><b>Arms.</b> Agent alone (unchanged) vs feedback loop: each repair gets every failing check with a hint, the install/build output, current files and desktop + phone screenshots, up to 6 rounds. One agent per pair; 3 workers in parallel.</p>
+  <p><b>Honest limits.</b> The loop was designed from Study 1’s failures on these same tasks, and it has a higher request ceiling (6 vs 3).</p>
+  <p><b>Development history, not evidence.</b> Three earlier launches were stopped (a runner bug, a wrong third arm, a file-block parser that dropped answers without <code>&lt;&lt;&lt;END&gt;&gt;&gt;</code>).</p>
+ </div>
+ <div>
+  <div class="panel scroll"><table>
+   <thead><tr><th>Measure</th><th class="n">Agent alone</th><th class="n">Loop</th></tr></thead>
+   <tbody>
+    <tr><td>strict_success (of 60)</td><td class="n">16</td><td class="n"><b>27</b></td></tr>
+    <tr><td>Tasks where this arm did better</td><td class="n">0</td><td class="n">10</td></tr>
+    <tr><td>Blinded “works” (of 60)</td><td class="n">21</td><td class="n">25</td></tr>
+    <tr><td>Host regressions</td><td class="n">30</td><td class="n">18</td></tr>
+    <tr><td>Median tokens per run</td><td class="n">16.3k</td><td class="n">38.7k</td></tr>
+    <tr><td>Mean requests</td><td class="n">2.6</td><td class="n">4.6</td></tr>
+   </tbody></table><p class="cap">Checker sign test: p = 0.002. Loop passes by round: 19, 1, 1, 3, 2, 1 (rounds 1–6).</p></div>
+  <p class="verdict">The checker said the loop won clearly; reviewers saw a small gain.</p>
+  <p class="small"><b>What it led to.</b> After round 1, repairs rescued only about 4% of the remaining runs per round. All 33 failed loop runs had two rounds in a row with the same failures. → Study 3: fresh tasks, and a restart rule.</p>
+ </div>
+</div></section>
+
+<section class="band study" id="study3"><div class="in grid2">
+ <div>
+  <h2>Study 3 · Does it replicate on fresh tasks, and does restarting help?</h2>
+  <div class="meta"><span class="tag t-grey">Nov 30, 2026</span><span class="tag t-grey">20 fresh tasks · 120 runs</span><span class="tag t-grey">checker v9</span></div>
+  <p><b>Arms.</b> Agent alone · loop · restart loop: after 2 rounds with exactly the same failing checks, reset to the clean host and send the first request again with no history (Debugging Decay Index, Adnan &amp; Kuhn 2025).</p>
+  <p><b>Tasks.</b> 10 new hosts × 2 new donors, all pushed on or after Nov 6, chosen by a recorded rule (seed 261130); each host and donor used exactly twice.</p>
+  <p><b>Checker v9</b> added the “kept”, doubled-navbar and contrast rules after Study 2 passed results that were really broken; rates are not comparable with Study 2’s.</p>
+ </div>
+ <div>
+  <div class="panel scroll"><table>
+   <thead><tr><th>Measure</th><th class="n">Alone</th><th class="n">Loop</th><th class="n">Restart</th></tr></thead>
+   <tbody>
+    <tr><td>strict_success (of 40)</td><td class="n">10</td><td class="n">16</td><td class="n"><b>22</b></td></tr>
+    <tr><td>Blinded “works” (of 40)</td><td class="n">15</td><td class="n">15</td><td class="n">8</td></tr>
+    <tr><td>Pass and works</td><td class="n">6</td><td class="n">8</td><td class="n">7</td></tr>
+    <tr><td>Median tokens per run</td><td class="n">22.8k</td><td class="n">50.1k</td><td class="n">52.4k</td></tr>
+    <tr><td>Tokens per review “works”</td><td class="n">84k</td><td class="n">134k</td><td class="n">246k</td></tr>
+   </tbody></table><p class="cap">Checker: restart vs alone better on 12 tasks, worse on 1 (p = 0.003). Review: restart vs alone 4 better, 7 worse (p = 0.55). 34 restarts; 11 runs passed after one.</p></div>
+  <p class="verdict">The restart loop had the most checker passes and the fewest working sites.</p>
+  <p class="small"><b>What it led to.</b> Passes reached late were rarely real (26% in rounds 3–6, 18% after a restart). Hypothesis: the agent is fitting the checker. → Study 4 hides part of it.</p>
+ </div>
+</div></section>
+
+<section class="band study" id="study4"><div class="in grid2">
+ <div>
+  <h2>Study 4 · Is the agent learning the checker?</h2>
+  <div class="meta"><span class="tag t-grey">Dec 6, 2026</span><span class="tag t-grey">20 fresh tasks · 60 runs</span><span class="tag t-grey">1 repeat</span><span class="tag t-grey">scorer frozen: v11 + v13 + v14</span></div>
+  <p><b>Arms.</b> Baseline (1 request + up to 2 limited repairs) · loop with full feedback · loop with browser feedback hidden: build and static checks still guide repairs and decide when to stop, but the full checker scores the final patch (held-out tests, as in SWE-bench and SpecBench).</p>
+  <p><b>Tasks.</b> Repos pushed after Dec 2, same recorded rule. Reduced to 1 repeat to fit the Dec 8 deadline.</p>
+  <p><b>Review.</b> 2 blinded AI reviewers saw each task’s three results in random order (A/B/C), without arm or verdict.</p>
+ </div>
+ <div>
+  <div class="panel scroll"><table>
+   <thead><tr><th>Measure</th><th class="n">Base</th><th class="n">Loop</th><th class="n">Hidden</th></tr></thead>
+   <tbody>
+    <tr><td>Checker passes (of 20)</td><td class="n">7</td><td class="n"><b>14</b></td><td class="n">6</td></tr>
+    <tr><td>Blinded “works”</td><td class="n">6</td><td class="n">6</td><td class="n">4</td></tr>
+    <tr><td>False passes</td><td class="n">2</td><td class="n">9</td><td class="n">4</td></tr>
+    <tr><td>Tokens per review “works”</td><td class="n">81k</td><td class="n">162k</td><td class="n">91k</td></tr>
+    <tr><td>Host regressions</td><td class="n">7</td><td class="n">6</td><td class="n">14</td></tr>
+   </tbody></table><p class="cap">Checker: loop vs base 7–0 (p = 0.016); hidden vs loop 2–10 (p = 0.039). Review: loop vs base 3–3 (p = 1.0).</p></div>
+  <p class="verdict">More passes, same number of working sites: the gap is checker-fitting.</p>
+  <p class="small"><b>Full numbers</b> are on the <a href="results.html">Results tab</a>.</p>
+ </div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="in grid2">
+ <div>
+  <h2>Methods common to every study</h2>
+  <ul>
+   <li><b>Primary measure:</b> per task, the share of runs with strict_success; each task counts once; exact two-sided sign test over tasks, ties dropped.</li>
+   <li><b>Cost:</b> all tokens, including redone attempts, divided by runs that work; median tokens, requests and wall time.</li>
+   <li><b>Quota and environment failures</b> (free-tier limits, a full disk on Nov 6) are redone and their tokens still count.</li>
+   <li><b>Blinded review</b> labels: navbar present, donor recognisable, host intact, mobile OK, verdict (works / partly / broken / no-build).</li>
+   <li><b>Human check:</b> Sachi rated 20 Study 2 results; 17 of 20 verdicts matched the AI reviewers.</li>
+  </ul>
+ </div>
+ <div>
+  <h2>Evidence ledger</h2>
+  <p class="small">Only batches marked <i>study</i> may support a result; the rest is development history.</p>
+  <div class="panel scroll"><table class="led">
+   <thead><tr><th>Batch</th><th>Status</th><th class="n">Runs</th></tr></thead>
+   <tbody>
+    <tr><td>Early runs, Oct 15–18</td><td>exploration</td><td class="n">23</td></tr>
+    <tr><td>Pilot, Oct 27</td><td>pilot</td><td class="n">12</td></tr>
+    <tr><td>Port v1, v2, Nov 1</td><td>development</td><td class="n">36</td></tr>
+    <tr><td>Preliminary comparison, Nov 2</td><td>preliminary</td><td class="n">52</td></tr>
+    <tr><td>Adaptive pilot + diagnostics, Nov 2</td><td>development</td><td class="n">21</td></tr>
+    <tr><td>Studies 1–4</td><td><b>study</b></td><td class="n">420</td></tr>
+   </tbody></table></div>
+  <p class="cap">Protocols: <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/experiments/STUDY-1-PLAN.md">Study 1</a> · <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/experiments/STUDY-2-PLAN.md">Study 2</a> · <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/experiments/STUDY-3-PLAN.md">Study 3</a> · <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/experiments/study-4-fresh.json">Study 4 config</a> · <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/experiments/EVIDENCE.md">Ledger</a></p>
+ </div>
+</div></section>
+
+<section class="band" id="related" style="border-top:1px solid var(--line)"><div class="in">
+ <h2>Related work: what we built on and how we differ</h2>
+ <p class="small mute">The comparison table is on slide 14. Source notes: <a href="https://github.com/ssachis/FusionEdges/blob/pilot-2026-10-27-diff-review/experiments/related-work-2026-12-05.md">experiments/related-work-2026-12-05.md</a>.</p>
+ <ol class="refs" style="columns:2 420px;column-gap:36px;padding-left:20px"><li><b>Si et al.</b> Design2Code: How Far Are We From Automating Front-End Engineering? <span class="mute">NAACL 2025 · <a href="https://arxiv.org/abs/2403.03163">arXiv 2403.03163</a></span><br><span class="small">Contrast: from-scratch generation scored by visual similarity; we integrate and also check the host.</span></li><li><b>Lu et al.</b> WebGen-Bench. <span class="mute">NeurIPS 2025 · <a href="https://arxiv.org/abs/2505.03733">arXiv 2505.03733</a></span><br><span class="small">Contrast: browser testing by an LLM agent; ours is deterministic and validated per result.</span></li><li><b>Zhang et al. (Tencent Hunyuan)</b> ArtifactsBench. <span class="mute">2025 · <a href="https://arxiv.org/abs/2507.04952">arXiv 2507.04952</a></span><br><span class="small">Closest scoring method (screenshots + checklist judge). Idea to try: a checklist judge as one more check.</span></li><li><b>Liu et al. (AWS)</b> MigrationBench. <span class="mute">2025 · <a href="https://arxiv.org/abs/2505.09569">arXiv 2505.09569</a></span><br><span class="small">Closest task. Their build + tests bar ≈ our early checker; our data says it overstates UI success.</span></li><li><b>Wang, Pradel, Liu</b> Are “Solved Issues” in SWE-bench Really Solved Correctly? <span class="mute">ICSE 2026 · <a href="https://arxiv.org/abs/2503.15223">arXiv 2503.15223</a></span><br><span class="small">Same question we ask: how much does weak validation inflate success? Motivates blinded review.</span></li><li><b>Zhong, Raghunathan, Carlini</b> ImpossibleBench. <span class="mute">ICLR 2026 · <a href="https://arxiv.org/abs/2510.20270">arXiv 2510.20270</a></span><br><span class="small">Explains loop behaviour: agents optimise the signal. Idea: impossible NavTransfer tasks to measure cheating.</span></li><li><b>Gabor et al.</b> EvilGenie. <span class="mute">2025 · <a href="https://arxiv.org/abs/2511.21654">arXiv 2511.21654</a></span><br><span class="small">Held-out tests vs LLM judges for reward hacking. Basis for Study 4’s hidden arm.</span></li><li><b>Zhao et al. (Weco AI)</b> SpecBench. <span class="mute">2026 · <a href="https://arxiv.org/abs/2605.21384">arXiv 2605.21384</a></span><br><span class="small">Visible vs held-out tests; same design as Study 4, on backend code.</span></li><li><b>Olausson et al.</b> Is Self-Repair a Silver Bullet for Code Generation? <span class="mute">ICLR 2024 · <a href="https://arxiv.org/abs/2306.09896">arXiv 2306.09896</a></span><br><span class="small">Borrowed: count all repair tokens; success within a token budget (Results tab).</span></li><li><b>Adnan &amp; Kuhn</b> Debugging Decay Index. <span class="mute">2025</span><br><span class="small">Borrowed: restart rule after stalled repairs, reimplemented as Study 3’s restart loop.</span></li></ol>
+</div></section>
+<script>
+{
+const T=[['study1','Study 1 · Nov 6','Rules first?','Rules 13, agent 14 of 60',[['Alone',14,17,60],['Rules',13,14,60]]],
+['study2','Study 2 · Nov 9','Checker feedback loop','Checker: 27 vs 16. Review: 25 vs 21',[['Alone',16,21,60],['Loop',27,25,60]]],
+['study3','Study 3 · Nov 30','Fresh tasks + restart','Restart: 22 passes, 8 working',[['Alone',10,15,40],['Loop',16,15,40],['Restart',22,8,40]]],
+['study4','Study 4 · Dec 6','Hide browser feedback','Loop: 14 passes, 6 working',[['Base',7,6,20],['Loop',14,6,20],['Hidden',6,4,20]]]];
+document.getElementById('time').innerHTML=T.map(([id,d,q,r,a])=>`<a href="#${id}"><div class="d">${d}</div><div class="q">${q}</div><div class="r">${r}</div><div class="mini">${a.map(([l,c,w,n])=>`<div><span>${l}</span><span style="display:grid;gap:2px"><span class="track" style="height:7px"><span class="fill" style="width:${c/n*100}%;background:var(--teal)"></span></span><span class="track" style="height:7px"><span class="fill" style="width:${w/n*100}%;background:var(--ink)"></span></span></span><span>${c}/${w}</span></div>`).join('')}</div></a>`).join('');
+}
+</script>
+</body>
+</html>

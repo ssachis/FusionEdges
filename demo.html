@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FusionEdges recorded demo</title>
+<meta name="claude:search" content="Page with a silent recorded demo video of FusionEdges, a checker for AI coding agents that move a navbar between web frameworks, with clickable chapters and a list of what in the recording is live and what is replayed from stored runs. Includes the two runs shown and their outcomes, in a newspaper-graphics style.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in"><b>FusionEdges</b><a href="index.html">Slides</a><a href="architecture.html">Architecture</a><a href="checker.html">Checker</a><a href="studies.html">Studies</a><a href="results.html">Results</a><a href="demo.html" aria-current="page">Demo</a></div></header>
+
+<style>
+.dv{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:22px;align-items:start;margin-top:20px}
+video{width:100%;background:#000;border-radius:3px;display:block}
+.ch{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.ch li{border-bottom:1px solid var(--line)}
+.ch button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:10px;width:100%;padding:9px 6px;min-height:44px;font-size:15px}
+.ch button:hover,.ch button[aria-current]{background:var(--panel)}
+.ch button:focus-visible{outline:2px solid var(--claret)}
+.ch .t{font-variant-numeric:tabular-nums;font-weight:700}
+.ch small{display:block;color:var(--mute);font-size:13px}
+@media(max-width:860px){.dv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in">
+ <h1>Three demos: the short story, the product, and one example in detail</h1>
+ <h2 style="margin-top:26px">1 · Intro: the problem and what we found</h2>
+ <p class="mute" style="max-width:74ch">1 minute 38 seconds. An agent says “done”, a live run in the app, then Study 4: the retry loop reached 14 checker passes but 6 working sites, so the checker screens first attempts and a person decides.</p>
+ <video src="intro.mp4" poster="img/intro-poster.jpg" controls preload="metadata" playsinline style="width:100%;max-width:960px;background:#000;border-radius:3px;display:block;margin-top:12px"></video>
+ <h2 style="margin-top:40px">2 · Product walkthrough</h2>
+ <p class="mute" style="max-width:74ch">1 minute 55 seconds. The app end to end: pick two repos, watch the agent and checker work, see what was caught, and open the draft pull request.</p>
+ <video src="product.mp4" poster="img/product-poster.jpg" controls preload="metadata" playsinline style="width:100%;max-width:960px;background:#000;border-radius:3px;display:block;margin-top:12px"></video>
+ <h2 id="detail" style="margin-top:40px">3 · Detailed example: one success, one false pass</h2>
+ <p class="mute" style="max-width:74ch">2 minutes 26 seconds, narrated by Sachi. Everything shown comes from Study 4’s stored runs or from re-running the frozen checker during the recording. Nothing was generated for the video. A silent version is in the folder as demo-silent.mp4.</p>
+ <div class="dv">
+  <video id="v" src="demo.mp4" poster="img/demo-poster.jpg" controls preload="metadata" playsinline></video>
+  <ol class="ch" id="ch"></ol>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in grid2">
+ <div>
+  <h2>What is live and what is replayed</h2>
+  <div class="panel scroll"><table>
+   <thead><tr><th>In the video</th><th>Source</th></tr></thead>
+   <tbody>
+    <tr><td>FusionEdges app, run history, the P10 run record (10/10 checks, 20,669 tokens, $0.022, diff)</td><td><span class="tag t-pass">live app</span> reading the study’s <code>runs.db</code>; no AI key, so no new agent calls</td></tr>
+    <tr><td>Host site before the transfer (P10)</td><td><span class="tag t-pass">live</span> built from the repo at the pinned commit</td></tr>
+    <tr><td>Donor <code>Header.tsx</code></td><td><span class="tag t-pass">live</span> local clone at the pinned commit</td></tr>
+    <tr><td>Scan facts, acceptance contract</td><td><span class="tag t-grey">recorded</span> run.json from Dec 6</td></tr>
+    <tr><td>Checker on P10 round 1 → FAIL 9/10</td><td><span class="tag t-pass">re-run live</span> agent’s round-1 files rebuilt from <code>answers-loop.txt</code>; same verdict as recorded</td></tr>
+    <tr><td>Round 1 and 2 screenshots, three-arm comparison</td><td><span class="tag t-grey">recorded</span> captured by the checker on the Mac during the runs</td></tr>
+    <tr><td>Checker on P13 final patch → PASS 9/9</td><td><span class="tag t-pass">re-run live</span> same verdict as recorded</td></tr>
+    <tr><td>P13 site at 1280 and 390 px</td><td><span class="tag t-pass">live</span> built from the stored final patch</td></tr>
+    <tr><td>Blinded verdicts and notes</td><td><span class="tag t-grey">recorded</span> Study 4 review output</td></tr>
+   </tbody></table></div>
+  <p class="cap">The live re-runs used Chrome instead of Playwright’s bundled Chromium, and Google Fonts and the Tailwind CDN were unreachable in the recording machine. That is why the P10 result after round 2 is shown from its recorded screenshots, not rebuilt.</p>
+ </div>
+ <div>
+  <h2>The two runs</h2>
+  <div class="panel" style="margin-bottom:14px">
+   <h3>P10 · retry loop · <code class="small">20261206-191850-loop-w1</code></h3>
+   <p class="small" style="margin:0">dharshini10242007-web/react-portfolio (React 18, Vite) ← loveautogroup/love-auto-website (Next.js, React 19, TS, Tailwind). Round 1 builds but the navbar is unstyled; the checker’s browser rules fail it. Round 2 adds the Tailwind CDN script and passes 10/10. Blinded review: <b>partly</b> (host headings lost their bold weight). The baseline run on the same task was judged <b>works</b>; the hidden-feedback run <b>broken</b>.</p>
+   <div class="grid2" style="gap:8px;margin-top:10px"><div class="shot"><img src="img/p10-before-desktop.jpg" alt="P10 host before"></div><div class="shot"><img src="img/p10-r2-desktop.jpg" alt="P10 after round 2"></div></div>
+  </div>
+  <div class="panel">
+   <h3>P13 · hidden loop · <code class="small">20261206-192146-loop-hidden-w1</code></h3>
+   <p class="small" style="margin:0">Allanhenriqued/portfolio-react ← ganimaulana3/personal-website. Rounds 1–4 fail “kept”; round 5 passes. The full checker scores it 9/9. Blinded review: <b>broken</b>: the donor navbar is an unstyled bulleted list under the old host navbar.</p>
+   <div class="grid2" style="gap:8px;margin-top:10px"><div class="shot"><img src="img/p13-r2-desktop.jpg" alt="P13 round 2"></div><div class="shot"><img src="img/p13-final-desktop.jpg" alt="P13 final"></div></div>
+  </div>
+ </div>
+</div></section>
+
+<script>
+{
+const C=[[0,'Title',''],[8,'1 · The task','App, host site before, donor component'],[32,'2 · Scan','Deterministic facts and the frozen contract'],[41,'3 · Round 1','Checker re-run live → FAIL: navbar unstyled'],[57,'4 · Round 2','Repair → PASS 10/10; the run record and diff'],[75,'5 · Before vs after','Then blinded review of all three arms'],[98,'6 · False pass','P13: re-run live → PASS 9/9, site broken'],[121,'7 · Study 4 results','Checker passes vs judged working'],[133,'Takeaway','Triage, not steer']];
+const v=document.getElementById('v'),ol=document.getElementById('ch');
+const f=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+ol.innerHTML=C.map(([s,t,d],i)=>`<li><button data-i="${i}"><span class="t">${f(s)}</span><span>${t}${d?`<small>${d}</small>`:''}</span></button></li>`).join('');
+ol.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;v.currentTime=C[+b.dataset.i][0];v.play().catch(()=>{})});
+v.addEventListener('timeupdate',()=>{let k=0;C.forEach(([s],i)=>{if(v.currentTime>=s-.2)k=i});ol.querySelectorAll('button').forEach((b,i)=>b.toggleAttribute('aria-current',i===k))});
+}
+</script>
+</body>
+</html>
