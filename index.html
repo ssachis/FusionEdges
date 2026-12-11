@@ -106,19 +106,15 @@ body{overflow:hidden}
  <a class="more" data-tab href="studies.html">How each study was run</a>
 </div></section>
 <section class="slide" id="s6"><div class="in">
- <h2>Demo: the problem and what we found</h2>
- <video class="video" src="intro.mp4" poster="img/intro-poster.jpg" controls preload="metadata" playsinline></video>
-</div></section>
-<section class="slide" id="s7"><div class="in">
  <h2>The product: from two repos to a draft PR</h2>
  <video class="video" src="product.mp4" poster="img/product-poster.jpg" controls preload="metadata" playsinline></video>
 </div></section>
-<section class="slide" id="s8"><div class="in">
+<section class="slide" id="s7"><div class="in">
  <h2>One example in detail: a real pass and a false pass</h2>
  <video class="video" src="demo.mp4" poster="img/demo-poster.jpg" controls preload="metadata" playsinline></video>
  <a class="more" data-tab href="demo.html#detail">Chapters, and what is live vs recorded</a>
 </div></section>
-<section class="slide" id="s9"><div class="in">
+<section class="slide" id="s8"><div class="in">
  <h2>Retrying doubled the passes, not the working sites</h2>
  <div class="compare">
   <div class="crow"><span><b>First attempt</b></span><div class="cbars"><div class="cb" style="width:35%;background:var(--teal)">7 passes</div><div class="cb" style="width:30%;background:var(--ink)">6 work</div></div></div>
@@ -127,7 +123,7 @@ body{overflow:hidden}
  <p class="say">Study 4, 20 new websites. <b>9 of the 14 passes were broken</b> when people looked, and each working site cost twice the tokens.</p>
  <a class="more" data-tab href="results.html">All the numbers</a>
 </div></section>
-<section class="slide" id="s10"><div class="in duo">
+<section class="slide" id="s9"><div class="in duo">
  <div>
   <h2>The more it retries, the less a pass means</h2>
   <p class="say" style="margin-top:16px">The agent learns to satisfy the rules, not to fix the page.</p>
@@ -137,12 +133,12 @@ body{overflow:hidden}
   <div class="panel"><div class="k" style="color:var(--claret)">1 of 6</div><div class="l">passes in rounds 4–6 really worked</div></div>
  </div>
 </div></section>
-<section class="slide" id="s11"><div class="in">
+<section class="slide" id="s10"><div class="in">
  <h2>What exists, where we meet, how we differ</h2>
  <div class="scroll"><table class="rw"><thead><tr><th>Prior work</th><th>What exists</th><th>Where we meet</th><th>How we differ</th></tr></thead><tbody><tr><td><b>Building UI from scratch</b><small>Design2Code, WebGen-Bench, ArtifactsBench</small></td><td>Generate a page, score it against a screenshot</td><td class="meet">We also judge UI in a real browser</td><td class="diff">We add to an <b>existing</b> site and check it survives</td></tr><tr><td><b>Is “solved” really solved?</b><small>Wang et al., ICSE 2026</small></td><td>Passing tests often hide wrong fixes</td><td class="meet">We measure the same gap</td><td class="diff">For UI the gap is much bigger</td></tr><tr><td><b>Agents gaming tests</b><small>ImpossibleBench, EvilGenie, SpecBench</small></td><td>Hidden tests catch agents gaming visible ones</td><td class="meet">We borrowed this for Study 4</td><td class="diff">Hiding checks did not stop it for UI</td></tr><tr><td><b>Repair loops</b><small>Olausson et al., Debugging Decay Index</small></td><td>Retrying helps less once you count the cost</td><td class="meet">We count every token; Study 3 uses their restart rule</td><td class="diff">Retries raised passes, not working sites</td></tr></tbody></table></div>
  <a class="more" data-tab href="studies.html#related">Full citations</a>
 </div></section>
-<section class="slide" id="s12"><div class="in duo">
+<section class="slide" id="s11"><div class="in duo">
  <div>
   <h2>Let the checker screen. Let a person decide.</h2>
   <p class="say" style="margin-top:16px">On first attempts it’s a good filter: 7 results to review instead of 20, and 5 of the 6 working sites are still in that pile. As something the agent retries against, it gets gamed.</p>
@@ -161,7 +157,7 @@ body{overflow:hidden}
 <nav class="ctl" aria-label="Slide controls">
  <button id="prev" aria-label="Previous slide">←</button><button id="next" aria-label="Next slide">→</button>
  <div class="tabs"><a data-tab href="architecture.html">Architecture</a><a data-tab href="checker.html">Checker</a><a data-tab href="studies.html">Studies</a><a data-tab href="results.html">Results</a><a data-tab href="demo.html">Demo</a></div>
- <span class="count" id="count">1 / 12</span>
+ <span class="count" id="count">1 / 11</span>
 </nav>
 <script>
 {
