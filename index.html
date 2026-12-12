@@ -43,6 +43,12 @@ body{overflow:hidden}
 .steps b{display:block;font-size:18px;margin-bottom:4px}
 .steps span{font-size:16px;color:var(--mute)}
 .video{width:100%;max-height:66vh;background:#000;border-radius:3px;display:block}
+.rw2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rp h3{margin:0 0 8px;font-size:19px}.rp h3 small{display:block;font-weight:400;font-size:13px;color:var(--mute);margin-top:2px}
+.rp p{margin:6px 0 0;font-size:15px;line-height:1.4}.rp .lb{display:block;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.rp .took{border-left:3px solid var(--teal);padding-left:8px}.rp .took .lb{color:var(--teal)}
+.rp .found{border-left:3px solid var(--claret);padding-left:8px}.rp .found .lb{color:var(--claret)}
+@media(max-width:800px){.rw2{grid-template-columns:1fr}}
 .rw{font-size:16px;min-width:760px}
 .rw td{padding:12px 12px;line-height:1.4}
 .rw th{font-size:13px}
@@ -134,8 +140,26 @@ body{overflow:hidden}
  </div>
 </div></section>
 <section class="slide" id="s10"><div class="in">
- <h2>What exists, where we meet, how we differ</h2>
- <div class="scroll"><table class="rw"><thead><tr><th>Prior work</th><th>What exists</th><th>Where we meet</th><th>How we differ</th></tr></thead><tbody><tr><td><b>Building UI from scratch</b><small>Design2Code, WebGen-Bench, ArtifactsBench</small></td><td>Generate a page, score it against a screenshot</td><td class="meet">We also judge UI in a real browser</td><td class="diff">We add to an <b>existing</b> site and check it survives</td></tr><tr><td><b>Is “solved” really solved?</b><small>Wang et al., ICSE 2026</small></td><td>Passing tests often hide wrong fixes</td><td class="meet">We measure the same gap</td><td class="diff">For UI the gap is much bigger</td></tr><tr><td><b>Agents gaming tests</b><small>ImpossibleBench, EvilGenie, SpecBench</small></td><td>Hidden tests catch agents gaming visible ones</td><td class="meet">We borrowed this for Study 4</td><td class="diff">Hiding checks did not stop it for UI</td></tr><tr><td><b>Repair loops</b><small>Olausson et al., Debugging Decay Index</small></td><td>Retrying helps less once you count the cost</td><td class="meet">We count every token; Study 3 uses their restart rule</td><td class="diff">Retries raised passes, not working sites</td></tr></tbody></table></div>
+ <h2>What we built on, and what we found</h2>
+ <div class="rw2">
+  <div class="panel rp"><h3>Olausson et al.<small>Is Self-Repair a Silver Bullet? · ICLR 2024</small></h3>
+   <p><span class="lb">Their point</span>Repair loops look good until you count the cost. At equal tokens they barely beat simply trying again.</p>
+   <p class="took"><span class="lb">What we took</span>We count every token of every attempt, and success within a token budget.</p>
+   <p class="found"><span class="lb">What we found</span>Retries cost 2× the tokens per working site (162k vs 81k).</p></div>
+  <div class="panel rp"><h3>Adnan &amp; Kuhn<small>Debugging Decay Index · 2025</small></h3>
+   <p><span class="lb">Their point</span>Debugging weakens every round. When the agent is stuck, a fresh restart helps.</p>
+   <p class="took"><span class="lb">What we took</span>Study 3’s restart: after 2 stuck rounds, reset the site and start over.</p>
+   <p class="found"><span class="lb">What we found</span>Most checker passes (22), fewest working sites (8).</p></div>
+  <div class="panel rp"><h3>Wang et al.<small>Are “Solved” Issues Really Solved? · ICSE 2026</small></h3>
+   <p><span class="lb">Their point</span>Patches that pass the tests are often wrong (about 6 points of inflation).</p>
+   <p class="took"><span class="lb">What we took</span>Never trust a pass: every result is checked by blind review.</p>
+   <p class="found"><span class="lb">What we found</span>For UI the gap is far bigger: 48 checker passes, 21 really worked.</p></div>
+  <div class="panel rp"><h3>SpecBench, EvilGenie<small>Agents gaming tests · 2025–26</small></h3>
+   <p><span class="lb">Their point</span>Hidden tests show how far an agent drifts from the real goal.</p>
+   <p class="took"><span class="lb">What we took</span>Study 4 hides the browser checks from the agent.</p>
+   <p class="found"><span class="lb">What we found</span>Fake passes fell (8 → 2), but so did real ones (6 → 4).</p></div>
+ </div>
+ <p class="say" style="font-size:15px;margin:0;max-width:none">Also: UI benchmarks (Design2Code, WebGen-Bench, ArtifactsBench) build pages from scratch. We add to an <b>existing</b> site and check it survives.</p>
  <a class="more" data-tab href="studies.html#related">Full citations</a>
 </div></section>
 <section class="slide" id="s11"><div class="in duo">
